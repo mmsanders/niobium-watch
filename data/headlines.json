@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-01T17:04:50.510277+00:00",
+  "as_of_utc": "2026-12-02T12:46:47.306223+00:00",
   "source": "google_news_rss",
   "commodity": "niobium",
   "queries": [
@@ -22,6 +22,16 @@
       "title_en_source": "passthrough"
     },
     {
+      "title": "Australia could emerge as major niobium producer as WA1 outlines A$2.5 billion project - Proactive Investors Australia",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVkpjMnF2NU14Z0dMX3E2eFh1UHF1SUVYSWkxZU1rRnd2Q3R5MmxETk5GSHJnS3ZHZFhILVV1R0dURmYtem1QU2RtYVRQVFdWY2w4SUJmTnF4cl9CWHRpVzhLQ1VMZ0VpWXlYRlpQYzZDUjFZczlBOXN4ejhPbUxmUjVtdkNQZWx5eEswMFNyeHJ5NVVoSDFOOE9kZVBFYmQydTdVeGNobndiSHV2SHlYYWlnTDFScGZ6eXJReDh3?oc=5",
+      "source": "Proactive Investors Australia",
+      "published_utc": "2026-11-18T00:24:51+00:00",
+      "query": "Brazil ferroniobium OR ferronióbio export",
+      "flag": "green",
+      "title_en": "Australia could emerge as major niobium producer as WA1 outlines A$2.5 billion project - Proactive Investors Australia",
+      "title_en_source": "passthrough"
+    },
+    {
       "title": "Steadright Begins Exploration at Péribonka Ree-Niobium Carbonatite Target in Quebec's Niobium District - Investing News Network",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaFhzdXA0MlE0cVRtMm9OTVM4aVd4NXJqQlhMZnl3TlFqOTJLc1ZzN2htMWZwWGluVWpiX2UxUHVfbnp6OXFqeGkyV3g0SFhvRjViYWM3RFdubTZHMXRzTU04NnVUbnFkWjdqaWFhcjVGTWROdENpMmN5dDRHWjFkWHE3UW11SjF4aTFFNWxCSjhwbTZHRnFBVFNUb0drZnpYcXRrV1d3RTRIVHVGdngzczVXcDA0RXVDZXZxMlk0b21TNGtCck1qSQ?oc=5",
       "source": "Investing News Network",
@@ -29,16 +39,6 @@
       "query": "Niobec niobium OR niobium Quebec",
       "flag": "green",
       "title_en": "Steadright Begins Exploration at Péribonka Ree-Niobium Carbonatite Target in Quebec's Niobium District - Investing News Network",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "NiobiumX (NIOXF) and the Silent Crisis Behind America's AI Chips and Missiles - Barchart.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVnlWRW9LVVkwVlEySmJ6ZUx6X2lxM3hRV2NTbzBzTldLeThVbWl0UTVyTkoyMTc1WlFOeVNoREZ3R3BtMm9iN3J1aGxuUjlpNnZ1TnpXWmFPZFg0MWc0UTRrejlJNlBRT1RybU5ScU5VVEhkeUNfYURhelNLSUtGOHRZVVN1YXRxT3ZXc2VFTTBSRl9YaWxfVlFhaG1lYjZJZndqVTdMcl84TFNTNnRnNXdlRGQzR1VkbEdF?oc=5",
-      "source": "Barchart.com",
-      "published_utc": "2026-11-09T08:00:00+00:00",
-      "query": "Brazil ferroniobium OR ferronióbio export",
-      "flag": "green",
-      "title_en": "NiobiumX (NIOXF) and the Silent Crisis Behind America's AI Chips and Missiles - Barchart.com",
       "title_en_source": "passthrough"
     },
     {
@@ -59,6 +59,16 @@
       "query": "CBMM nióbio OR ferronióbio OR niobium",
       "flag": "green",
       "title_en": "CBMM, St. George clash over mining rights and dam safety in Brazil - Valor International",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Strategic minerals were identified as one of the most underestimated areas for applying sanctions pressure on Russia - LIGA.net",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQ2tCRlBiQlotUm1ZV3NIZ1BPMThJR1BXdjJlNjB5THlwMGRLSHZ2VkZWOWcwdC1GLTJrbFQ5bjVBQWk5dnZRTlZPdW1nb2lTeTlVUzZMc3VwZldYVDhIZzloNUxFek5xOUJaSHNTcTF4WkxKVHFQTXAxQ3J3MlJWRWlhM1p2X1l2OTZseGE2UE12akNXanRfejdOSmQxRHdYQjJKRnRueVBJTjFmN21TVGVzVnQxUnpUUmRqaTNSNDRjMEVMZ3libVAySFl5aHlSNzU1TXpabXJ5SmoxaEUybXk0Qno3d2NfQWpIX1htLURsVFhO0gH6AUFVX3lxTE1LRGxVVjFfZVZ5N0I4eWlXdmJWd3FOdk9fbkh2T0hXZHRGLW1PNHZSQjdRVnY1SFNCWkltRWRhM2xSdTRpcktONDF4d2RKd3BnZkQ5N1gtS3BDeGhfWGNBVkxWSGlzMGRhVUQ0N081aVMtdjRPUV9RbFM0V2RnTzR1bDhsNVpTLTJLWUtzVlZvZFB0bTVnOC14WEhLS2preEt6RnVnMnVzT0dZbUE4QzNCZXdPX0V3T1ZsZmRzekwzcm9tQXptWC1wbW5ObjEzTkdxWFFuUnByS0RPVmd1ekpla2pxUlU4RlVydGI4eHlGQmNpa09zeGhJUlE?oc=5",
+      "source": "LIGA.net",
+      "published_utc": "2026-07-29T07:00:00+00:00",
+      "query": "Brazil ferroniobium OR ferronióbio export",
+      "flag": "red",
+      "title_en": "Strategic minerals were identified as one of the most underestimated areas for applying sanctions pressure on Russia - LIGA.net",
       "title_en_source": "passthrough"
     },
     {
@@ -399,16 +409,6 @@
       "query": "Niobec niobium OR niobium Quebec",
       "flag": "green",
       "title_en": "The complex journey to a simple solution - Canadian Institute of Mining, Metallurgy",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Niobium’s silent impact in Brazil - Dialogue Earth",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYmVaQWNsQmlmaXhienBwLXFQRkVpaVJlUWpsdHFGTG9ETWVESzZfWUw0MlZzZWdYRzI5WmJUTmdUd0tNMzRVMXdVZi1HeG0wV2JON0RCeWE1aHBKZnoxY3pxRnpGSVBtUU5rbnFkZTRTbGdVdHc0V3BLdi1GVVd1Zw?oc=5",
-      "source": "Dialogue Earth",
-      "published_utc": "2019-04-05T07:00:00+00:00",
-      "query": "CMOC Catalão nióbio OR niobium",
-      "flag": "green",
-      "title_en": "Niobium’s silent impact in Brazil - Dialogue Earth",
       "title_en_source": "passthrough"
     }
   ],
