@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-03T16:57:51.835100+00:00",
+  "as_of_utc": "2026-12-04T01:47:52.541040+00:00",
   "source": "google_news_rss",
   "commodity": "helium",
   "queries": [
@@ -11,7 +11,7 @@
     "MRI helium shortage",
     "Shute Creek helium OR LaBarge helium"
   ],
-  "item_count": 75,
+  "item_count": 74,
   "items": [
     {
       "title": "Rift Helium Maps Tanzania Targets With 3D Seismic Ahead of 2027 Wells - Crux Investor",
@@ -31,16 +31,6 @@
       "query": "Qatar helium OR QatarEnergy helium",
       "flag": "green",
       "title_en": "Helium stocks from Blue Star and Avanti to Pulsar - Mugglehead Investment Magazine",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Oman LNG outlines 1,000-tonne helium project to boost global supply - gasworld",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVUNBM2JOUk4zalBQZDJTYWZGZFlvV0xDbDZjZVh4bzhCcnBfZlplS2NWV3ZIcG1KQnFQRkZEWmF3R0lveGY2bDFwQ2l4UHJJUWtVbWNsTXVkLXVOQ1NMeEZaZ3NUQVJQdGdzRUtPVDQxa2VITC1TZ2xGem9RZ0xPQmVQbTJ6X3RGb2xkcTROcTB0dHVpdUxQZlB5T0xzZHMzV1dWQjNONzdSSm1ySzlVUGNTa0g?oc=5",
-      "source": "gasworld",
-      "published_utc": "2026-11-30T11:21:22+00:00",
-      "query": "Qatar helium OR QatarEnergy helium",
-      "flag": "green",
-      "title_en": "Oman LNG outlines 1,000-tonne helium project to boost global supply - gasworld",
       "title_en_source": "passthrough"
     },
     {
@@ -81,16 +71,6 @@
       "query": "MRI helium shortage",
       "flag": "green",
       "title_en": "Helium is back on the U.S. list of 'critical materials' - Marketplace.org",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "How Impacted Is the Helium Market from the Hormuz Crisis? - Energy News Beat",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZUV1bWZjMUtjSGRTYmpaOFhpQ1YzN1RyaTgydmdsMHRZdjZieUJYRW5ORzJtZTlqSE5FSU1uRVd1WG9zQmZtVkVNYjQ2ZThXdnkxbVlYRW5GMkFLWURHYWZfZW1haWlGVlhkY1dKWEdNTExGNlRsVlNWOVN6ZUw2Q0lwbWZNWDhfeHlTUXNncHdESzhBUUFWNGM2M2Y4YnE2eFFn?oc=5",
-      "source": "Energy News Beat",
-      "published_utc": "2026-10-19T07:00:00+00:00",
-      "query": "Shute Creek helium OR LaBarge helium",
-      "flag": "yellow",
-      "title_en": "How Impacted Is the Helium Market from the Hormuz Crisis? - Energy News Beat",
       "title_en_source": "passthrough"
     },
     {
@@ -211,6 +191,16 @@
       "query": "MRI helium shortage",
       "flag": "green",
       "title_en": "Could the Iran Conflict Disrupt MRI Services? - Medscape",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "We Are Experiencing a Helium Shortage — What This Could Mean for an \"Irreplaceable\" Element - Discover Magazine",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdEphazVSOWlvQTJsZGp5M25Jbmk1ZnhPVXlOSnVqNE9UbkV5U0dvT1JOdnBVLVZWTjlPRWxNS3pvUUx6dmVsbTY1Q3VIRTh5RlRnZk02bzRMMGNha0tNRkZFODdzNWdPNWh1cm1iYkhEUWhzYnRNbWhYTGtlMEQyUzJCbVNNZEplazNRR1NPT3FwbGk2OWgxSzZMUFJCdGFjdnF0RWtKcTVkYnlQa0ZMbGJzX251dThZQXpKdmdMN0Z0aDJ2?oc=5",
+      "source": "Discover Magazine",
+      "published_utc": "2026-05-25T07:00:00+00:00",
+      "query": "BLM helium OR Cliffside helium",
+      "flag": "red",
+      "title_en": "We Are Experiencing a Helium Shortage — What This Could Mean for an \"Irreplaceable\" Element - Discover Magazine",
       "title_en_source": "passthrough"
     },
     {
@@ -411,6 +401,16 @@
       "query": "helium plant outage OR helium force majeure",
       "flag": "green",
       "title_en": "The Iran War Just Exposed America’s Hidden AI Chokepoint: Helium - The National Interest",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "MRI providers keep eye on rising helium prices amid war in Iran - Fierce Biotech",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaTduY3NpTGJLSXByQzhKa0EtY2FlMnZSekdLa09ycnM3d3VvaGF1VF9mdUZJUmdsVWhIOW41bHFodTBBSWQ4ZWloaE4tck9GNXVBcVVzWUkxaUtzV2hOV3hmbHdZdlp6LURKLXpMNFpwQTh6bndvM3BNQk5GVmtWV2J4Z0JONVg2RG1HLTAzc3ZDVWFrakY5UFI5TQ?oc=5",
+      "source": "Fierce Biotech",
+      "published_utc": "2026-03-23T07:00:00+00:00",
+      "query": "MRI helium shortage",
+      "flag": "green",
+      "title_en": "MRI providers keep eye on rising helium prices amid war in Iran - Fierce Biotech",
       "title_en_source": "passthrough"
     }
   ],
