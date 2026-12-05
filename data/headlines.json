@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-05T08:50:39.863603+00:00",
+  "as_of_utc": "2026-12-05T22:05:01.816382+00:00",
   "source": "google_news_rss",
   "commodity": "niobium",
   "queries": [
@@ -9,7 +9,7 @@
     "Niobec niobium OR niobium Quebec",
     "Brazil ferroniobium OR ferronióbio export"
   ],
-  "item_count": 47,
+  "item_count": 46,
   "items": [
     {
       "title": "NiobiumX Mining Inc. (OTCQB: NIOXF): Niobium Is Behind US Missiles and Next-Generation AI Chips. The US Imports All of It. - TradingView",
@@ -112,16 +112,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "SGQ produces separate high grade niobium AND rare earth concentrates in first flotation testwork - Next Investors",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQczJON05BR3h4aXBLT2pnWGVzMF95NXhEdVE4QlpGc0NRV2VWdHcxSnZjSTYxc1lyY2ZSNGNCQ0VmcHhxLWlPamx5QVRoeVp4anJacUduN1d5WnlnV05xVlYzakJmNW5wWHFKdzNzclc1TU9ienh4QWs2VVdOUG8ybXgwTlY2NjBkZE1fT2ZNdnBHblh6VnIxeTVmSUZKNzJ5Q0Q5TWRsT3JBUVhUcTVucVFlT3ZWa3RCeVZRS2pnN2Zkd1RTLVNsMlNfTlJHYVhn?oc=5",
-      "source": "Next Investors",
-      "published_utc": "2026-06-11T07:00:00+00:00",
-      "query": "CBMM nióbio OR ferronióbio OR niobium",
-      "flag": "green",
-      "title_en": "SGQ produces separate high grade niobium AND rare earth concentrates in first flotation testwork - Next Investors",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "Tanzania's Mbeya Is About to Become One of Only Four Places on Earth That Produces Ferroniobium - Uchumi360",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hc3g0Tks2NVY5UTRKRkt4Y0JmMUpwR1EwUmFPVGJCUy1RYTZ3TjlxWWo2SFJzWWJPM3AyMGdwZ0FZZTE4Y0V1MXhwQjdLdy03TXZIRVZYd0V4WkY0ZE96QVpoTQ?oc=5",
       "source": "Uchumi360",
@@ -132,13 +122,13 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "Tanzania seals strategic minerals deal - Daily News",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WUlhrQWpuZHdCc0pHaUZfMTVJc0RqWk5KRU94UmNPaHBZc0hTUkprMlNNVHFUSlIxMmVzdzR2SHlGZm16N01zR3pGN3kzdnRfdWJuWlV2OThvYnpEdHZEVVJhVzA2QmlUQTJlZW82azQ?oc=5",
-      "source": "Daily News",
+      "title": "Tanzania Seals Strategic Minerals Deal - allAfrica.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SZlZKSmR3ZUVYUjBpODlUWHdncWdaeGtTZGtBa2NvYVFuT0VaZ1NydHZ5eWVWUEpJcTB6M2VJd3hiSWYxaDlMOWdHSWVxQUVrbmNJTnllVFZpZlE?oc=5",
+      "source": "allAfrica.com",
       "published_utc": "2026-03-25T07:00:00+00:00",
       "query": "Brazil ferroniobium OR ferronióbio export",
       "flag": "green",
-      "title_en": "Tanzania seals strategic minerals deal - Daily News",
+      "title_en": "Tanzania Seals Strategic Minerals Deal - allAfrica.com",
       "title_en_source": "passthrough"
     },
     {
@@ -322,16 +312,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "CBMM advances in niobium batteries, equips new Volkswagen bus - Valor International",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeDgtRHFJTVMwTkUxX3JseWFxLTZsNmZMSnNCT0NiemQxT1RPV0xfSG1pVDVYTnp4OU9Dek1Ba1dYWHQyUnJhdHViZGpiQmIwV042bnJDVDRNSUxGek1BMFFlRldHN2ZtVmMtZWlYMUNkeDhtZGMzRlUyLVF6b3liMVhkdDhBT0lpZ0V6SVRRUzhPR1puNDJuMjk1SHpDRk11eFQ3ZnphRUZjQVV0SGFfa2k5eDBzbk1UendtNjdETkptblRUQ1c00gHWAUFVX3lxTE9GeG03cmdPeW9qQVR2NnZWcEF1bk9FWFhfOVBQdFhNWHQxSzR3TVV3NGszYVhZVllVU3RtOElCTFRZd0xFZjczY3lRNDZrYVhWSE1rTG1sRF9vYjdGYTBEUmh5UHFRWXZjSzZEWXdwekQyVzRGQlRsVF9STUw5Q0trOXkza3ZiVzlURHFRTTZHaU0yWWVxOFpOWkZVakVmaF9lMHJnTmlMS0hWbllGeDhqX3FoYVllMGx6QUk4RjFBVzFxY2lFcHJySFNkdDNLYkpKaUdKZUE?oc=5",
-      "source": "Valor International",
-      "published_utc": "2024-06-20T07:00:00+00:00",
-      "query": "Araxá CBMM OR nióbio",
-      "flag": "green",
-      "title_en": "CBMM advances in niobium batteries, equips new Volkswagen bus - Valor International",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "Top critical mineral miner CBMM sees opportunity in EV batteries - Mining.com",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZVJvT0tKMUVHdlhiRjFyNkQyY2Z2cVhreDlIVTFJaURUbml3WGladl8zNkFPUUZULTNxeGp0Yzg4SVI2MGtKSkw3OGtMY1QxTzVIU1U5bTRiRXowdU1SY0llWmhFQlVoWXgwYW53cjRmYk5vV2pKT0RHUGxPZDNGa1N2N0syVFBScTRtTS1VOG1SSGE1SWVn?oc=5",
       "source": "Mining.com",
@@ -359,6 +339,16 @@
       "query": "CBMM nióbio OR ferronióbio OR niobium",
       "flag": "green",
       "title_en": "CBMM to Showcase Niobium at SAE Brake - The BRAKE Report",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "CA2DM@NUS and CBMM develop advanced niobium-graphene batteries with 30-year lifecycles - Graphene-Info",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ3Z5azZLQWxqa3BQZmpyTFhzWnlpdzhkVEd3d2hlMUxRY3QtVUhPN3pDOXkzVzE5R1gwS2drMWV5Y3dES0xrLXI0bXNVRkFacG91V3VMOTl2RkwtZWJuREJXNFFvSF9EbWcycklpS181RUE5ZkVRcHJEVUl4eWloSkpGME54VTF3MUplSVZrRlVjWHlXa2psQkZIMU5MY3NK?oc=5",
+      "source": "Graphene-Info",
+      "published_utc": "2023-05-23T07:00:00+00:00",
+      "query": "CBMM nióbio OR ferronióbio OR niobium",
+      "flag": "green",
+      "title_en": "CA2DM@NUS and CBMM develop advanced niobium-graphene batteries with 30-year lifecycles - Graphene-Info",
       "title_en_source": "passthrough"
     },
     {
@@ -409,6 +399,16 @@
       "query": "Araxá CBMM OR nióbio",
       "flag": "green",
       "title_en": "Boston Metal to trial molten oxide electrolysis on CBMM ore - International Mining",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "At a Glance: Niobium powerhouse CBMM - BNamericas",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01RGYwSE5TOElGb1hxRXNKNVo1THhZbkx6bWt3UFY2eUhWWkpwWHU1Y1ZmbGtIaHFmVVJxb2J6eGdES3FfbmdRRkpjd3l5WERoWkdLQ3VvZzd6ZThPVEg1dGJ3alRUYXhOMkNVVFhTX0FFV0hWVUlSTVJLWlpnbkU?oc=5",
+      "source": "BNamericas",
+      "published_utc": "2019-08-30T07:00:00+00:00",
+      "query": "CBMM nióbio OR ferronióbio OR niobium",
+      "flag": "green",
+      "title_en": "At a Glance: Niobium powerhouse CBMM - BNamericas",
       "title_en_source": "passthrough"
     }
   ],
