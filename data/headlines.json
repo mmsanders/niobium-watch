@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-04T22:14:56.560551+00:00",
+  "as_of_utc": "2026-12-05T08:50:39.863603+00:00",
   "source": "google_news_rss",
   "commodity": "niobium",
   "queries": [
@@ -12,13 +12,13 @@
   "item_count": 47,
   "items": [
     {
-      "title": "NiobiumX Mining Inc. (OTCQB: NIOXF): Niobium Is Behind US Missiles and Next-Generation AI Chips. The US Imports All of It. - The Manila Times",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQSG1IdzhjRkhUcHE2cjBTcjVMVDZjSzFGZEV0TFhQUW9UemNBQ2F2UU5YNC1URUxiLVBUeERSLVBMdjN4dFpaTzh0M3JKNGUyWE8xampoRW1qaU04ZS1pZEdycE53ZzZkNHJBYUxYejRxc3lrYjhoTkhOY1VrbHAxZjA2c0lLRzV2ME0tX0ZwMnljRlRFSDJvWmYwcTRaTVkxRV9VQ3hoRkNYelpBZ1c0RjRuWHd0bDNaU2tnUzEyeEJ6MWJrTVczVGctZlBTQlZMQ1B4cXRSRENvZ2FkZ0Y4YldteDE4RTFGX3NBOVVtN0E3b0h2bW5rTGdHRGxBc3Joc0s1Q0s0RGVJWjFHMGp2Wm1sa2JOYXE10gGeAkFVX3lxTFBLUjdodnlhR2pzY2FFbVVoNksxSzliZ1VESzhqbUE3dFRqNFp0NjdiQnR4NnRMYU5GVFJXbjU3d1h6ZThSUkk5MkExN0F0bFRXLVFWRXJwZlYxWWE4ZkFVTnpWa2lOaTkyQ2JRQnhhYjVVWF9jZ2lEbXpFcENrWjBiaUsta0RvQ0FmaUUtUWxwRlYxSEdETHhSYXpRUWJIUXhqaDJZRzNBYzlDVnRkNk9nMGdDZF8zY0xSX0oyTjdNdHhtMnpJWm43bEpHN0pLVkxLUXRsTmM4Y2dRRmkyTThtSGFVSTQtODQ2N2FGa0NtWHRLeFNZY0MtZFdkY2JKRmhyM1U2T1VEYmxSUmtUc2p5VUFWamFzcEdOWVlCc2c?oc=5",
-      "source": "The Manila Times",
-      "published_utc": "2026-11-23T17:51:00+00:00",
+      "title": "NiobiumX Mining Inc. (OTCQB: NIOXF): Niobium Is Behind US Missiles and Next-Generation AI Chips. The US Imports All of It. - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOb2U0WDZObVo4ZjVQZS0tU1AxWGNoVzVYdVF0REg2U013cDYyeUpvbWxDNzJFM0F6OXQzTU1JaUNVMWZwQWlIbEVEaW84azVjVE50ZlFqUk9xZ3hIaVhYeGpoVFhnV3hIMFl5VHdYRzlCaXcwV0xjdkJfc25LbkwxMG9xa2hlcVJ0WGhUQkx5UFRhVl9tRUtuWmZqZHdfTE9qU0tpM1ZVcFI3WmVzZGxnNGxaZWdyQ0NPV1VmdDlnVVp1cTdPZXpWTFYxNWtkNlFmUXpZSkk2QXZkZUVka0lnV2dnQy1HUFVrM0NDM2F1ZEMtV1R5M3B5RjI4Z01UOVNsUHk5SVBfTkE?oc=5",
+      "source": "TradingView",
+      "published_utc": "2026-11-20T08:00:00+00:00",
       "query": "Niobec niobium OR niobium Quebec",
       "flag": "green",
-      "title_en": "NiobiumX Mining Inc. (OTCQB: NIOXF): Niobium Is Behind US Missiles and Next-Generation AI Chips. The US Imports All of It. - The Manila Times",
+      "title_en": "NiobiumX Mining Inc. (OTCQB: NIOXF): Niobium Is Behind US Missiles and Next-Generation AI Chips. The US Imports All of It. - TradingView",
       "title_en_source": "passthrough"
     },
     {
@@ -119,16 +119,6 @@
       "query": "CBMM nióbio OR ferronióbio OR niobium",
       "flag": "green",
       "title_en": "SGQ produces separate high grade niobium AND rare earth concentrates in first flotation testwork - Next Investors",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Sh700bn niobium deal puts Tanzania in US supply chain - www.thecitizen.co.tz",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQanYxdzVrYi1rQ1FRSzRHcVN6RW9EcHhnZU5JdXlKSTJXMEFKSDVmUUJ0UU1XdzJHR3hxdEZZWmxKSDVSeER6Z2VseTB1dXZ4UlExYlpYX0pDNE9ySGxPa2pmcndudldSZFJRTWJJMTBjVENobXk5R3hoUnV1cGdxVEYxcUJnemlnUUkxbGFMM19wY2xRYlJxZnpGOVBBcXF0S1A3dmdTa1lHSjZmaHc?oc=5",
-      "source": "www.thecitizen.co.tz",
-      "published_utc": "2026-06-06T07:00:00+00:00",
-      "query": "Brazil ferroniobium OR ferronióbio export",
-      "flag": "green",
-      "title_en": "Sh700bn niobium deal puts Tanzania in US supply chain - www.thecitizen.co.tz",
       "title_en_source": "passthrough"
     },
     {
@@ -252,16 +242,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "Research centers and companies in Brazil finding new applications for niobium - Revista Pesquisa FAPESP",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSkpJZGZuUEE3aDlMakNMdEM5NVJaaWpTZzhlNVNsTVRyXzBEekdTOFY0TlBMeU9aVzdobkN6dFhNQ1RSWm9DbE9DYnJSMU1XSDZWZzRUWl9tR2FWT2tST1BHQUtYeE9LekRJZnVkYy1mU1FmTHp1YkVWck9ydjJWOVE5blRoX2VEOUg5M3pLUVpTSVN3MFpaYThOWE1YV2c5QUVXRnN0NUp4UG9VVHVNY0tNc1FyUQ?oc=5",
-      "source": "Revista Pesquisa FAPESP",
-      "published_utc": "2025-08-26T00:20:55+00:00",
-      "query": "Araxá CBMM OR nióbio",
-      "flag": "green",
-      "title_en": "Research centers and companies in Brazil finding new applications for niobium - Revista Pesquisa FAPESP",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "China's CMOC eyes more M&A opportunities in Africa, South America - Reuters",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeXhLWnNLS1lTMk5ISkJSUXdqaVBsMEdMX1kyVjFxYnVlYXBzaWdFLUpFNVh5UWFLVEVGZWFxc2o3WFVFWHNVSEtzNm0wMGIydmxsWnBDdVpISzE0MU9Id3JMcjAyRHB5LWtkemJvTE40U1lnQi1OdnVKd2dERTEtR3NxOVlLN0dHX1VaTmFEaE05OFQ0d3hrT2ZzNmFQSmRXeXZOYWFoVUV6ZTBaeUR4bFZwaXdFZw?oc=5",
       "source": "Reuters",
@@ -342,6 +322,16 @@
       "title_en_source": "passthrough"
     },
     {
+      "title": "CBMM advances in niobium batteries, equips new Volkswagen bus - Valor International",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeDgtRHFJTVMwTkUxX3JseWFxLTZsNmZMSnNCT0NiemQxT1RPV0xfSG1pVDVYTnp4OU9Dek1Ba1dYWHQyUnJhdHViZGpiQmIwV042bnJDVDRNSUxGek1BMFFlRldHN2ZtVmMtZWlYMUNkeDhtZGMzRlUyLVF6b3liMVhkdDhBT0lpZ0V6SVRRUzhPR1puNDJuMjk1SHpDRk11eFQ3ZnphRUZjQVV0SGFfa2k5eDBzbk1UendtNjdETkptblRUQ1c00gHWAUFVX3lxTE9GeG03cmdPeW9qQVR2NnZWcEF1bk9FWFhfOVBQdFhNWHQxSzR3TVV3NGszYVhZVllVU3RtOElCTFRZd0xFZjczY3lRNDZrYVhWSE1rTG1sRF9vYjdGYTBEUmh5UHFRWXZjSzZEWXdwekQyVzRGQlRsVF9STUw5Q0trOXkza3ZiVzlURHFRTTZHaU0yWWVxOFpOWkZVakVmaF9lMHJnTmlMS0hWbllGeDhqX3FoYVllMGx6QUk4RjFBVzFxY2lFcHJySFNkdDNLYkpKaUdKZUE?oc=5",
+      "source": "Valor International",
+      "published_utc": "2024-06-20T07:00:00+00:00",
+      "query": "Araxá CBMM OR nióbio",
+      "flag": "green",
+      "title_en": "CBMM advances in niobium batteries, equips new Volkswagen bus - Valor International",
+      "title_en_source": "passthrough"
+    },
+    {
       "title": "Top critical mineral miner CBMM sees opportunity in EV batteries - Mining.com",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZVJvT0tKMUVHdlhiRjFyNkQyY2Z2cVhreDlIVTFJaURUbml3WGladl8zNkFPUUZULTNxeGp0Yzg4SVI2MGtKSkw3OGtMY1QxTzVIU1U5bTRiRXowdU1SY0llWmhFQlVoWXgwYW53cjRmYk5vV2pKT0RHUGxPZDNGa1N2N0syVFBScTRtTS1VOG1SSGE1SWVn?oc=5",
       "source": "Mining.com",
@@ -379,6 +369,16 @@
       "query": "Niobec niobium OR niobium Quebec",
       "flag": "green",
       "title_en": "Magris acquisition of Niobec Niobium Mine - Torys LLP",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Ferro-niobium (HS: 720293) Product Trade, Exporters and Importers - The Observatory of Economic Complexity",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtQzhpWDhfZnNYa0dBalJyd0hRWlJLa0ZrRWtwSzJUZ0xlYkJydG82Q29WbUxnNjZoSWJnV1VBUUVFU3VZTzNUeTZUa0JzQVZoalBvb0k1UjM?oc=5",
+      "source": "The Observatory of Economic Complexity",
+      "published_utc": "2022-05-05T21:20:52+00:00",
+      "query": "Brazil ferroniobium OR ferronióbio export",
+      "flag": "green",
+      "title_en": "Ferro-niobium (HS: 720293) Product Trade, Exporters and Importers - The Observatory of Economic Complexity",
       "title_en_source": "passthrough"
     },
     {
