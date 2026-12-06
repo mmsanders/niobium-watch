@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-06T08:36:30.348628+00:00",
+  "as_of_utc": "2026-12-06T22:10:33.634850+00:00",
   "source": "google_news_rss",
   "commodity": "niobium",
   "queries": [
@@ -9,7 +9,7 @@
     "Niobec niobium OR niobium Quebec",
     "Brazil ferroniobium OR ferronióbio export"
   ],
-  "item_count": 47,
+  "item_count": 48,
   "items": [
     {
       "title": "NiobiumX Mining Inc. (OTCQB: NIOXF): Niobium Is Behind US Missiles and Next-Generation AI Chips. The US Imports All of It. - TradingView",
@@ -109,6 +109,26 @@
       "query": "Brazil ferroniobium OR ferronióbio export",
       "flag": "green",
       "title_en": "Ferroniobium Market | Global Market Analysis Report - 2036 - Fact.MR",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "SGQ produces separate high grade niobium AND rare earth concentrates in first flotation testwork - Next Investors",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQczJON05BR3h4aXBLT2pnWGVzMF95NXhEdVE4QlpGc0NRV2VWdHcxSnZjSTYxc1lyY2ZSNGNCQ0VmcHhxLWlPamx5QVRoeVp4anJacUduN1d5WnlnV05xVlYzakJmNW5wWHFKdzNzclc1TU9ienh4QWs2VVdOUG8ybXgwTlY2NjBkZE1fT2ZNdnBHblh6VnIxeTVmSUZKNzJ5Q0Q5TWRsT3JBUVhUcTVucVFlT3ZWa3RCeVZRS2pnN2Zkd1RTLVNsMlNfTlJHYVhn?oc=5",
+      "source": "Next Investors",
+      "published_utc": "2026-06-11T07:00:00+00:00",
+      "query": "CBMM nióbio OR ferronióbio OR niobium",
+      "flag": "green",
+      "title_en": "SGQ produces separate high grade niobium AND rare earth concentrates in first flotation testwork - Next Investors",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Sh700bn niobium deal puts Tanzania in US supply chain - www.thecitizen.co.tz",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQanYxdzVrYi1rQ1FRSzRHcVN6RW9EcHhnZU5JdXlKSTJXMEFKSDVmUUJ0UU1XdzJHR3hxdEZZWmxKSDVSeER6Z2VseTB1dXZ4UlExYlpYX0pDNE9ySGxPa2pmcndudldSZFJRTWJJMTBjVENobXk5R3hoUnV1cGdxVEYxcUJnemlnUUkxbGFMM19wY2xRYlJxZnpGOVBBcXF0S1A3dmdTa1lHSjZmaHc?oc=5",
+      "source": "www.thecitizen.co.tz",
+      "published_utc": "2026-06-06T07:00:00+00:00",
+      "query": "Brazil ferroniobium OR ferronióbio export",
+      "flag": "green",
+      "title_en": "Sh700bn niobium deal puts Tanzania in US supply chain - www.thecitizen.co.tz",
       "title_en_source": "passthrough"
     },
     {
@@ -232,16 +252,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "Research centers and companies in Brazil finding new applications for niobium - Revista Pesquisa FAPESP",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSkpJZGZuUEE3aDlMakNMdEM5NVJaaWpTZzhlNVNsTVRyXzBEekdTOFY0TlBMeU9aVzdobkN6dFhNQ1RSWm9DbE9DYnJSMU1XSDZWZzRUWl9tR2FWT2tST1BHQUtYeE9LekRJZnVkYy1mU1FmTHp1YkVWck9ydjJWOVE5blRoX2VEOUg5M3pLUVpTSVN3MFpaYThOWE1YV2c5QUVXRnN0NUp4UG9VVHVNY0tNc1FyUQ?oc=5",
-      "source": "Revista Pesquisa FAPESP",
-      "published_utc": "2025-08-26T00:20:55+00:00",
-      "query": "Araxá CBMM OR nióbio",
-      "flag": "green",
-      "title_en": "Research centers and companies in Brazil finding new applications for niobium - Revista Pesquisa FAPESP",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "China's CMOC eyes more M&A opportunities in Africa, South America - Reuters",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeXhLWnNLS1lTMk5ISkJSUXdqaVBsMEdMX1kyVjFxYnVlYXBzaWdFLUpFNVh5UWFLVEVGZWFxc2o3WFVFWHNVSEtzNm0wMGIydmxsWnBDdVpISzE0MU9Id3JMcjAyRHB5LWtkemJvTE40U1lnQi1OdnVKd2dERTEtR3NxOVlLN0dHX1VaTmFEaE05OFQ0d3hrT2ZzNmFQSmRXeXZOYWFoVUV6ZTBaeUR4bFZwaXdFZw?oc=5",
       "source": "Reuters",
@@ -342,16 +352,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "CBMM to Showcase Niobium at SAE Brake - The BRAKE Report",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tenlTV3djb2ZLc01veTZWYk9tU0ZtMzJtWUdUblBxTTh2QjRIVDdHbVpyVzJZbjBHeDQ1X0dfT0NCRllmdVptcTdrXzhCbG95UXg4cDdzZ2xSbzBFNi1WbGx3OERfNEZoOFZUTmxlRlQweU0?oc=5",
-      "source": "The BRAKE Report",
-      "published_utc": "2023-11-10T08:00:00+00:00",
-      "query": "CBMM nióbio OR ferronióbio OR niobium",
-      "flag": "green",
-      "title_en": "CBMM to Showcase Niobium at SAE Brake - The BRAKE Report",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "CA2DM@NUS and CBMM develop advanced niobium-graphene batteries with 30-year lifecycles - Graphene-Info",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ3Z5azZLQWxqa3BQZmpyTFhzWnlpdzhkVEd3d2hlMUxRY3QtVUhPN3pDOXkzVzE5R1gwS2drMWV5Y3dES0xrLXI0bXNVRkFacG91V3VMOTl2RkwtZWJuREJXNFFvSF9EbWcycklpS181RUE5ZkVRcHJEVUl4eWloSkpGME54VTF3MUplSVZrRlVjWHlXa2psQkZIMU5MY3NK?oc=5",
       "source": "Graphene-Info",
@@ -359,6 +359,16 @@
       "query": "CBMM nióbio OR ferronióbio OR niobium",
       "flag": "green",
       "title_en": "CA2DM@NUS and CBMM develop advanced niobium-graphene batteries with 30-year lifecycles - Graphene-Info",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "CBMM plans new niobium oxide plant - Valor International",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOU0Y0TEhIOFdVRWVLbi1sWEhVVERMQlJMOGhoanpKUFlNQ19NU0pseXJ1WTg4MFVKT1VvaGp5blpXVnNvMGxRVUM2RWMxTDJoX3JwbjZyc2pmR2J5dXlsNzgtZkVidFhRaW54V2ZLblhUWGptcFpYSnFfdk5McTdtS1hYeEtadE9QcEtqalF2dm4xb0J5TTNXaWk2UGNXYzNOaW9hNdIBswFBVV95cUxNS29HbWtSV19BU1doajJaRTA0bkpqV3llMzdKMm1WclpRdDU1ZFRqRmQ1Y2dPNVZoOElfbWtJYXI4aVQ2d3NfRWduaGVRN3BsenQwekllc05QT2F2RENlVDZQUU1hYjh1R181bmNQME1VclR5VE5nVWdHVWV1Wk1PMVZFbzJlOU9ySDJYUnlMM05NZWkwb3dyekZOcG9JM3lyMmhTWUkwQlFqMDZya2w3eVF3QQ?oc=5",
+      "source": "Valor International",
+      "published_utc": "2022-07-06T07:00:00+00:00",
+      "query": "Araxá CBMM OR nióbio",
+      "flag": "green",
+      "title_en": "CBMM plans new niobium oxide plant - Valor International",
       "title_en_source": "passthrough"
     },
     {
@@ -399,16 +409,6 @@
       "query": "Araxá CBMM OR nióbio",
       "flag": "green",
       "title_en": "The niobium controversy - Revista Pesquisa FAPESP",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Boston Metal to trial molten oxide electrolysis on CBMM ore - International Mining",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ2lLT1NJVXdmV2VpRnRKTThfRmdmVWlPSDQ3OEVZWjB5d01JRVJSVWcwTmgxUmlCb095dzBZTnRqRnZGb2tVS2wzZ25DNWtfZUtrWUhOS0pzeGFuRWpoVUtxdmNTZTF4aG1fT1oxdENhYW1mY2RoaThzbDFYbmtodUp1MHY1YW1Ea3UxX0dCNk1JRTZJOHpRZg?oc=5",
-      "source": "International Mining",
-      "published_utc": "2020-05-04T07:00:00+00:00",
-      "query": "Araxá CBMM OR nióbio",
-      "flag": "green",
-      "title_en": "Boston Metal to trial molten oxide electrolysis on CBMM ore - International Mining",
       "title_en_source": "passthrough"
     }
   ],
