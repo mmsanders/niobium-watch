@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-08T03:53:28.405442+00:00",
+  "as_of_utc": "2026-12-08T11:41:34.215471+00:00",
   "source": "google_news_rss",
   "commodity": "palladium",
   "queries": [
@@ -304,6 +304,16 @@
       "title_en_source": "passthrough"
     },
     {
+      "title": "Sibanye challenges US over Russia palladium imports - MiningMX",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZWpqNWZyVGxLLXF2SXQ4XzVINTZGMGxTdWtDYUtSRzlGdmlNZ0pqbHNOSkFfbE5iR0NuWEFxcmkzVjlkdEJJLU11Zm1fQW8wNmtXZEM4U1kzd3FONXVldS1GcTFSOGpaX3dtY0ZvQnFZQkxkYUkwZVhJUU9PbDVfbG40S2xtOHBvTkJ4UnltRy1Ld3BPdHlWRFR3?oc=5",
+      "source": "MiningMX",
+      "published_utc": "2026-07-21T07:00:00+00:00",
+      "query": "palladium sanctions OR Russia palladium antidumping",
+      "flag": "green",
+      "title_en": "Sibanye challenges US over Russia palladium imports - MiningMX",
+      "title_en_source": "passthrough"
+    },
+    {
       "title": "Experts raise concerns as Russia shifts palladium refining closer to Finland - Yle",
       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE51WHNVeW1WdWtIeGtOMU1yRU1nYmpLV3FJcllGM0NEZGJlU0RKSDMydGFRbmMzUE1sQTVkMmxiRUZXUQ?oc=5",
       "source": "Yle",
@@ -381,16 +391,6 @@
       "query": "palladium sanctions OR Russia palladium antidumping",
       "flag": "yellow",
       "title_en": "US moves closer to prohibitive tariffs on Russian palladium - Reuters",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "US moves closer to prohibitive tariffs on Russian palladium - Mining.com",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZmZkWHdrX3QwRkstTEF0TjJCOTlLbTVHMGtoS25yZ1lBUzNiZTAxV2hMVnIwQU80MEJxanc0aFMzODB3R05jZG1nTEVsb29SNjBBYWxDR0I3Q0ZiWGRJS29tSjljWWxZNmRTSTg1YWtGRFJiRFlhZmUxcGR4N1hvWnlVZ0NmVXF4RkQzd0sxako?oc=5",
-      "source": "Mining.com",
-      "published_utc": "2026-05-21T07:00:00+00:00",
-      "query": "palladium sanctions OR Russia palladium antidumping",
-      "flag": "yellow",
-      "title_en": "US moves closer to prohibitive tariffs on Russian palladium - Mining.com",
       "title_en_source": "passthrough"
     },
     {
