@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-07T09:31:43.387532+00:00",
+  "as_of_utc": "2026-12-08T03:53:28.405442+00:00",
   "source": "google_news_rss",
   "commodity": "palladium",
   "queries": [
@@ -11,7 +11,7 @@
     "palladium sanctions OR Russia palladium antidumping",
     "Zimplats palladium OR South Africa load shedding PGM"
   ],
-  "item_count": 69,
+  "item_count": 70,
   "items": [
     {
       "title": "Palladium Price Forecast: Top Trends for Palladium in 2027 - Investing News Network",
@@ -344,6 +344,16 @@
       "title_en_source": "passthrough"
     },
     {
+      "title": "Global Palladium Market Size, Share & Forecast to 2034 - Market Data Forecast",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pUlRtQWUzUUltNXFtR0Y1OFhhYXM4ZFJnNUpiSlAwLVk5QTExYkczNVlpRUxiSl94bTBYNVdFN2xIamFGeGpJVFk0MzZUZUR0eURiMGFVdGo3Z3RVQ1FrY3owR3dHcjNxcmV2cEtyRHkwVUxa?oc=5",
+      "source": "Market Data Forecast",
+      "published_utc": "2026-07-01T07:00:00+00:00",
+      "query": "Amplats OR Anglo American Platinum palladium",
+      "flag": "green",
+      "title_en": "Global Palladium Market Size, Share & Forecast to 2034 - Market Data Forecast",
+      "title_en_source": "passthrough"
+    },
+    {
       "title": "Norilsk Nickel sees 2026 global palladium surplus of 300,000 oz - Mining.com",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM284YWNuVXlRZWVQbWw5eUVNTjlBbTNBNElRakFsVEpyd0ZzUndqVy1MTGM5UGZWdlh5SVBwTE5RMTNGaWpKUFNUWHpLS2xOZ2xqWnZtaVN5RnRVUThIdHZhOHV1cUwyZHoyLXZfbnpKVkNvSVhpUnVyOWhFc0xlcXBCOWNJNjJXc2pKeEVtbV9FSF9h?oc=5",
       "source": "Mining.com",
@@ -401,16 +411,6 @@
       "query": "Amplats OR Anglo American Platinum palladium",
       "flag": "green",
       "title_en": "Platinum, rhodium to outperform palladium in 2026, Metals Focus forecasts - Mining.com",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Fed Policy Dissent & Russian Palladium Tariffs Reprice Platinum Group Metals Beyond the Automotive Cycle - Crux Investor",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNUkyekJpSElSMWtvNUR4WHM2YkJkY2RKV0RkVldUNzJQYThhcHpwTlJVUmQ4ZHExNGFiZ3lxQ2FjVUxlcTlDbGthQ0NoR3pvbHE2LXhEemxEZjNxYjUzSFlrOTB6aThEcVBscnBEazc0ZE1HQkhIdGdHRHJQRTZMdk95U2JtdE1zcXFJZ05MVk1mek1LTTNjc2pDVTFqTy1aSlRwVXZabjN0M1ZLM0FSZE9RbjBaYmpPR1FmTTNIcmZzcU5jR2NTMzltcW5YZmdlbThB?oc=5",
-      "source": "Crux Investor",
-      "published_utc": "2026-05-07T07:00:00+00:00",
-      "query": "Norilsk Nickel palladium OR Nornickel palladium",
-      "flag": "yellow",
-      "title_en": "Fed Policy Dissent & Russian Palladium Tariffs Reprice Platinum Group Metals Beyond the Automotive Cycle - Crux Investor",
       "title_en_source": "passthrough"
     }
   ],
