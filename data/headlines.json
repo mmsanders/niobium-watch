@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-09T01:03:52.749692+00:00",
+  "as_of_utc": "2026-12-09T12:24:13.651924+00:00",
   "source": "google_news_rss",
   "commodity": "niobium",
   "queries": [
@@ -9,7 +9,7 @@
     "Niobec niobium OR niobium Quebec",
     "Brazil ferroniobium OR ferronióbio export"
   ],
-  "item_count": 49,
+  "item_count": 48,
   "items": [
     {
       "title": "Tantalum and Niobium | Who Leads Global Imports and Exports? - Shanghai Metals Market",
@@ -119,16 +119,6 @@
       "query": "Brazil ferroniobium OR ferronióbio export",
       "flag": "green",
       "title_en": "Ferroniobium Market | Global Market Analysis Report - 2036 - Fact.MR",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Sh700bn niobium deal puts Tanzania in US supply chain - www.thecitizen.co.tz",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQanYxdzVrYi1rQ1FRSzRHcVN6RW9EcHhnZU5JdXlKSTJXMEFKSDVmUUJ0UU1XdzJHR3hxdEZZWmxKSDVSeER6Z2VseTB1dXZ4UlExYlpYX0pDNE9ySGxPa2pmcndudldSZFJRTWJJMTBjVENobXk5R3hoUnV1cGdxVEYxcUJnemlnUUkxbGFMM19wY2xRYlJxZnpGOVBBcXF0S1A3dmdTa1lHSjZmaHc?oc=5",
-      "source": "www.thecitizen.co.tz",
-      "published_utc": "2026-06-06T07:00:00+00:00",
-      "query": "Brazil ferroniobium OR ferronióbio export",
-      "flag": "green",
-      "title_en": "Sh700bn niobium deal puts Tanzania in US supply chain - www.thecitizen.co.tz",
       "title_en_source": "passthrough"
     },
     {
@@ -262,6 +252,16 @@
       "title_en_source": "passthrough"
     },
     {
+      "title": "Research centers and companies in Brazil finding new applications for niobium - Revista Pesquisa FAPESP",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSkpJZGZuUEE3aDlMakNMdEM5NVJaaWpTZzhlNVNsTVRyXzBEekdTOFY0TlBMeU9aVzdobkN6dFhNQ1RSWm9DbE9DYnJSMU1XSDZWZzRUWl9tR2FWT2tST1BHQUtYeE9LekRJZnVkYy1mU1FmTHp1YkVWck9ydjJWOVE5blRoX2VEOUg5M3pLUVpTSVN3MFpaYThOWE1YV2c5QUVXRnN0NUp4UG9VVHVNY0tNc1FyUQ?oc=5",
+      "source": "Revista Pesquisa FAPESP",
+      "published_utc": "2025-08-26T00:20:55+00:00",
+      "query": "Araxá CBMM OR nióbio",
+      "flag": "green",
+      "title_en": "Research centers and companies in Brazil finding new applications for niobium - Revista Pesquisa FAPESP",
+      "title_en_source": "passthrough"
+    },
+    {
       "title": "China's CMOC eyes more M&A opportunities in Africa, South America - Reuters",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeXhLWnNLS1lTMk5ISkJSUXdqaVBsMEdMX1kyVjFxYnVlYXBzaWdFLUpFNVh5UWFLVEVGZWFxc2o3WFVFWHNVSEtzNm0wMGIydmxsWnBDdVpISzE0MU9Id3JMcjAyRHB5LWtkemJvTE40U1lnQi1OdnVKd2dERTEtR3NxOVlLN0dHX1VaTmFEaE05OFQ0d3hrT2ZzNmFQSmRXeXZOYWFoVUV6ZTBaeUR4bFZwaXdFZw?oc=5",
       "source": "Reuters",
@@ -382,16 +382,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "CBMM plans new niobium oxide plant - Valor International",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOU0Y0TEhIOFdVRWVLbi1sWEhVVERMQlJMOGhoanpKUFlNQ19NU0pseXJ1WTg4MFVKT1VvaGp5blpXVnNvMGxRVUM2RWMxTDJoX3JwbjZyc2pmR2J5dXlsNzgtZkVidFhRaW54V2ZLblhUWGptcFpYSnFfdk5McTdtS1hYeEtadE9QcEtqalF2dm4xb0J5TTNXaWk2UGNXYzNOaW9hNdIBswFBVV95cUxNS29HbWtSV19BU1doajJaRTA0bkpqV3llMzdKMm1WclpRdDU1ZFRqRmQ1Y2dPNVZoOElfbWtJYXI4aVQ2d3NfRWduaGVRN3BsenQwekllc05QT2F2RENlVDZQUU1hYjh1R181bmNQME1VclR5VE5nVWdHVWV1Wk1PMVZFbzJlOU9ySDJYUnlMM05NZWkwb3dyekZOcG9JM3lyMmhTWUkwQlFqMDZya2w3eVF3QQ?oc=5",
-      "source": "Valor International",
-      "published_utc": "2022-07-06T07:00:00+00:00",
-      "query": "Araxá CBMM OR nióbio",
-      "flag": "green",
-      "title_en": "CBMM plans new niobium oxide plant - Valor International",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "Magris acquisition of Niobec Niobium Mine - Torys LLP",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tc0d2YnNPZDF0N2Vta2ZSSEZ3cm5icDFYZE1VRU1vRnlEWmZSbi1iMDBBMGtZZXJkcmZDNGdoM1BNeXlGY1ZlOFB3UV9tNmc4UEdtV1hBNEtqMmVEVFdrLVZGRDR2Ykt4NmoxSmhlNTNBSm9uUklTNHc1Zw?oc=5",
       "source": "Torys LLP",
@@ -409,6 +399,16 @@
       "query": "Niobec niobium OR niobium Quebec",
       "flag": "green",
       "title_en": "Redpath completes largest raisebore by volume in the Americas at Niobec niobium mine in Quebec - International Mining",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "The niobium controversy - Revista Pesquisa FAPESP",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FVWl0RHdLelZZdWhwREJmejhqdjdBblVFVXZlVlZWaXJyenBLSDVEMmpEb3RRZnYxc2xaR2kzdXZnSmwwMkk1S3FSZFRvNmhucVJyZEpBQURmemFSOFNBdktDbm9WNDNIaG1LcHYwQUI?oc=5",
+      "source": "Revista Pesquisa FAPESP",
+      "published_utc": "2020-06-02T06:34:46+00:00",
+      "query": "Araxá CBMM OR nióbio",
+      "flag": "green",
+      "title_en": "The niobium controversy - Revista Pesquisa FAPESP",
       "title_en_source": "passthrough"
     }
   ],
