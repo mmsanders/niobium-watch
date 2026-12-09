@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-08T11:41:34.215471+00:00",
+  "as_of_utc": "2026-12-09T01:03:52.749692+00:00",
   "source": "google_news_rss",
   "commodity": "helium",
   "queries": [
@@ -13,16 +13,6 @@
   ],
   "item_count": 74,
   "items": [
-    {
-      "title": "Altura's helium push nears $2.1M close as auditor flags going-concern risk - Dealroom",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYlltMkVNWmNqLUtNX1hKMk9mU3JlMGQzSVpBM2JTLWRYcE92dmgybkY2U002LWc3OXhYT3hoVEd5LWo3d0c2YkhtN2tjeFkxR0pOZUo4VERlUmdZN1BuSHk0Ump6NzF4YkVaUGphOElFTlBHVHIybFVtVnB2QWVMc21OejFZRWMwOC1iTTRQalYyemlDeDVnSkZFM0NlaDdOY2pJYTQwUzRqUjA?oc=5",
-      "source": "Dealroom",
-      "published_utc": "2026-12-07T14:59:37+00:00",
-      "query": "Qatar helium OR QatarEnergy helium",
-      "flag": "green",
-      "title_en": "Altura's helium push nears $2.1M close as auditor flags going-concern risk - Dealroom",
-      "title_en_source": "passthrough"
-    },
     {
       "title": "Helium stocks run from Blue Star's first sales to Pulsar's Minnesota plant plan - Mugglehead Investment Magazine",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB3VjktaW12VW13Q3hxeVdDVHJrSUJPSzFnb2VhTDltc3ZBckFmd0VJQm1pT1lsT05UUVVuSmxpS3lCMDBLeFRUWHdaYzlwUQ?oc=5",
@@ -144,6 +134,16 @@
       "title_en_source": "passthrough"
     },
     {
+      "title": "Big opportunity to ‘boost the global footprint of Canadian helium’ with AI boom: economist - BNN Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYWtWb2swRzdQQTllU1Bka3FSMlN2R3FjTEthTG1qbEh1LV9ObUFmbm5ZNV9DUnUtMkYzTDF5d2kwMEVmVHNBdmhfUXNRZkRvcEt1ZC1naVppcW5Ja3c2clZiaDVSenlmeUU1c2tTb29SSUEtNTd1cTQweEoxMnhJZ0YtNnZQWjg5REVIdllBNzBtY19Hci1RMFN1dUFUbXFzejFuTS1zN2ZaSXBrRld6TGE5Y29DX3dJdTllaTdMd3hjaGd5Q3haaWhpQUR1YjNVai1ZWFFsb1lXOTlEczRQYTR4NA?oc=5",
+      "source": "BNN Bloomberg",
+      "published_utc": "2026-08-06T07:00:00+00:00",
+      "query": "helium Ras Laffan",
+      "flag": "green",
+      "title_en": "Big opportunity to ‘boost the global footprint of Canadian helium’ with AI boom: economist - BNN Bloomberg",
+      "title_en_source": "passthrough"
+    },
+    {
       "title": "Helium Shortage 5.0: Practical Strategies for Lab Managers - Lab Manager",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUGRzQVdIVFAxWlQwNUhSa3ZYd1g5Mk9OYU1LMG8zNTltTlN2VHNQdW5VVE1PbXhZVmRTbEZVOUlwVGdzelpPNUVEczRqeVV3UHhPeXBTN3AwaUtiUmVlSEtTaW0tbEZvdWpSbTR4TnhjU0hBYmpfaXpZTnQzTUVMa3dadFd5MjJFd2lQNQ?oc=5",
       "source": "Lab Manager",
@@ -158,7 +158,7 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeGVhblpkNGJBWnJTVko5NG1PTTBwbnFJOXJTbmxsZUd5bTRsa1E0czBGc1NxTjZMclAtTFdCWUxuRTZYdnBoTktOY3ppNlFWTjE5aDFwNWFzU19RWlRBTDYtOU45ZGtTY2RZUDJyTVBWd2tJZVYwS1o5RFZGdWZJVV9GSXdMeVJQNEFiQWEybkF6WDFMLXlBU3d3MW9CREEzVDNGNkZyTzNkVzRBenNZbUxB?oc=5",
       "source": "Environment+Energy Leader",
       "published_utc": "2026-07-23T07:00:00+00:00",
-      "query": "helium Ras Laffan",
+      "query": "Qatar helium OR QatarEnergy helium",
       "flag": "green",
       "title_en": "Qatar Helium Shock Keeps Asia's Chip Supply Under Pressure - Environment+Energy Leader",
       "title_en_source": "passthrough"

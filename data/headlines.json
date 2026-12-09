@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-08T11:41:34.215471+00:00",
+  "as_of_utc": "2026-12-09T01:03:52.749692+00:00",
   "source": "google_news_rss",
   "commodity": "niobium",
   "queries": [
@@ -9,8 +9,28 @@
     "Niobec niobium OR niobium Quebec",
     "Brazil ferroniobium OR ferronióbio export"
   ],
-  "item_count": 47,
+  "item_count": 49,
   "items": [
+    {
+      "title": "Tantalum and Niobium | Who Leads Global Imports and Exports? - Shanghai Metals Market",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdzdVbFRWaFhKVHIwbGpaVXNncUUzUG5fZ1lFT2VZRS1ybldJTjNZX0JWOEY0d1NfX2FPZ3VXWWlHVzYwMWFYbnlqRkRxd1pGcG9ndWNxWjJjNGxxakR3M0luSVREQlNlTThKN1BDaFR6bWIwWUJhaUJLdEZNTGF0Y1laaEtYWjFyTDJmRUVqQkxVSUNjLVBfdnNHT3ZieG82b1dqWE5jaVBQbVFMcEphREhGSC0zSDYwSTFNUmY3TG1WblZpc1p6TEp2cV8?oc=5",
+      "source": "Shanghai Metals Market",
+      "published_utc": "2026-12-08T15:25:00+00:00",
+      "query": "Brazil ferroniobium OR ferronióbio export",
+      "flag": "green",
+      "title_en": "Tantalum and Niobium | Who Leads Global Imports and Exports? - Shanghai Metals Market",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Ferro-niobium (HS: 720293) Product Trade, Exporters and Importers - The Observatory of Economic Complexity",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtQzhpWDhfZnNYa0dBalJyd0hRWlJLa0ZrRWtwSzJUZ0xlYkJydG82Q29WbUxnNjZoSWJnV1VBUUVFU3VZTzNUeTZUa0JzQVZoalBvb0k1UjM?oc=5",
+      "source": "The Observatory of Economic Complexity",
+      "published_utc": "2026-12-03T15:23:07+00:00",
+      "query": "Brazil ferroniobium OR ferronióbio export",
+      "flag": "green",
+      "title_en": "Ferro-niobium (HS: 720293) Product Trade, Exporters and Importers - The Observatory of Economic Complexity",
+      "title_en_source": "passthrough"
+    },
     {
       "title": "NiobiumX Mining Inc. (OTCQB: NIOXF): Niobium Is Behind US Missiles and Next-Generation AI Chips. The US Imports All of It. - TradingView",
       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOb2U0WDZObVo4ZjVQZS0tU1AxWGNoVzVYdVF0REg2U013cDYyeUpvbWxDNzJFM0F6OXQzTU1JaUNVMWZwQWlIbEVEaW84azVjVE50ZlFqUk9xZ3hIaVhYeGpoVFhnV3hIMFl5VHdYRzlCaXcwV0xjdkJfc25LbkwxMG9xa2hlcVJ0WGhUQkx5UFRhVl9tRUtuWmZqZHdfTE9qU0tpM1ZVcFI3WmVzZGxnNGxaZWdyQ0NPV1VmdDlnVVp1cTdPZXpWTFYxNWtkNlFmUXpZSkk2QXZkZUVka0lnV2dnQy1HUFVrM0NDM2F1ZEMtV1R5M3B5RjI4Z01UOVNsUHk5SVBfTkE?oc=5",
@@ -72,16 +92,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "NiobiumX Mining Inc. Commences Trading on the Canadian Securities Exchange Under the Symbol \"NIOX\", Completing Its Transition to a Niobium and Rare Earth Exploration Company Focused on Quebec's Saguenay Region - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTmViZGdWcHptZEJqVUtSUDZJc3hFemllckl3dVNXMmxNLVJCdWNBMmM1SEQ5MTN5UUpKa2dvNjRNWkVZOGdsV2pHaG5ad1ZzOGo3QkQxUHVHX3U3YVhzSFBGTHNmLTh0WWZEMzcweUlZRkdqbWtoc0x2OEJ2ZjBtUHZuWWFzdHlyd1k1NVQ2X2Y1RDRvcG9uRlVHUVRkc0tkejZVUQ?oc=5",
-      "source": "Yahoo Finance",
-      "published_utc": "2026-07-29T07:00:00+00:00",
-      "query": "Niobec niobium OR niobium Quebec",
-      "flag": "green",
-      "title_en": "NiobiumX Mining Inc. Commences Trading on the Canadian Securities Exchange Under the Symbol \"NIOX\", Completing Its Transition to a Niobium and Rare Earth Exploration Company Focused on Quebec's Saguenay Region - Yahoo Finance",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "Critical Minerals: Global Niobium Supply & Demand - Geopolitical Monitor",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSFp0OWk4LXFCYWNuMnVIZVN4LVFfbC1JZmdSRUVzUnZicDRVZ0FtTmh0UzBVQUh0a0w0cm55YWFuWk1VN04yNVlqTnlYbXFMc0w1Mno3VlYyUHRRanNJNjhOZzNJUGx1REZiM19xZE01YlRzTkRvRG4xcUlwRWtyYTczMXdWcDRTaWNB?oc=5",
       "source": "Geopolitical Monitor",
@@ -109,16 +119,6 @@
       "query": "Brazil ferroniobium OR ferronióbio export",
       "flag": "green",
       "title_en": "Ferroniobium Market | Global Market Analysis Report - 2036 - Fact.MR",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "SGQ produces separate high grade niobium AND rare earth concentrates in first flotation testwork - Next Investors",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQczJON05BR3h4aXBLT2pnWGVzMF95NXhEdVE4QlpGc0NRV2VWdHcxSnZjSTYxc1lyY2ZSNGNCQ0VmcHhxLWlPamx5QVRoeVp4anJacUduN1d5WnlnV05xVlYzakJmNW5wWHFKdzNzclc1TU9ienh4QWs2VVdOUG8ybXgwTlY2NjBkZE1fT2ZNdnBHblh6VnIxeTVmSUZKNzJ5Q0Q5TWRsT3JBUVhUcTVucVFlT3ZWa3RCeVZRS2pnN2Zkd1RTLVNsMlNfTlJHYVhn?oc=5",
-      "source": "Next Investors",
-      "published_utc": "2026-06-11T07:00:00+00:00",
-      "query": "CBMM nióbio OR ferronióbio OR niobium",
-      "flag": "green",
-      "title_en": "SGQ produces separate high grade niobium AND rare earth concentrates in first flotation testwork - Next Investors",
       "title_en_source": "passthrough"
     },
     {
@@ -229,6 +229,16 @@
       "query": "Araxá CBMM OR nióbio",
       "flag": "green",
       "title_en": "Codemig, CBMM renew niobium deal until 2070 - Valor International",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "First American Uranium makes Quebec debut with critical minerals acquisition - Mining Weekly",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNY1JXNV9CXzV3NWRsamxQdzhsZHBBdWNROTRfQlpyVHVlRGViMHdXNWc1MFI2aDQxY0l4VW0zTWFqR0FiUHJJX3U1NXUxeHJxWjJnb0xHNHdpTTRhdUd3TVlKYU93SGU5NDNPTGlIejJiSGJjdklsdVVUSnpYZDBtZ1JWU282M1dSeGtRZW9OQldTYXZ5UTZ2LUJrOWMzb2FNMkw1NUxKQjVsVmtNRTNiNEp4YWcwVXBFTTFUMjMySUhJZw?oc=5",
+      "source": "Mining Weekly",
+      "published_utc": "2025-10-08T07:00:00+00:00",
+      "query": "Niobec niobium OR niobium Quebec",
+      "flag": "green",
+      "title_en": "First American Uranium makes Quebec debut with critical minerals acquisition - Mining Weekly",
       "title_en_source": "passthrough"
     },
     {
@@ -352,6 +362,16 @@
       "title_en_source": "passthrough"
     },
     {
+      "title": "CBMM to Showcase Niobium at SAE Brake - The BRAKE Report",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tenlTV3djb2ZLc01veTZWYk9tU0ZtMzJtWUdUblBxTTh2QjRIVDdHbVpyVzJZbjBHeDQ1X0dfT0NCRllmdVptcTdrXzhCbG95UXg4cDdzZ2xSbzBFNi1WbGx3OERfNEZoOFZUTmxlRlQweU0?oc=5",
+      "source": "The BRAKE Report",
+      "published_utc": "2023-11-10T08:00:00+00:00",
+      "query": "CBMM nióbio OR ferronióbio OR niobium",
+      "flag": "green",
+      "title_en": "CBMM to Showcase Niobium at SAE Brake - The BRAKE Report",
+      "title_en_source": "passthrough"
+    },
+    {
       "title": "CA2DM@NUS and CBMM develop advanced niobium-graphene batteries with 30-year lifecycles - Graphene-Info",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ3Z5azZLQWxqa3BQZmpyTFhzWnlpdzhkVEd3d2hlMUxRY3QtVUhPN3pDOXkzVzE5R1gwS2drMWV5Y3dES0xrLXI0bXNVRkFacG91V3VMOTl2RkwtZWJuREJXNFFvSF9EbWcycklpS181RUE5ZkVRcHJEVUl4eWloSkpGME54VTF3MUplSVZrRlVjWHlXa2psQkZIMU5MY3NK?oc=5",
       "source": "Graphene-Info",
@@ -359,6 +379,16 @@
       "query": "CBMM nióbio OR ferronióbio OR niobium",
       "flag": "green",
       "title_en": "CA2DM@NUS and CBMM develop advanced niobium-graphene batteries with 30-year lifecycles - Graphene-Info",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "CBMM plans new niobium oxide plant - Valor International",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOU0Y0TEhIOFdVRWVLbi1sWEhVVERMQlJMOGhoanpKUFlNQ19NU0pseXJ1WTg4MFVKT1VvaGp5blpXVnNvMGxRVUM2RWMxTDJoX3JwbjZyc2pmR2J5dXlsNzgtZkVidFhRaW54V2ZLblhUWGptcFpYSnFfdk5McTdtS1hYeEtadE9QcEtqalF2dm4xb0J5TTNXaWk2UGNXYzNOaW9hNdIBswFBVV95cUxNS29HbWtSV19BU1doajJaRTA0bkpqV3llMzdKMm1WclpRdDU1ZFRqRmQ1Y2dPNVZoOElfbWtJYXI4aVQ2d3NfRWduaGVRN3BsenQwekllc05QT2F2RENlVDZQUU1hYjh1R181bmNQME1VclR5VE5nVWdHVWV1Wk1PMVZFbzJlOU9ySDJYUnlMM05NZWkwb3dyekZOcG9JM3lyMmhTWUkwQlFqMDZya2w3eVF3QQ?oc=5",
+      "source": "Valor International",
+      "published_utc": "2022-07-06T07:00:00+00:00",
+      "query": "Araxá CBMM OR nióbio",
+      "flag": "green",
+      "title_en": "CBMM plans new niobium oxide plant - Valor International",
       "title_en_source": "passthrough"
     },
     {
@@ -372,16 +402,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "Ferro-niobium (HS: 720293) Product Trade, Exporters and Importers - The Observatory of Economic Complexity",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtQzhpWDhfZnNYa0dBalJyd0hRWlJLa0ZrRWtwSzJUZ0xlYkJydG82Q29WbUxnNjZoSWJnV1VBUUVFU3VZTzNUeTZUa0JzQVZoalBvb0k1UjM?oc=5",
-      "source": "The Observatory of Economic Complexity",
-      "published_utc": "2022-05-05T21:20:52+00:00",
-      "query": "Brazil ferroniobium OR ferronióbio export",
-      "flag": "green",
-      "title_en": "Ferro-niobium (HS: 720293) Product Trade, Exporters and Importers - The Observatory of Economic Complexity",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "Redpath completes largest raisebore by volume in the Americas at Niobec niobium mine in Quebec - International Mining",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeVp6VTlOa0ZLMmo2amVzVjYxMm9zWXA3eU45UlpDSWtsREFsZWJKamdsZXRyQVRtaW9zUW11WC1DYlFUTS0zV0hyNFZMT25QRjdfMGtkSDdhRWJTdUE4U25aYlU4ZE1kTmtnOG5pempQREhidVZsRTVZazVHcGplTDljbXJMRFNyQ1ZDMVR3TldJdENfenVJNnBMMTJ4dFVRbXl3ZUkyLUVKVklfc3BvSWtR?oc=5",
       "source": "International Mining",
@@ -389,26 +409,6 @@
       "query": "Niobec niobium OR niobium Quebec",
       "flag": "green",
       "title_en": "Redpath completes largest raisebore by volume in the Americas at Niobec niobium mine in Quebec - International Mining",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "The niobium controversy - Revista Pesquisa FAPESP",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FVWl0RHdLelZZdWhwREJmejhqdjdBblVFVXZlVlZWaXJyenBLSDVEMmpEb3RRZnYxc2xaR2kzdXZnSmwwMkk1S3FSZFRvNmhucVJyZEpBQURmemFSOFNBdktDbm9WNDNIaG1LcHYwQUI?oc=5",
-      "source": "Revista Pesquisa FAPESP",
-      "published_utc": "2020-06-02T06:34:46+00:00",
-      "query": "Araxá CBMM OR nióbio",
-      "flag": "green",
-      "title_en": "The niobium controversy - Revista Pesquisa FAPESP",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Boston Metal to trial molten oxide electrolysis on CBMM ore - International Mining",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ2lLT1NJVXdmV2VpRnRKTThfRmdmVWlPSDQ3OEVZWjB5d01JRVJSVWcwTmgxUmlCb095dzBZTnRqRnZGb2tVS2wzZ25DNWtfZUtrWUhOS0pzeGFuRWpoVUtxdmNTZTF4aG1fT1oxdENhYW1mY2RoaThzbDFYbmtodUp1MHY1YW1Ea3UxX0dCNk1JRTZJOHpRZg?oc=5",
-      "source": "International Mining",
-      "published_utc": "2020-05-04T07:00:00+00:00",
-      "query": "Araxá CBMM OR nióbio",
-      "flag": "green",
-      "title_en": "Boston Metal to trial molten oxide electrolysis on CBMM ore - International Mining",
       "title_en_source": "passthrough"
     }
   ],
