@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-10T05:22:16.433347+00:00",
+  "as_of_utc": "2026-12-10T15:06:43.290572+00:00",
   "source": "google_news_rss",
   "commodity": "palladium",
   "queries": [
@@ -11,7 +11,7 @@
     "palladium sanctions OR Russia palladium antidumping",
     "Zimplats palladium OR South Africa load shedding PGM"
   ],
-  "item_count": 66,
+  "item_count": 67,
   "items": [
     {
       "title": "U.S. imports from Russia were up 59% in October, with uranium and palladium leading the way - https://theins.press/en",
@@ -31,6 +31,16 @@
       "query": "palladium supply OR palladium shortage",
       "flag": "green",
       "title_en": "Palladium Price Forecast: Top Trends for Palladium in 2027 - Investing News Network",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "China's palladium imports from Russia fall 70% in September as prices halve - IntelliNews",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYm56Q0NyTU4wNU1NeHBpREpRZkJJLXBHb1ZKclcwcjRoR3JUMmtZLUxneXl5Z2s1N2RaZHlfcF9BMFhpa3MwQlVGRnFqU2tSNmlfS3Y4NHFwamx1bENJSW53RlVDS2VrWm44bTJkd3JBYWx0M2JKZExCa0pFOFUzdHFkN1o1aWFpZlVZLTB5V2xCTXREYy0xZVdrSFhuMXVOV0lJVWxwaDZrUWRXOThR?oc=5",
+      "source": "IntelliNews",
+      "published_utc": "2026-11-05T08:00:00+00:00",
+      "query": "palladium sanctions OR Russia palladium antidumping",
+      "flag": "green",
+      "title_en": "China's palladium imports from Russia fall 70% in September as prices halve - IntelliNews",
       "title_en_source": "passthrough"
     },
     {
@@ -234,13 +244,13 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "Implats Hikes Dividend as Profit Soars on Platinum Price Rally - Bloomberg.com",
+      "title": "Implats Hikes Dividend as Profit Soars on Platinum Price Rally - Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVjkxVVBSQmhGNVR4LVMtX3RTbHRiSldvRGRXRXFBOExUTlJXaWJjTHRXUmJ0ZzMySGIycVdFMDJybXYybU1DOWhEUlloYUk2UUNsdUJSalphRkx6d0Z5blpyR2xwWWtnUHRlZ0Q4eGE0bVJVSEhYV0JCQlRwdFV0Yy1obFRpQ1JCd0RidUlkMGZLel9RMERKbl9mMHhYYWNiTDQwNVZGT3lYcjVfaHdERktzYw?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "published_utc": "2026-09-02T07:00:00+00:00",
       "query": "Impala Platinum PGM OR Impala palladium",
       "flag": "green",
-      "title_en": "Implats Hikes Dividend as Profit Soars on Platinum Price Rally - Bloomberg.com",
+      "title_en": "Implats Hikes Dividend as Profit Soars on Platinum Price Rally - Bloomberg",
       "title_en_source": "passthrough"
     },
     {
@@ -401,16 +411,6 @@
       "query": "palladium supply OR palladium shortage",
       "flag": "green",
       "title_en": "Structural Supply Deficits Forecast to Continue Driving Platinum Group Metal Prices Higher - Medium",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Fed Policy Dissent & Russian Palladium Tariffs Reprice Platinum Group Metals Beyond the Automotive Cycle - Crux Investor",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNUkyekJpSElSMWtvNUR4WHM2YkJkY2RKV0RkVldUNzJQYThhcHpwTlJVUmQ4ZHExNGFiZ3lxQ2FjVUxlcTlDbGthQ0NoR3pvbHE2LXhEemxEZjNxYjUzSFlrOTB6aThEcVBscnBEazc0ZE1HQkhIdGdHRHJQRTZMdk95U2JtdE1zcXFJZ05MVk1mek1LTTNjc2pDVTFqTy1aSlRwVXZabjN0M1ZLM0FSZE9RbjBaYmpPR1FmTTNIcmZzcU5jR2NTMzltcW5YZmdlbThB?oc=5",
-      "source": "Crux Investor",
-      "published_utc": "2026-05-07T07:00:00+00:00",
-      "query": "Norilsk Nickel palladium OR Nornickel palladium",
-      "flag": "yellow",
-      "title_en": "Fed Policy Dissent & Russian Palladium Tariffs Reprice Platinum Group Metals Beyond the Automotive Cycle - Crux Investor",
       "title_en_source": "passthrough"
     }
   ],
