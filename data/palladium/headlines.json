@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-10T15:06:43.290572+00:00",
+  "as_of_utc": "2026-12-11T07:23:08.370625+00:00",
   "source": "google_news_rss",
   "commodity": "palladium",
   "queries": [
@@ -11,7 +11,7 @@
     "palladium sanctions OR Russia palladium antidumping",
     "Zimplats palladium OR South Africa load shedding PGM"
   ],
-  "item_count": 67,
+  "item_count": 66,
   "items": [
     {
       "title": "U.S. imports from Russia were up 59% in October, with uranium and palladium leading the way - https://theins.press/en",
@@ -174,16 +174,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "Platinum Market Tightens: Deficit Continues in 2026 - Investing News Network",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wRTg3aUhOWWFNdkwtVEZGZGlzNjByekxJV19jLVpQTTlfOXZqb0dzSy1TSmR5ejlOdkZORDhJNmF6RkJZdTlIMGFlWFVTVUJQQnNGNlFZUmZpeXM4WEM3UUhuNmpvYVE?oc=5",
-      "source": "Investing News Network",
-      "published_utc": "2026-09-13T07:00:00+00:00",
-      "query": "palladium supply OR palladium shortage",
-      "flag": "green",
-      "title_en": "Platinum Market Tightens: Deficit Continues in 2026 - Investing News Network",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "BMI cuts platinum, palladium price forecasts as car sales shrink and South African supply recovers - Mining.com",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORl9MMGlDeXluN3FzT2JHRTVNUGFfbjhOQzliYTFnUEFUQnlvSXVMcE1reFpmcHFzbUVSZlg0WVAzMVdQRVRfZ0djWGFnVE1DU1JZSGhvMlZybzEtdDBWTUY1THNaSFB3cmg5V0FtVDQ1aWFBZ3Jqa2pScHVQY3pzMGNUVHVkZ0dvbC1yRWtSSHZEYVdGOU0wNmpBUlNKTG9zajFkam1wR0VQWnN0bW5LUm9qWVFYNG9mRVUzeDZHbUk?oc=5",
       "source": "Mining.com",
@@ -274,13 +264,23 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "Sibanye Stillwater warns it may shut some U.S. PGM operations if workers strike (SBSW:NYSE) - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOTYzcWh3QUpNZTJaYzRTTUZpbk1PSXlUU1pVM3FVcTlONFJYbGNmREpZYnpUN0hSTnV2akdRX2ZEeURIbVRoN0dmZW9iR0xCcDBYUXBjczgyTVR0djdCYVF5NjFCV3Y2ZVJUVzF0cFo4RGlISERtc1djeldpR0Rsc0FRUHJfeDVvQnZlWkRiTW44RnVWRTZWa2l4YVZoS2pkNXJJYk9FQkNtaUFsbWR5SnE2dGl1QQ?oc=5",
-      "source": "Seeking Alpha",
+      "title": "Sibanye-Stillwater warns US mine may close if workers oppose plan - MiningMX",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLVVXY2JfM0pnR2ZmelZTcm5QeGxjaTk0VlA4OF83QlJmNW1oTlVQMEg0WURzbXcyS0VPOEF2MlVSWWhNZ2g5cVR3SHI4OFhkVjRaSjN3LWtLWl94Znc4Mmw0VTZXbUFIX01ZUm5wSHdJTUdMckZ3dy1VQVNLMjlWMWtiYUV2UWdaR2xZcm0wZFR0RVJQMEJsY2VSbGhjQS1uRk16U05BZEdvTzFH?oc=5",
+      "source": "MiningMX",
       "published_utc": "2026-09-02T07:00:00+00:00",
       "query": "Sibanye Stillwater palladium OR East Boulder",
-      "flag": "red",
-      "title_en": "Sibanye Stillwater warns it may shut some U.S. PGM operations if workers strike (SBSW:NYSE) - Seeking Alpha",
+      "flag": "green",
+      "title_en": "Sibanye-Stillwater warns US mine may close if workers oppose plan - MiningMX",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Russia’s Nornickel recommends 6-month dividend of 1.85 roubles a share - Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWMyYjB4RndRT25kOFd3c3ZhLThNV3o5U0VDTE5xZVdvS3pVNTNnNVlaVGpFZFJHRTVUb1BoTE9kTGpLaHBtWUloXzg3Vld2VWJfckM4eHhndjEwRmhsa05yR2k4YjRKQUt4SDVCU0xQVU9nMWdFVnFyT1IxUWNGOFB4YzJPWTdOa0szUVA5UEtRdzV6ZUY5X3NTMUY0QQ?oc=5",
+      "source": "Mining.com",
+      "published_utc": "2026-08-26T07:00:00+00:00",
+      "query": "Norilsk Nickel palladium OR Nornickel palladium",
+      "flag": "green",
+      "title_en": "Russia’s Nornickel recommends 6-month dividend of 1.85 roubles a share - Mining.com",
       "title_en_source": "passthrough"
     },
     {
@@ -328,7 +328,7 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZWpqNWZyVGxLLXF2SXQ4XzVINTZGMGxTdWtDYUtSRzlGdmlNZ0pqbHNOSkFfbE5iR0NuWEFxcmkzVjlkdEJJLU11Zm1fQW8wNmtXZEM4U1kzd3FONXVldS1GcTFSOGpaX3dtY0ZvQnFZQkxkYUkwZVhJUU9PbDVfbG40S2xtOHBvTkJ4UnltRy1Ld3BPdHlWRFR3?oc=5",
       "source": "MiningMX",
       "published_utc": "2026-07-21T07:00:00+00:00",
-      "query": "palladium sanctions OR Russia palladium antidumping",
+      "query": "Norilsk Nickel palladium OR Nornickel palladium",
       "flag": "green",
       "title_en": "Sibanye challenges US over Russia palladium imports - MiningMX",
       "title_en_source": "passthrough"
@@ -368,7 +368,7 @@
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pUlRtQWUzUUltNXFtR0Y1OFhhYXM4ZFJnNUpiSlAwLVk5QTExYkczNVlpRUxiSl94bTBYNVdFN2xIamFGeGpJVFk0MzZUZUR0eURiMGFVdGo3Z3RVQ1FrY3owR3dHcjNxcmV2cEtyRHkwVUxa?oc=5",
       "source": "Market Data Forecast",
       "published_utc": "2026-07-01T07:00:00+00:00",
-      "query": "Amplats OR Anglo American Platinum palladium",
+      "query": "Norilsk Nickel palladium OR Nornickel palladium",
       "flag": "green",
       "title_en": "Global Palladium Market Size, Share & Forecast to 2034 - Market Data Forecast",
       "title_en_source": "passthrough"
@@ -381,6 +381,16 @@
       "query": "Norilsk Nickel palladium OR Nornickel palladium",
       "flag": "green",
       "title_en": "Norilsk Nickel sees 2026 global palladium surplus of 300,000 oz - Mining.com",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Sibanye-Stillwater Montana mine staffing in recovery amid Russian import uncertainty - Bozeman Daily Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNUFVNcEJGNUdaYkE3Vzk3YnJXMThMZ2R5TkNvVksweC10bzFXWmxjYUJ4QlhKdlFHV21MQ2tVWGxxQW55WXloYkNRc0FQZTItWVdtU3EyMFZad0dTVGhSX3V3dFhJcVJRaV80VjNSeWVGVXV2QWhvemZnVkdPTVl6X3N6OFl3WGxlYmt6bXROVlVfUFVRc2QzZVNEQk9fYUk0eVFPTVlGWWtFMXNEY281Mjc2TnpTX0dMbmRoU2Z2M1ZPeWY3cmFma1FuanB4SnpoWFVxa2tPMU9yYldWekdGRk1QdUYwV19MZlF5R0dMTDJ2NTNFa1JlWWU0QkoxM29BakFQaHJRVQ?oc=5",
+      "source": "Bozeman Daily Chronicle",
+      "published_utc": "2026-06-16T07:00:00+00:00",
+      "query": "palladium sanctions OR Russia palladium antidumping",
+      "flag": "green",
+      "title_en": "Sibanye-Stillwater Montana mine staffing in recovery amid Russian import uncertainty - Bozeman Daily Chronicle",
       "title_en_source": "passthrough"
     },
     {
@@ -401,16 +411,6 @@
       "query": "palladium sanctions OR Russia palladium antidumping",
       "flag": "yellow",
       "title_en": "US moves closer to prohibitive tariffs on Russian palladium - Reuters",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Structural Supply Deficits Forecast to Continue Driving Platinum Group Metal Prices Higher - Medium",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVmI5NDk5bFY3azlsanBVWTJHTzhNRzBsVXZhTHh2MS1WWHQ4THZaSDhjYWdtNVVneHdPd2FTMDR6R0YyRmJzR1hIaEZrRldXa2R3QW1ZUzlCUGdzN0o1bnNsZUJsLXJvZkxwRF9zcWNONDhPUXE1bUFuOEVJMUZVQmtwX1hTUS1ZMGlBZnZMdmJjZ3ZValdJRG5vTlY5UXg5NUFfUGg0U0dpUUpCb1R3YnBBQnlhUUdZLUo0MkNYUWR6LUZJOGQ3WGlPbzBQcW9UTnF2ME91bVpMdw?oc=5",
-      "source": "Medium",
-      "published_utc": "2026-05-19T07:00:00+00:00",
-      "query": "palladium supply OR palladium shortage",
-      "flag": "green",
-      "title_en": "Structural Supply Deficits Forecast to Continue Driving Platinum Group Metal Prices Higher - Medium",
       "title_en_source": "passthrough"
     }
   ],

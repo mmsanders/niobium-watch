@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-10T15:06:43.290572+00:00",
+  "as_of_utc": "2026-12-11T07:23:08.370625+00:00",
   "source": "google_news_rss",
   "commodity": "niobium",
   "queries": [
@@ -19,6 +19,16 @@
       "query": "Brazil ferroniobium OR ferronióbio export",
       "flag": "green",
       "title_en": "Ferro-niobium (HS: 720293) Product Trade, Exporters and Importers - The Observatory of Economic Complexity",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "NiobiumX Mining Inc. (OTCQB: NIOXF): Niobium Is Behind US - GlobeNewswire",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNdVN2TTBQSkRxUjl5TFV0alItTmtTWjgtODR2MkZKVWx4bHZ3bDlpYTB0cjZwWmJEOWJfX2ZxV0k0aVA0T1g1UzFJbmg3RHdxZ1B2RjNDVHF0NnA0RWdlZm5yYmpkeGtldGNtVy15bE5QUEdtbjd4YjVLX3IzRTc1VHlrdzc0V2tETmloN0JFMmRHSEpKQ0F0WGV3UEItM2FSd3ZwNkJYVzJIYlhFSXhidk9PTy1NUDZsS3ppQ0JJRG9DNHJ0QmcydGV5SFYxNDBXSG9rVklVcGkyVWZ3NEl4X0ZXWHQ2SFFrb1ZKQmJabVlLUV92OXF1MVBRVEE4ZlFoSC10YlV2RzNyeWFqQmstOXMteGlRQQ?oc=5",
+      "source": "GlobeNewswire",
+      "published_utc": "2026-11-23T17:30:08+00:00",
+      "query": "Niobec niobium OR niobium Quebec",
+      "flag": "green",
+      "title_en": "NiobiumX Mining Inc. (OTCQB: NIOXF): Niobium Is Behind US - GlobeNewswire",
       "title_en_source": "passthrough"
     },
     {
@@ -139,16 +149,6 @@
       "query": "CBMM nióbio OR ferronióbio OR niobium",
       "flag": "green",
       "title_en": "JFE Steel, Nippon Steel, Sojitz, JOGMEC, POSCO and NPS Form Japan-Korea PartnershipGroup to Invest in Brazilian Producer of Niobium, Critical Alloying Element for High-Grade Steel Products : 2010 News Releases | Japan Organization for Metals and En - www.jogmec.go.jp",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "NioBay Announces a New Resource Estimate on Its Crevier Project - Investing News Network",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdnNKS2RoSGQwVjhkZzItVGZwTXNEZHlXMXhueGRlV0lkVkU0NzMycjVBTVhpOEJyMFJRSFdBRE43TUlvMHNRSmVMSnVVRUxGOE81NHQ5MnBnd0V1Q1dTTGE0MDVsR3FuUXZHTklxeGxMSU84NjFPN3llcERBbXpycFBneUZoWDBSN1lkNEc0Z0lrQVBo?oc=5",
-      "source": "Investing News Network",
-      "published_utc": "2026-02-25T08:00:00+00:00",
-      "query": "Niobec niobium OR niobium Quebec",
-      "flag": "green",
-      "title_en": "NioBay Announces a New Resource Estimate on Its Crevier Project - Investing News Network",
       "title_en_source": "passthrough"
     },
     {
