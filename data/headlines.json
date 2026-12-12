@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-12T07:19:24.980477+00:00",
+  "as_of_utc": "2026-12-12T15:24:47.274195+00:00",
   "source": "google_news_rss",
   "commodity": "niobium",
   "queries": [
@@ -29,16 +29,6 @@
       "query": "Niobec niobium OR niobium Quebec",
       "flag": "green",
       "title_en": "NiobiumX Mining Inc. (OTCQB: NIOXF): Niobium Is Behind US - GlobeNewswire",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Australia could emerge as major niobium producer as WA1 outlines A$2.5 billion project - Proactive Investors Australia",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVkpjMnF2NU14Z0dMX3E2eFh1UHF1SUVYSWkxZU1rRnd2Q3R5MmxETk5GSHJnS3ZHZFhILVV1R0dURmYtem1QU2RtYVRQVFdWY2w4SUJmTnF4cl9CWHRpVzhLQ1VMZ0VpWXlYRlpQYzZDUjFZczlBOXN4ejhPbUxmUjVtdkNQZWx5eEswMFNyeHJ5NVVoSDFOOE9kZVBFYmQydTdVeGNobndiSHV2SHlYYWlnTDFScGZ6eXJReDh3?oc=5",
-      "source": "Proactive Investors Australia",
-      "published_utc": "2026-11-18T08:00:00+00:00",
-      "query": "Brazil ferroniobium OR ferronióbio export",
-      "flag": "green",
-      "title_en": "Australia could emerge as major niobium producer as WA1 outlines A$2.5 billion project - Proactive Investors Australia",
       "title_en_source": "passthrough"
     },
     {
@@ -379,6 +369,16 @@
       "query": "CBMM nióbio OR ferronióbio OR niobium",
       "flag": "green",
       "title_en": "CA2DM@NUS and CBMM develop advanced niobium-graphene batteries with 30-year lifecycles - Graphene-Info",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Ferro-niobium in Turkey Trade - The Observatory of Economic Complexity",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Odkd3YWJGaE11cFppNTM3bDFDZVFPTnR3Yzl4b1pqbnN0VVQ0eUotTFI2Nml4OHQyc3NfODQ5ZzUxYkN4R0hqOV8wS1JBa2pFbEJBd2dLMWg5UUhRa25nNDR0ZEhKUXV2YW9XbWV4ZHl6OWJ6QnY3d0hKYmNQZw?oc=5",
+      "source": "The Observatory of Economic Complexity",
+      "published_utc": "2022-10-19T19:07:49+00:00",
+      "query": "Brazil ferroniobium OR ferronióbio export",
+      "flag": "green",
+      "title_en": "Ferro-niobium in Turkey Trade - The Observatory of Economic Complexity",
       "title_en_source": "passthrough"
     },
     {

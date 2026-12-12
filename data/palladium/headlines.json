@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-12T07:19:24.980477+00:00",
+  "as_of_utc": "2026-12-12T15:24:47.274195+00:00",
   "source": "google_news_rss",
   "commodity": "palladium",
   "queries": [
@@ -11,7 +11,7 @@
     "palladium sanctions OR Russia palladium antidumping",
     "Zimplats palladium OR South Africa load shedding PGM"
   ],
-  "item_count": 65,
+  "item_count": 66,
   "items": [
     {
       "title": "U.S. imports from Russia were up 59% in October, with uranium and palladium leading the way - https://theins.press/en",
@@ -34,13 +34,13 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "China's palladium imports from Russia fall 70% in September as prices halve - IntelliNews",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYm56Q0NyTU4wNU1NeHBpREpRZkJJLXBHb1ZKclcwcjRoR3JUMmtZLUxneXl5Z2s1N2RaZHlfcF9BMFhpa3MwQlVGRnFqU2tSNmlfS3Y4NHFwamx1bENJSW53RlVDS2VrWm44bTJkd3JBYWx0M2JKZExCa0pFOFUzdHFkN1o1aWFpZlVZLTB5V2xCTXREYy0xZVdrSFhuMXVOV0lJVWxwaDZrUWRXOThR?oc=5",
+      "title": "China’s palladium imports from Russia fall 70% in September as prices halve - IntelliNews",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMVVUSkF3WTVOQTZLV1REb0VlNHRkdllBQ0hUSTlNRnJyd3NwV19lRDJrNUlKd2FjZHdPMGRzOVZVWHVPak9hM0VvZkpKQlQ1V1VCYmJYTS1pM191OUdlejFEa3p5LUZwcHZ3Z1lnd0dtanFUZ0Z1Z1ZhRXpRdk9TQkNWZjZubXkzbFdnV0ctMEl1R2RQcmdYUVUwNGNUZWRvdTVEM0owLU1XQk1sZVE?oc=5",
       "source": "IntelliNews",
       "published_utc": "2026-11-05T08:00:00+00:00",
       "query": "palladium sanctions OR Russia palladium antidumping",
       "flag": "green",
-      "title_en": "China's palladium imports from Russia fall 70% in September as prices halve - IntelliNews",
+      "title_en": "China’s palladium imports from Russia fall 70% in September as prices halve - IntelliNews",
       "title_en_source": "passthrough"
     },
     {
@@ -48,7 +48,7 @@
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZWZvNWo5Z0Fzbl9tYWVMd2dsajNkaUdVcDVhbk5vZXRKM2xXcElxazBPeE9nQmgxVGVsYnoxUXJKNG1mQkNwLTFOVWdZMTJmVUpmRWVUWDEwaDB5YnlPVW1GamJUQ2RqMFZGcWxJM0pydmpXdnBtZ2tsTFlabkFGSHN0a2tLMHJmUTFtbzFPZURmaW8wOU5fR0tEZVhBOWhwcGc?oc=5",
       "source": "Startup Fortune",
       "published_utc": "2026-10-26T07:00:00+00:00",
-      "query": "palladium supply OR palladium shortage",
+      "query": "palladium sanctions OR Russia palladium antidumping",
       "flag": "yellow",
       "title_en": "Palladium tariffs and a 20-year production low are driving a quiet rally - Startup Fortune",
       "title_en_source": "passthrough"
@@ -81,16 +81,6 @@
       "query": "Sibanye Stillwater palladium OR East Boulder",
       "flag": "green",
       "title_en": "Workers reach agreement at Stillwater Mine after month of striking - Bozeman Daily Chronicle",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Strike at Sibanye’s Stillwater East ends with wage deal - Business Day",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbVR5aVdvTmI2c1RNcTZpbEMyb3ItM0NiR0JydDkwT0lTak5CRll1VXpBUjl4cjNnV2hCRXE4dGM5eEtXWW41LWhLSVBZY0ZRN2FpajMxMzJCS1ItTVJ4bXBDWTVoc3ZPb0FzQkREN1dGdFhvZ21oTlNnNUZpcm9YRDRqSFJRdmVjbHdFUzEta0Y4aWdhMjhCbWR0em1kbC05TzRzM1JlMGdSMnVGaGhUaF9hVG9Hak1mOVdhYURjcW4?oc=5",
-      "source": "Business Day",
-      "published_utc": "2026-10-07T07:00:00+00:00",
-      "query": "Sibanye Stillwater palladium OR East Boulder",
-      "flag": "red",
-      "title_en": "Strike at Sibanye’s Stillwater East ends with wage deal - Business Day",
       "title_en_source": "passthrough"
     },
     {
@@ -254,6 +244,16 @@
       "title_en_source": "passthrough"
     },
     {
+      "title": "Sibanye-Stillwater warns US mine may close if workers oppose plan - MiningMX",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLVVXY2JfM0pnR2ZmelZTcm5QeGxjaTk0VlA4OF83QlJmNW1oTlVQMEg0WURzbXcyS0VPOEF2MlVSWWhNZ2g5cVR3SHI4OFhkVjRaSjN3LWtLWl94Znc4Mmw0VTZXbUFIX01ZUm5wSHdJTUdMckZ3dy1VQVNLMjlWMWtiYUV2UWdaR2xZcm0wZFR0RVJQMEJsY2VSbGhjQS1uRk16U05BZEdvTzFH?oc=5",
+      "source": "MiningMX",
+      "published_utc": "2026-09-02T07:00:00+00:00",
+      "query": "Sibanye Stillwater palladium OR East Boulder",
+      "flag": "green",
+      "title_en": "Sibanye-Stillwater warns US mine may close if workers oppose plan - MiningMX",
+      "title_en_source": "passthrough"
+    },
+    {
       "title": "Palladium Has Quietly Surged 90% and Russia Tariffs Could Push It Further - Startup Fortune",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS2dDekdqT2RQdE5oVHpJQU5CMFBnUGRJdm1ZMHR2R2dQY280NWZ2WjVLY1hkT2pRZHFtd0dTMURjTVctU2l5RVB3eHhjeVI3UFI3aVJSMmpQTU85bm9vVXBXdVdUb1VvaEJkTS1zRUU5MUE1R3FNYjJLeTNkSV9iUHV0eEdEckdFdjgwN2ZWOGlBbFEtWDM4b0d3a2tGcUtHa3c?oc=5",
       "source": "Startup Fortune",
@@ -281,6 +281,16 @@
       "query": "palladium supply OR palladium shortage",
       "flag": "green",
       "title_en": "Platinum’s Changing Investment Story: Deficits, Geopolitics and New Sources of Demand - Medium",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Platinum surges toward $3,000 as a four-year supply deficit resets the metal's price floor - Startup Fortune",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSG4yZTVCUjRPWVo4VVctRld5OExycmwyZ3VXS1hQTVVoZ0xvYWwwTHBRcGd2b1NmbkNkRHRUR1VGLUhwejNFeXo2RTV1MGhDNHlxdXh4bVZpNENrVnNzWWM0SHdPRnRralhLTTRlaGlOYUFGc2FnQ2RIMUpneXYwLTVwbXJQSEo1OUc2cWJnRzR6RTNhTmMxeUFLVnV3QW4zeG9md01sRUlITHJIT29OUnJRNlkzdw?oc=5",
+      "source": "Startup Fortune",
+      "published_utc": "2026-07-31T07:00:00+00:00",
+      "query": "palladium supply OR palladium shortage",
+      "flag": "green",
+      "title_en": "Platinum surges toward $3,000 as a four-year supply deficit resets the metal's price floor - Startup Fortune",
       "title_en_source": "passthrough"
     },
     {
@@ -321,16 +331,6 @@
       "query": "Impala Platinum PGM OR Impala palladium",
       "flag": "green",
       "title_en": "Impala Platinum: Flat Production, Higher PGM Prices, Vulnerable To Volatility - Seeking Alpha",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Global Palladium Market Size, Share & Forecast to 2034 - Market Data Forecast",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pUlRtQWUzUUltNXFtR0Y1OFhhYXM4ZFJnNUpiSlAwLVk5QTExYkczNVlpRUxiSl94bTBYNVdFN2xIamFGeGpJVFk0MzZUZUR0eURiMGFVdGo3Z3RVQ1FrY3owR3dHcjNxcmV2cEtyRHkwVUxa?oc=5",
-      "source": "Market Data Forecast",
-      "published_utc": "2026-07-01T07:00:00+00:00",
-      "query": "Amplats OR Anglo American Platinum palladium",
-      "flag": "green",
-      "title_en": "Global Palladium Market Size, Share & Forecast to 2034 - Market Data Forecast",
       "title_en_source": "passthrough"
     },
     {
