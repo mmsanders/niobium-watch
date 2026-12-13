@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-13T05:46:09.181578+00:00",
+  "as_of_utc": "2026-12-13T14:12:25.562296+00:00",
   "source": "google_news_rss",
   "commodity": "palladium",
   "queries": [
@@ -11,7 +11,7 @@
     "palladium sanctions OR Russia palladium antidumping",
     "Zimplats palladium OR South Africa load shedding PGM"
   ],
-  "item_count": 67,
+  "item_count": 68,
   "items": [
     {
       "title": "U.S. imports from Russia were up 59% in October, with uranium and palladium leading the way - https://theins.press/en",
@@ -101,16 +101,6 @@
       "query": "Sibanye Stillwater palladium OR East Boulder",
       "flag": "green",
       "title_en": "Sibanye-Stillwater finalises US wage deal ahead of A2X listing - Mining Review Africa",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Sibanye reaches East Boulder wage agreement; separate US strike continues - Shanghai Metals Market",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPenFUYXVXVkU3cGk3NEdHZG5PTmlUd2FQeUZaOUNITW1SYlpCVWpoc2dIX1c1Zlk4eXRxQmVQNl9md2xkYWdxLWZTY19XYy1NQTFEbG1ub1pJZk1aTGFQam1OZFZocWE4czdWN3hHR2k1ZmVCSFU4OHdZMkVKR0NrVEtBckFCNkJqSzBxOHk5TmRGa0xXcW9BOFRXTlFQR2dNUVZ0SElTQmVLZUtPWWxFTXlYS3lRS0E3?oc=5",
-      "source": "Shanghai Metals Market",
-      "published_utc": "2026-10-01T07:00:00+00:00",
-      "query": "Sibanye Stillwater palladium OR East Boulder",
-      "flag": "red",
-      "title_en": "Sibanye reaches East Boulder wage agreement; separate US strike continues - Shanghai Metals Market",
       "title_en_source": "passthrough"
     },
     {
@@ -264,6 +254,16 @@
       "title_en_source": "passthrough"
     },
     {
+      "title": "Sibanye-Stillwater warns US mine may close if workers oppose plan - MiningMX",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLVVXY2JfM0pnR2ZmelZTcm5QeGxjaTk0VlA4OF83QlJmNW1oTlVQMEg0WURzbXcyS0VPOEF2MlVSWWhNZ2g5cVR3SHI4OFhkVjRaSjN3LWtLWl94Znc4Mmw0VTZXbUFIX01ZUm5wSHdJTUdMckZ3dy1VQVNLMjlWMWtiYUV2UWdaR2xZcm0wZFR0RVJQMEJsY2VSbGhjQS1uRk16U05BZEdvTzFH?oc=5",
+      "source": "MiningMX",
+      "published_utc": "2026-09-02T07:00:00+00:00",
+      "query": "Sibanye Stillwater palladium OR East Boulder",
+      "flag": "green",
+      "title_en": "Sibanye-Stillwater warns US mine may close if workers oppose plan - MiningMX",
+      "title_en_source": "passthrough"
+    },
+    {
       "title": "Russia’s Nornickel recommends 6-month dividend of 1.85 roubles a share - Mining.com",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWMyYjB4RndRT25kOFd3c3ZhLThNV3o5U0VDTE5xZVdvS3pVNTNnNVlaVGpFZFJHRTVUb1BoTE9kTGpLaHBtWUloXzg3Vld2VWJfckM4eHhndjEwRmhsa05yR2k4YjRKQUt4SDVCU0xQVU9nMWdFVnFyT1IxUWNGOFB4YzJPWTdOa0szUVA5UEtRdzV6ZUY5X3NTMUY0QQ?oc=5",
       "source": "Mining.com",
@@ -364,16 +364,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "Global Palladium Market Size, Share & Forecast to 2034 - Market Data Forecast",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pUlRtQWUzUUltNXFtR0Y1OFhhYXM4ZFJnNUpiSlAwLVk5QTExYkczNVlpRUxiSl94bTBYNVdFN2xIamFGeGpJVFk0MzZUZUR0eURiMGFVdGo3Z3RVQ1FrY3owR3dHcjNxcmV2cEtyRHkwVUxa?oc=5",
-      "source": "Market Data Forecast",
-      "published_utc": "2026-07-01T07:00:00+00:00",
-      "query": "Amplats OR Anglo American Platinum palladium",
-      "flag": "green",
-      "title_en": "Global Palladium Market Size, Share & Forecast to 2034 - Market Data Forecast",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "Norilsk Nickel sees 2026 global palladium surplus of 300,000 oz - Mining.com",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM284YWNuVXlRZWVQbWw5eUVNTjlBbTNBNElRakFsVEpyd0ZzUndqVy1MTGM5UGZWdlh5SVBwTE5RMTNGaWpKUFNUWHpLS2xOZ2xqWnZtaVN5RnRVUThIdHZhOHV1cUwyZHoyLXZfbnpKVkNvSVhpUnVyOWhFc0xlcXBCOWNJNjJXc2pKeEVtbV9FSF9h?oc=5",
       "source": "Mining.com",
@@ -401,6 +391,16 @@
       "query": "palladium sanctions OR Russia palladium antidumping",
       "flag": "yellow",
       "title_en": "US moves closer to prohibitive tariffs on Russian palladium - Reuters",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "US moves closer to prohibitive tariffs on Russian palladium - Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZmZkWHdrX3QwRkstTEF0TjJCOTlLbTVHMGtoS25yZ1lBUzNiZTAxV2hMVnIwQU80MEJxanc0aFMzODB3R05jZG1nTEVsb29SNjBBYWxDR0I3Q0ZiWGRJS29tSjljWWxZNmRTSTg1YWtGRFJiRFlhZmUxcGR4N1hvWnlVZ0NmVXF4RkQzd0sxako?oc=5",
+      "source": "Mining.com",
+      "published_utc": "2026-05-21T07:00:00+00:00",
+      "query": "palladium sanctions OR Russia palladium antidumping",
+      "flag": "yellow",
+      "title_en": "US moves closer to prohibitive tariffs on Russian palladium - Mining.com",
       "title_en_source": "passthrough"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-13T05:46:09.181578+00:00",
+  "as_of_utc": "2026-12-13T14:12:25.562296+00:00",
   "source": "google_news_rss",
   "commodity": "helium",
   "queries": [
@@ -11,7 +11,7 @@
     "MRI helium shortage",
     "Shute Creek helium OR LaBarge helium"
   ],
-  "item_count": 70,
+  "item_count": 60,
   "items": [
     {
       "title": "Global Helium Supply Concerns Grow as Qatar Expansion Faces Delays - Streetwise Reports",
@@ -41,16 +41,6 @@
       "query": "Qatar helium OR QatarEnergy helium",
       "flag": "green",
       "title_en": "LNG shipment growth raises hopes of Qatar helium recovery - gasworld",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Global helium shortage raises concerns for MRI services - Pulse+IT News",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ1RpMnlUMW9fUzl3amp4ckw2U1NnN3JENTRDQWZQd01ZQVBtRHFJM3Z4OXBscEd2YWlMa2p6Tmh2U29SeThaMWltdlhFRlk5RnJoc0taRndQZjNZcVdnMTZQdzJVRVpaOWV5amF0YWhtbmFQeFBSeTc2LUtlNHpfMjgtOTZzcjNVMnlUUGJLY1ZMYWRCVmRCRWg2RGJaYmMxM21kWTQyWTFLWjQ?oc=5",
-      "source": "Pulse+IT News",
-      "published_utc": "2026-11-10T08:00:00+00:00",
-      "query": "MRI helium shortage",
-      "flag": "red",
-      "title_en": "Global helium shortage raises concerns for MRI services - Pulse+IT News",
       "title_en_source": "passthrough"
     },
     {
@@ -104,16 +94,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "US Helium Market Remains Supply-Constrained Amid Qatar Disruption and Rising Demand - ChemAnalyst",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeEhnZ2xBZFFLcWxGM1k0Sm9pMW82RjMycU9LUHVjYnZ6RkRRcDUxOGhzSFBXT1dmQTVZMGI2di13ZEVVRkdGVDZmdEtDMFJ6d1RIak1sdGtHVUJMQVhHcjZtcTRRcGdCOFdCNUF4OEUwMmRhVlBONUlEdWRDUzd1NVJhc2NudmV5aEloUS1DZFZyTFBJNENud0tIRGhEOTZDWkJIU2NxeGw1MGpnSU5pMzEtMA?oc=5",
-      "source": "ChemAnalyst",
-      "published_utc": "2026-09-30T07:00:00+00:00",
-      "query": "helium plant outage OR helium force majeure",
-      "flag": "green",
-      "title_en": "US Helium Market Remains Supply-Constrained Amid Qatar Disruption and Rising Demand - ChemAnalyst",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "While SpaceX returns Falcon 9, Russia prepares \"Amur\": Gazprom begins work on ultra-pure LNG - www1.ru",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUEhEM1BqcG5DQW9YVVJpSkdoQkJya2JZZmNFbjgyb2VfelVPdlVxTXJjT2tYaHNldkczc1ZkTjV4NU9tc0owZjByd1J5TTJhMmpJeWtKeGk1MHdnNW9TLWVudGxwVS1xcUZkTzlYdE9Cdzc3dDJaYXd4T0MyTHpYV2phMlF3NzNaeTRveWxCR3ZTZG96X3FwbzcyV1A2Skwta1lDUDgtLVFNSFNWQ3VqS1Y5Q3hwaDJqOUpOLXdaTkJLN0x0ellSdF80VHVyTTlXSzdFYVFiODUtUdIB3wFBVV95cUxOaHlvTXoySGFNUUMzc1BKTHRBUTJDd2EwdDBadEpUdDk5TWlieXFxZkJTbWhvNUE4bXRIRW83a1h2NzNMbnVkalJBZ3lMTVlsWE55YXRfMGdTUnFKblp0T19JU2o0REZsZmRMUVBIZFlURWRrb3NkMmg4ZXFYSnVKVlVxZ2c4Sl94NkxsbnVmV2NRdm5jLTFZREtIMXVkZ1VnaDFsYldtUEQ4ZHhUcTYzWFUxQXBsUzJDR25fNHVMb2ZtLUZZZVBoWVRoaVlhVGdxLXEwS05hRGlQQjJwUjc0?oc=5",
       "source": "www1.ru",
@@ -161,16 +141,6 @@
       "query": "MRI helium shortage",
       "flag": "red",
       "title_en": "Is There a Helium Shortage? - InvestorNews",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Colorado's forgotten helium fields are suddenly the most valuable patch of dirt in the energy world - Energies Media",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4zN0ZkTjRFdDhSVWpUODJXcTk1WlFPSFhxdlF6V0ZKRXIta1h0WkhWNWI3QjhaNEdZakI1ZWpCbThpLXNGQTBIdTR2ZUNWWHdyMzlKU2NpOEpQdjdTTWFjQ1k0TlZ3X3Q0dWo5bjJSZHh6bVNmQlc3cg?oc=5",
-      "source": "Energies Media",
-      "published_utc": "2026-06-29T07:00:00+00:00",
-      "query": "helium plant outage OR helium force majeure",
-      "flag": "green",
-      "title_en": "Colorado's forgotten helium fields are suddenly the most valuable patch of dirt in the energy world - Energies Media",
       "title_en_source": "passthrough"
     },
     {
@@ -274,16 +244,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "How the Iran war could disrupt helium supply for auto semiconductor production - Automotive News",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xLWZNUzJueFZIZ2RjSVpuYkdvSzRPckJ6UTcxVTlqMkFQYmRKQ2FCUjBYV0xnQ0x2NUZnVHdabjFMZXhjblBRWnpYXzhmbzBtMkJ2WFFNcjF0MVc2a1B2cmJUd2lRRmQya0d0ZzUtc2Q0NXVWOGpaYQ?oc=5",
-      "source": "Automotive News",
-      "published_utc": "2026-04-17T07:00:00+00:00",
-      "query": "Shute Creek helium OR LaBarge helium",
-      "flag": "green",
-      "title_en": "How the Iran war could disrupt helium supply for auto semiconductor production - Automotive News",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "Helium Shortage Threatens AI Chips Amid Iran War Disruption - MarketWise",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLTVlVkFlUG1BUWhmeUdCZmV3N1M1MVh4Ylp1WHVoNFVnZGtzMHVBSnA5UVJ5YU5rX0tLZ1RpMVNWTjFFWDNSdDROUVRKOWRTejZnYm1yR1lFMG82ZEZtN3JIWmRVN1pwUlU4UWlWNXlHcFRNMVJFYlRBRlNra2gyZzhJX1E0VUxDUGc?oc=5",
       "source": "MarketWise",
@@ -344,6 +304,16 @@
       "title_en_source": "passthrough"
     },
     {
+      "title": "US-Iran war disrupts the global helium supply chain - Al Majalla",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZFZMZkpzX091QUJCTnh5VnNPTWhRUVhtUDBNNGNHVjZySml4bUt6V2RmLUtfWkVxdF9tdE5EbnkteFBmbUpPM3RfYmVzcGhSa2FJRlpuWklfNnFYcWdHV3ZhajB5cmJzTUtsSGk2SENEY2JTSW1PR1JnRHRjeUhmdjVXN0VWVDB3a2hTSDJ3NDFQTGpOdkdqXy1GOTRNUnh3?oc=5",
+      "source": "Al Majalla",
+      "published_utc": "2026-03-31T07:00:00+00:00",
+      "query": "helium plant outage OR helium force majeure",
+      "flag": "green",
+      "title_en": "US-Iran war disrupts the global helium supply chain - Al Majalla",
+      "title_en_source": "passthrough"
+    },
+    {
       "title": "Iran War Chokes Off Helium Supply Critical for AI - WSJ",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaVRIaWE3Z0hibGFNRlpMRjB4anE1VTF3RHpxSlI2TUh3Y09JbjBLbjhtc2s3enZpQ0FGbmpURXR4amx2eVJLRWR2MTh4Z3FhcFJpN200Y2wtRC00WVdpUTM3Y0ticVRpYThfeXdXZlNGLV9oVmFHc0V3cUFWSEpHSGNqeWJETXNpQkVCNQ?oc=5",
       "source": "WSJ",
@@ -351,26 +321,6 @@
       "query": "helium plant outage OR helium force majeure",
       "flag": "green",
       "title_en": "Iran War Chokes Off Helium Supply Critical for AI - WSJ",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Helium “Tsunami” to Hit Chipmakers — The Surprising Winner to Profit From the Coming Shortage - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMlFiNHNLTzNOVDQyNnlDTWR6azhYMjJrZGxqb2I2Y1ZUb09RTFZwX0w2RXZLaEFDYnExYS0ySjFzZW9HWmFEeFVhNGZ0N2Zld2JjckNRbFJ0cm5JaWxNRGh0R2tjelpxQmVRaklxaVVrOEhxYUNZWGYwSWZNRllGaHdDQ3MyX3ZHMFRFc1h3ZUNHSV8weVdSTTdaNVF2R01reHVLVFFhN1Q?oc=5",
-      "source": "Yahoo Finance",
-      "published_utc": "2026-03-30T07:00:00+00:00",
-      "query": "Shute Creek helium OR LaBarge helium",
-      "flag": "red",
-      "title_en": "Helium “Tsunami” to Hit Chipmakers — The Surprising Winner to Profit From the Coming Shortage - Yahoo Finance",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Helium \"Tsunami\" to Hit Chipmakers - The Surprising Winner to Profit From the Coming Shortage - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb05XRHFLU290U2p0TEIxNFN0cDk5Y015RXpPc0IyR0cwMnBha0xYVGRHWXB1djlSanA0RkI1cmxsTVdDbFdTTzRvRlQ2WlRBMk83aWxiZ21XR2c5WTY2MDl5aEQzYmZteXdFMy1TZ0VlVWlJLVlmOGhyd2ZlZEUwSW9rYU80TlBvN29Wbno0aUlNeHl1MHJmOHJqd2RVbXJfc3JtNy1sWnRucTZ1LVpmNmtVNGQwbGtkaFBLUS1XTmlRek1XaHBvUHdhUm5EQQ?oc=5",
-      "source": "24/7 Wall St.",
-      "published_utc": "2026-03-30T07:00:00+00:00",
-      "query": "Shute Creek helium OR LaBarge helium",
-      "flag": "red",
-      "title_en": "Helium \"Tsunami\" to Hit Chipmakers - The Surprising Winner to Profit From the Coming Shortage - 24/7 Wall St.",
       "title_en_source": "passthrough"
     },
     {
@@ -384,13 +334,13 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "With Iran war, Wyoming’s helium value rises - WyomingNews.com",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObXFVNldSZ21WbnB1aXpvYjNlZHVDU3NZZnljamduYWxtTmdfRlRXeHhGSVF0NXh6YmJYV1RORlJ5bkhXRUV6cURScktyR0hmMGtiU3hPcUJIWUUzZW1mOXJESjExcGlieFh4SVB1ank3Q0VtZ19JSHV6al9pMk93WnBCdzRjSm81bk9SYlZ1UU5mMjNraUQ5bWxCQ3RNenRhZ1FoZllWby03UFN3c2VyMXJsc2tLOU1aU2NjcVFHN015aFY5OENZamRucFU1R3dSRGc?oc=5",
-      "source": "WyomingNews.com",
-      "published_utc": "2026-03-26T07:00:00+00:00",
-      "query": "Shute Creek helium OR LaBarge helium",
+      "title": "Helium supply crunch puts MRI services at risk amid Qatar disruptions - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRWYxSGR1UjdRcnctaHVsMnptYWYyaFB5MWFQRmtQY1N0M0x5LVVaeTZKWkZMVGdSeXhVdGxJZjlFQjN3OFcxek5VZ05HNGpHa2dCNW5hUjVtUFBRWGJrbGY0ZTJGNnd3VzRRLW5ZN2NKSk1nZjNMOXFhSkh2OXM2SkhMRG1aRGRoMWpQMThQaHJHbVAxamdOOS10d0J5SGVqYTNFZXBLaHY?oc=5",
+      "source": "Euronews.com",
+      "published_utc": "2026-03-25T07:00:00+00:00",
+      "query": "MRI helium shortage",
       "flag": "green",
-      "title_en": "With Iran war, Wyoming’s helium value rises - WyomingNews.com",
+      "title_en": "Helium supply crunch puts MRI services at risk amid Qatar disruptions - Euronews.com",
       "title_en_source": "passthrough"
     },
     {
@@ -412,8 +362,60 @@
       "flag": "green",
       "title_en": "MRI providers keep eye on rising helium prices amid war in Iran - Fierce Biotech",
       "title_en_source": "passthrough"
+    },
+    {
+      "title": "Iran war halts Qatar helium output, threatening global tech supply chains - AP News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnQ4RTlUNUxyMmJwZUNQVXRPam9SMjc4cF9kRmx3RFJqaEV0c3kya0ZDVlF5SUJXQkQydVJLLThORHlnQW9rbV82Q2FMMjFNV01IZnZscTg3RW9RRTNsQ2hjdUlMSjYyTjk3R19BRFZmdXhXRXNhc21QSFZfN1R5R0g3Z1AxclJXRXQ4RGo5eDBxU1o5WVlKeXFQd2VMVEFuclVTUVRB?oc=5",
+      "source": "AP News",
+      "published_utc": "2026-03-20T07:00:00+00:00",
+      "query": "helium Ras Laffan",
+      "flag": "red",
+      "title_en": "Iran war halts Qatar helium output, threatening global tech supply chains - AP News",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Qatar helium shutdown adds new risk to chip supply chain - ThinkChina",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ1JQTEVJYlFzT3FEU2NxSndxR2VYTDlISmp0OG81UkhIUzRXRjdkZWlMU1JwM1ItSVNVbmpyN2F4Qk5BRkR5RnNNU0lfRVlzc2ZzTHEweW9uZFhRVEJKMmtRUzI5Zm5pSHh0d0tqTGwwMWtzb1RaMHhIWDdHU09sMEVNZFVHNC1PdHlwUXBCcUI?oc=5",
+      "source": "ThinkChina",
+      "published_utc": "2026-03-19T07:00:00+00:00",
+      "query": "helium Ras Laffan",
+      "flag": "red",
+      "title_en": "Qatar helium shutdown adds new risk to chip supply chain - ThinkChina",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "The Iran war is threatening supply of a little-thought-of resource — helium. What it means for markets - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOalhCZGxOdE95ZE93dk9YS2tTaWwzOGJQMzBaTU1saXlRT2l4NjYyN19SR3ViQlBPcUw0aWF0M3dEc2hIdWhzUUhtcVdIZk5EdnlRWXVwdlVZNGpUbjJZcjV1d3d6cmRCdy11Z3NDQUFDSmFUbGFYY2txQi1OdF9sOG9tWFpZWG9zWGdjUGVsWVhKcXV2ZWN2bXhjTGgyTnpJMnJEU0YzZ9IBrAFBVV95cUxQYjBhMlNzT29nUm95SFpVMkRjWHpLMmdYNXBYaGp4WGU1ZHNXcUdPMjhNcF82VTlJRnpBQXh6LWpPUDJlT2ZWMmZvd2pWYkZ0QUNOSXU4cW5KYzItRVMxM1ZZb1I4Z1o5cGNKX3NLc3JWUVZ0MFA4YURvZWpmVTY5bDJLY1B2UDZ6T3dzdzZkdDB6WlRRblhoS2I0X2s5c2NfZlh3TEJob2RKOHg0?oc=5",
+      "source": "CNBC",
+      "published_utc": "2026-03-19T07:00:00+00:00",
+      "query": "helium plant outage OR helium force majeure",
+      "flag": "green",
+      "title_en": "The Iran war is threatening supply of a little-thought-of resource — helium. What it means for markets - CNBC",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Iran war triggers helium shortage, hits semiconductor supply - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYjlkVkZZR2FoRFFjN3JiUklvZmxPYUZOUk5nNkRjeHZYcUJleXdVQUFkS3F2X2M3SEx1TG9ZNXIta1lQSmc3aVlkUzRuTW81QlZzcGlhOUJqUDZYWmE1ZGdma0VOZ1k4dXIwVG11WEstUktwcFJ1NEZzcjRZQUtrYVUzU1doYWlSaTFxb240Mi11MEk5ZG0ybW9LUEh2NVZFd3pPUm5MTFdCQdIBqgFBVV95cUxQX21lZ0MwUjVPU3NWRFNiQ0wxVkZIUzlHdHhtNWFiVDVvUmhWTlhyYkdvQXotd1BaLVpvaGc0c0h3bURmUm5iX2tieS16eVEwaXU3b1ExdjR5QU9WNy03dUdUMWM4ZDZLd1ZSdWpFQlU2Q3ZLai1EanhhbFZoUnpHQnhYS2pHVkowQ3lweDFPaXBPenJwSVhWQW0zRmJNdVJiU2xCdU9DVzBKUQ?oc=5",
+      "source": "DW.com",
+      "published_utc": "2026-03-18T07:00:00+00:00",
+      "query": "Qatar helium OR QatarEnergy helium",
+      "flag": "red",
+      "title_en": "Iran war triggers helium shortage, hits semiconductor supply - DW.com",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "The Iran war disrupts global helium supply and artificial intelligence chipmakers - Scientific American",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNkJfRXpjZ1VrcHN4U01JdUxad0R0MzNhb1J0THhlQ09wSWRHU3FZbzN4SExudFU2ZzRQZEtUekUwU0ZqYXgxTmtKS0xsLTk0QXc0Sm9halpITnZhaEhic0hCZlVVSjJsN3hXcEowczJneXJDcndXN1BuMnl3a3B6c091S2ZJWWZLcl9lRjBJeFZkdVJyZFJxM3otam1oRC1IVFFoTmlUeU1xNTdIdER0ZkJ1NlBaMjRFMFY4?oc=5",
+      "source": "Scientific American",
+      "published_utc": "2026-03-18T07:00:00+00:00",
+      "query": "MRI helium shortage",
+      "flag": "green",
+      "title_en": "The Iran war disrupts global helium supply and artificial intelligence chipmakers - Scientific American",
+      "title_en_source": "passthrough"
     }
   ],
-  "errors": [],
+  "errors": [
+    "Shute Creek helium OR LaBarge helium: HTTP Error 429: Too Many Requests"
+  ],
   "status": "ok"
 }
