@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-12T15:24:47.274195+00:00",
+  "as_of_utc": "2026-12-13T05:46:09.181578+00:00",
   "source": "google_news_rss",
   "commodity": "niobium",
   "queries": [
@@ -39,6 +39,16 @@
       "query": "Niobec niobium OR niobium Quebec",
       "flag": "green",
       "title_en": "Steadright Begins Exploration at Péribonka Ree-Niobium Carbonatite Target in Quebec's Niobium District - Investing News Network",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Steadright Begins Exploration at Péribonka Ree-Niobium Carbonatite Target in Quebec's Niobium District - TheNewswire",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQcUI3dlBfeGs0Nlh1OFRwakZFNU5Qdkhhcm5TMXRoSjdfZlBrQXd5dnhPZzc1YWFaRC1zeDhESHVJQzFGSnJPY2tmc2NrRlI3LVF2eElEaF9kZ1RUdEhLSGJORS1ZTjNiM3JPZ3FsRS1VcjQxNE9GX1Uza3M2U0RyWC15S0FPSHVxeVBPMjA3THdUYU05UW5lZTVLX1d3bEJ4OWJtclNkWTU5QnZqYTkxRktHdkhhcGFOR1NpVVh6d2JXZHk0ZGJpNFNrS3JxeDBRUXQyM1BVeEpRXzF6RzlOZTNSUmhkelJ5eG9hckFDWnNSUQ?oc=5",
+      "source": "TheNewswire",
+      "published_utc": "2026-11-12T08:00:00+00:00",
+      "query": "Niobec niobium OR niobium Quebec",
+      "flag": "green",
+      "title_en": "Steadright Begins Exploration at Péribonka Ree-Niobium Carbonatite Target in Quebec's Niobium District - TheNewswire",
       "title_en_source": "passthrough"
     },
     {
@@ -199,16 +209,6 @@
       "query": "Araxá CBMM OR nióbio",
       "flag": "green",
       "title_en": "Codemig, CBMM renew niobium deal until 2070 - Valor International",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "First American Uranium makes Quebec debut with critical minerals acquisition - Mining Weekly",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNY1JXNV9CXzV3NWRsamxQdzhsZHBBdWNROTRfQlpyVHVlRGViMHdXNWc1MFI2aDQxY0l4VW0zTWFqR0FiUHJJX3U1NXUxeHJxWjJnb0xHNHdpTTRhdUd3TVlKYU93SGU5NDNPTGlIejJiSGJjdklsdVVUSnpYZDBtZ1JWU282M1dSeGtRZW9OQldTYXZ5UTZ2LUJrOWMzb2FNMkw1NUxKQjVsVmtNRTNiNEp4YWcwVXBFTTFUMjMySUhJZw?oc=5",
-      "source": "Mining Weekly",
-      "published_utc": "2025-10-08T07:00:00+00:00",
-      "query": "Niobec niobium OR niobium Quebec",
-      "flag": "green",
-      "title_en": "First American Uranium makes Quebec debut with critical minerals acquisition - Mining Weekly",
       "title_en_source": "passthrough"
     },
     {
