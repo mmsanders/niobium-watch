@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-14T05:22:29.902404+00:00",
+  "as_of_utc": "2026-12-14T15:20:19.020460+00:00",
   "source": "google_news_rss",
   "commodity": "niobium",
   "queries": [
@@ -42,13 +42,13 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "Steadright Begins Exploration at Péribonka Ree-Niobium Carbonatite Target in Quebec's Niobium District - TheNewswire",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQcUI3dlBfeGs0Nlh1OFRwakZFNU5Qdkhhcm5TMXRoSjdfZlBrQXd5dnhPZzc1YWFaRC1zeDhESHVJQzFGSnJPY2tmc2NrRlI3LVF2eElEaF9kZ1RUdEhLSGJORS1ZTjNiM3JPZ3FsRS1VcjQxNE9GX1Uza3M2U0RyWC15S0FPSHVxeVBPMjA3THdUYU05UW5lZTVLX1d3bEJ4OWJtclNkWTU5QnZqYTkxRktHdkhhcGFOR1NpVVh6d2JXZHk0ZGJpNFNrS3JxeDBRUXQyM1BVeEpRXzF6RzlOZTNSUmhkelJ5eG9hckFDWnNSUQ?oc=5",
-      "source": "TheNewswire",
-      "published_utc": "2026-11-12T08:00:00+00:00",
+      "title": "AI Needs Power. The Pentagon Needs Missiles. Niobium Has a Role in Both. Meet NiobiumX (NIOXF) - Insider Monkey",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdFJKOWNCc1JMZ1BBWVBYU1h5WGk4S1E1SHVjckRpcnYxQl9PM2ZIX2ExUEI4b3NVcExzSWRyYmFTVWVUb1VfUHJTUlhJNDhwUVZDRUVNRnZKQ1ZxektnZlpURXhRMF9uR2tDUW5YV09OZlhkQ3JvcVJSbGRMak5NMk5jZ01WdGVOLTVDUThtT1czaWM5R2toUERYZFdwZy1jSkZ6dy0yTjZLZkhVVFF3Yk1YY0hzbUZVVWJWci1VSHRhTWFzbW5JNHUtSWdQQk00TVRsOGlZMDdSLXdUN2tVNTNB?oc=5",
+      "source": "Insider Monkey",
+      "published_utc": "2026-11-09T21:21:01+00:00",
       "query": "Niobec niobium OR niobium Quebec",
       "flag": "green",
-      "title_en": "Steadright Begins Exploration at Péribonka Ree-Niobium Carbonatite Target in Quebec's Niobium District - TheNewswire",
+      "title_en": "AI Needs Power. The Pentagon Needs Missiles. Niobium Has a Role in Both. Meet NiobiumX (NIOXF) - Insider Monkey",
       "title_en_source": "passthrough"
     },
     {

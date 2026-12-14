@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-14T05:22:29.902404+00:00",
+  "as_of_utc": "2026-12-14T15:20:19.020460+00:00",
   "source": "google_news_rss",
   "commodity": "palladium",
   "queries": [
@@ -13,6 +13,36 @@
   ],
   "item_count": 68,
   "items": [
+    {
+      "title": "Nornickel sees global palladium market swinging to slight deficit this year - Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLUd0X2FmX2ZSaFBZbkVIRXNoRGxjdl9MQjhodkJ1UTI3VGtPT2ZnWjZMeFVUY2s5Z2p5dTVfRm9WYnltZjBqdFFxQ2M4ZXRFTU51U0c2ZUJMUm5GT2dmcXhLT21oTS1xVTE3TVdvRUxvTF9zT0dROVZxLVVHX1ZiUS14R2dFZ3N6QmNJWC1XMUM1a0tjNzc0Ums1ZTNwcWdWU21ydDhR?oc=5",
+      "source": "Mining.com",
+      "published_utc": "2026-12-14T14:56:36+00:00",
+      "query": "Norilsk Nickel palladium OR Nornickel palladium",
+      "flag": "green",
+      "title_en": "Nornickel sees global palladium market swinging to slight deficit this year - Mining.com",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Russia's Nornickel sees 2026 global palladium deficit of 100 000 oz - Mining Weekly",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUFoyZW9kdHJPSmM0Q0pCbVNqQlBLdHhEdEpRc0V5TER2LTNoQ2owVjJTS0lmZjM3NUpON0dYU0diMk1OV2I2ckEwUUxhcE45cTFKamppNWRzSm1RUVEzZTROczEtbGpfVFRnNDl0N3NpdXhIWUJSWDZkX0xibnFxQVdLc3Z1elp3UVpZd0JYRFNGTm5BV2pmUEpqZGZzNHlOdXVqa2swRDRjd09LYzZFbzh0Uks?oc=5",
+      "source": "Mining Weekly",
+      "published_utc": "2026-12-14T10:20:00+00:00",
+      "query": "Norilsk Nickel palladium OR Nornickel palladium",
+      "flag": "green",
+      "title_en": "Russia's Nornickel sees 2026 global palladium deficit of 100 000 oz - Mining Weekly",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Russia's Nornickel sees 2026 global palladium deficit of 0.1 million ounces - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdXJ4Qm1SNDVIWmNVbTlfRE5CLWFMVjBXVktMVWFRMjNZOFFsdU9yYnV5aERVOHlSdi1yNmVIY3A1ODFUTFl0ZnNHVDVCNHREQTFSWS1vX3dEQ3UzUUxFbE9KcjZScmlPdDF5LWRuS2F0QWZVUXllUFBRX184a29ITkx5bmRuZ191M1VYeExGMHN1YktYakZJOVlxMDZSR0c5cDFUanVsREFwWV92eFNEYUx4Y01Id3JjNmxrbFNDeXFNel9QLWNCWmJvek12emhXSUdpVE9LSzdsZ2doeFE?oc=5",
+      "source": "TradingView",
+      "published_utc": "2026-12-14T10:00:27+00:00",
+      "query": "palladium supply OR palladium shortage",
+      "flag": "green",
+      "title_en": "Russia's Nornickel sees 2026 global palladium deficit of 0.1 million ounces - TradingView",
+      "title_en_source": "passthrough"
+    },
     {
       "title": "U.S. imports from Russia were up 59% in October, with uranium and palladium leading the way - https://theins.press/en",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FMkFTYUZtTlZQZmUxbFVnZzItVUF3V0x2Y01TTnRGeFpYeWlMcC1wSWZKQWlxQldieHRwZGlJdUZWU053SU5jbHc3VQ?oc=5",
@@ -264,16 +294,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "It’s not us: Sibanye, Implats deny Northam overture - News24",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX0RtdzFEa1hhVzVlRGFyRGlVWXhBWXpnSDJCRkNkdnktNWdCWlZJTjVKa3k2SHRsYzNtOXlLaFhUNjB1ZU5iQ3REbDE0NkRMUTJRQ3hDazNYU0VVSnFsbjF3WUwyei1RQXhCc3JZalJURDBKWThiYTdBVmVDY0JGTDQ4YW9NNG01SUd6OW9DQnZqd2VHNlUyblh2dXFIV1BGdFdsYm5qS0o?oc=5",
-      "source": "News24",
-      "published_utc": "2026-08-26T07:00:00+00:00",
-      "query": "Impala Platinum PGM OR Impala palladium",
-      "flag": "green",
-      "title_en": "It’s not us: Sibanye, Implats deny Northam overture - News24",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "Palladium Has Quietly Surged 90% and Russia Tariffs Could Push It Further - Startup Fortune",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS2dDekdqT2RQdE5oVHpJQU5CMFBnUGRJdm1ZMHR2R2dQY280NWZ2WjVLY1hkT2pRZHFtd0dTMURjTVctU2l5RVB3eHhjeVI3UFI3aVJSMmpQTU85bm9vVXBXdVdUb1VvaEJkTS1zRUU5MUE1R3FNYjJLeTNkSV9iUHV0eEdEckdFdjgwN2ZWOGlBbFEtWDM4b0d3a2tGcUtHa3c?oc=5",
       "source": "Startup Fortune",
@@ -368,7 +388,7 @@
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pUlRtQWUzUUltNXFtR0Y1OFhhYXM4ZFJnNUpiSlAwLVk5QTExYkczNVlpRUxiSl94bTBYNVdFN2xIamFGeGpJVFk0MzZUZUR0eURiMGFVdGo3Z3RVQ1FrY3owR3dHcjNxcmV2cEtyRHkwVUxa?oc=5",
       "source": "Market Data Forecast",
       "published_utc": "2026-07-01T07:00:00+00:00",
-      "query": "Norilsk Nickel palladium OR Nornickel palladium",
+      "query": "Amplats OR Anglo American Platinum palladium",
       "flag": "green",
       "title_en": "Global Palladium Market Size, Share & Forecast to 2034 - Market Data Forecast",
       "title_en_source": "passthrough"
@@ -391,26 +411,6 @@
       "query": "palladium sanctions OR Russia palladium antidumping",
       "flag": "green",
       "title_en": "USITC says Russian palladium does not harm America cos, ends probe - Mining.com",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "US moves closer to prohibitive tariffs on Russian palladium - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdkZKS1RaakJkMkVXV0V0SjlQMDJGaFotdldibjdFQnZWTFg0UWtNZXBkTGJVai1GTXZIR2VaX2F0dnZzT2tqZDhtbV83RGRVTFlKUmt3UmZLUWswRXhvT0xDazh1VjA1N3NNdHg3d3ZuWldaMGRCY3BYQWhuNXFTbVE3TnF4N0RyeEtkckNaQUppWXdaZEZBNkZrWUlzSm8?oc=5",
-      "source": "Reuters",
-      "published_utc": "2026-05-21T07:00:00+00:00",
-      "query": "palladium sanctions OR Russia palladium antidumping",
-      "flag": "yellow",
-      "title_en": "US moves closer to prohibitive tariffs on Russian palladium - Reuters",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "US moves closer to prohibitive tariffs on Russian palladium - Mining.com",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZmZkWHdrX3QwRkstTEF0TjJCOTlLbTVHMGtoS25yZ1lBUzNiZTAxV2hMVnIwQU80MEJxanc0aFMzODB3R05jZG1nTEVsb29SNjBBYWxDR0I3Q0ZiWGRJS29tSjljWWxZNmRTSTg1YWtGRFJiRFlhZmUxcGR4N1hvWnlVZ0NmVXF4RkQzd0sxako?oc=5",
-      "source": "Mining.com",
-      "published_utc": "2026-05-21T07:00:00+00:00",
-      "query": "palladium sanctions OR Russia palladium antidumping",
-      "flag": "yellow",
-      "title_en": "US moves closer to prohibitive tariffs on Russian palladium - Mining.com",
       "title_en_source": "passthrough"
     }
   ],
