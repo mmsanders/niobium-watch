@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-15T11:45:45.479822+00:00",
+  "as_of_utc": "2026-12-15T20:02:30.622598+00:00",
   "source": "google_news_rss",
   "commodity": "helium",
   "queries": [
@@ -11,13 +11,23 @@
     "MRI helium shortage",
     "Shute Creek helium OR LaBarge helium"
   ],
-  "item_count": 73,
+  "item_count": 74,
   "items": [
+    {
+      "title": "REV Accelerates American-Focused Helium Growth Strategy with Multiple Wells Advancing to Licensing Across Three High-Impact Projects - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQR2ZzeExJRHVrZExDdWJaZWJlcnJESFN0QjJjRFdRcUF2dllDUnY4TEpPeXNrQW03Mm5DQWtzN09hQ0FnaGQtRHNGVXlVdlhTcDdSOXFULXU2VGxfdXI4Q1UzeF93X0pfSVZIMjI0bWlmaFhobkVZLXh2Rk9DR0NPbkl4UDNmSjVsRGN5TW9NcDR1TWZHTXQtUUpfQ1FBOXRRU2RUa3lFUEJheUl6RmI3Y2wycXMtcDdkQ2JnSjRBOERrblFlWnlSSXh1UXo1WTJmVkh4ZUxWUTVQOVpCUDBkOEFySHVrOV80eGdFOV9uSGhQdTNwenJ1Vmw1Q3J2b2FEVS1wQ1FEUWVCVVRsNGptVTVPSlZIMVRkVkxva3lpeWJpSHJ2Sko2ZG54TEh1V0Q5a01IOXpHNHVteVFodnpV?oc=5",
+      "source": "The Globe and Mail",
+      "published_utc": "2026-12-15T13:00:29+00:00",
+      "query": "Qatar helium OR QatarEnergy helium",
+      "flag": "green",
+      "title_en": "REV Accelerates American-Focused Helium Growth Strategy with Multiple Wells Advancing to Licensing Across Three High-Impact Projects - The Globe and Mail",
+      "title_en_source": "passthrough"
+    },
     {
       "title": "Scientists Track Helium-3 Spin In Real Time With Light, Not Magnets - Quantum Zeitgeist",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LTHFzREE2ek1aQW5wMlpFZ09wNm5SV3dxd3BRRjB3VVUzX2M3ejhuVDBMZjZCSDdsamtUbTQ1ZTN2Y29LMHllQkdPNnRKR1NUMVpJOEZRX3JGQVRvQmx6TU1kbTJTZG91QXRGcUZKQUR0LWM?oc=5",
       "source": "Quantum Zeitgeist",
-      "published_utc": "2026-12-15T11:37:30+00:00",
+      "published_utc": "2026-12-15T11:44:29+00:00",
       "query": "Qatar helium OR QatarEnergy helium",
       "flag": "green",
       "title_en": "Scientists Track Helium-3 Spin In Real Time With Light, Not Magnets - Quantum Zeitgeist",
@@ -401,16 +411,6 @@
       "query": "Shute Creek helium OR LaBarge helium",
       "flag": "red",
       "title_en": "Helium \"Tsunami\" to Hit Chipmakers - The Surprising Winner to Profit From the Coming Shortage - 24/7 Wall St.",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "With Iran war, Wyoming’s helium value rises - WyomingNews.com",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObXFVNldSZ21WbnB1aXpvYjNlZHVDU3NZZnljamduYWxtTmdfRlRXeHhGSVF0NXh6YmJYV1RORlJ5bkhXRUV6cURScktyR0hmMGtiU3hPcUJIWUUzZW1mOXJESjExcGlieFh4SVB1ank3Q0VtZ19JSHV6al9pMk93WnBCdzRjSm81bk9SYlZ1UU5mMjNraUQ5bWxCQ3RNenRhZ1FoZllWby03UFN3c2VyMXJsc2tLOU1aU2NjcVFHN015aFY5OENZamRucFU1R3dSRGc?oc=5",
-      "source": "WyomingNews.com",
-      "published_utc": "2026-03-26T07:00:00+00:00",
-      "query": "Shute Creek helium OR LaBarge helium",
-      "flag": "green",
-      "title_en": "With Iran war, Wyoming’s helium value rises - WyomingNews.com",
       "title_en_source": "passthrough"
     }
   ],
