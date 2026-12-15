@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-14T15:20:19.020460+00:00",
+  "as_of_utc": "2026-12-15T11:45:45.479822+00:00",
   "source": "google_news_rss",
   "commodity": "niobium",
   "queries": [
@@ -9,7 +9,7 @@
     "Niobec niobium OR niobium Quebec",
     "Brazil ferroniobium OR ferronióbio export"
   ],
-  "item_count": 49,
+  "item_count": 50,
   "items": [
     {
       "title": "Ferro-niobium (HS: 720293) Product Trade, Exporters and Importers - The Observatory of Economic Complexity",
@@ -112,6 +112,16 @@
       "title_en_source": "passthrough"
     },
     {
+      "title": "Sh700bn niobium deal puts Tanzania in US supply chain - www.thecitizen.co.tz",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQanYxdzVrYi1rQ1FRSzRHcVN6RW9EcHhnZU5JdXlKSTJXMEFKSDVmUUJ0UU1XdzJHR3hxdEZZWmxKSDVSeER6Z2VseTB1dXZ4UlExYlpYX0pDNE9ySGxPa2pmcndudldSZFJRTWJJMTBjVENobXk5R3hoUnV1cGdxVEYxcUJnemlnUUkxbGFMM19wY2xRYlJxZnpGOVBBcXF0S1A3dmdTa1lHSjZmaHc?oc=5",
+      "source": "www.thecitizen.co.tz",
+      "published_utc": "2026-06-06T07:00:00+00:00",
+      "query": "Brazil ferroniobium OR ferronióbio export",
+      "flag": "green",
+      "title_en": "Sh700bn niobium deal puts Tanzania in US supply chain - www.thecitizen.co.tz",
+      "title_en_source": "passthrough"
+    },
+    {
       "title": "Tanzania's Mbeya Is About to Become One of Only Four Places on Earth That Produces Ferroniobium - Uchumi360",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hc3g0Tks2NVY5UTRKRkt4Y0JmMUpwR1EwUmFPVGJCUy1RYTZ3TjlxWWo2SFJzWWJPM3AyMGdwZ0FZZTE4Y0V1MXhwQjdLdy03TXZIRVZYd0V4WkY0ZE96QVpoTQ?oc=5",
       "source": "Uchumi360",
@@ -139,16 +149,6 @@
       "query": "CBMM nióbio OR ferronióbio OR niobium",
       "flag": "green",
       "title_en": "JFE Steel, Nippon Steel, Sojitz, JOGMEC, POSCO and NPS Form Japan-Korea PartnershipGroup to Invest in Brazilian Producer of Niobium, Critical Alloying Element for High-Grade Steel Products : 2010 News Releases | Japan Organization for Metals and En - www.jogmec.go.jp",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Ameerex Confirms Major Heavy Rare Earth Mineralization in Brazil JV Across the Goiás-Araxá-Catalão Belt - Brazil Ranking Second to China by Estimated REE Resources - ACCESS Newswire",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcnBpTDdXTHBOOGJERTNnNVRMQkkyRDdreS1INVlUVzZxZ1VXT1ppcUI4VGpnYUNEcm52LTEtS2ZFN0E1S3F5Vy1QUUtuTEk2a3M1MmpJRjE4QkVmX2RuVjdJS1lkcW11bno4QUpTbjhDbkkxbVo4ZGxzZWpRRzFrVVV1Zk9tM1pQZEtIdEdDOEoxM2pTTXFBMjlFelB5MElGTXp0ZFY2ajF1ZElOMjNNWFRDbjhXWk5ObnA3LU92dUVSNFNWeDJqRklVRHhSN1lPMmc4YmxmR25MVTRsNTBtekxwQ3g?oc=5",
-      "source": "ACCESS Newswire",
-      "published_utc": "2026-02-06T08:00:00+00:00",
-      "query": "CMOC Catalão nióbio OR niobium",
-      "flag": "green",
-      "title_en": "Ameerex Confirms Major Heavy Rare Earth Mineralization in Brazil JV Across the Goiás-Araxá-Catalão Belt - Brazil Ranking Second to China by Estimated REE Resources - ACCESS Newswire",
       "title_en_source": "passthrough"
     },
     {
@@ -249,6 +249,16 @@
       "query": "Brazil ferroniobium OR ferronióbio export",
       "flag": "green",
       "title_en": "Niobium: poor recyclability and high dependence on Brazilian supply - PricePedia",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "The Sale of $1.5 Billion in 2016: The Niobium Operation in Goiás That Anglo American Sold and Today Is a Success in China’s Hands - CPG Click Oil and Gas",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNbXBPclluTmRCdzNyQzdDeGxFLXFpLVQzOGNpN01qS3BzVG9SVXRaQ3lxRktpR2N2d0E4OUJBQ3J5bWtqbXJnR0VQaDBGdHRtNWN2aFZRejBQaGhibG1XNDliYmY3OU55NXBGM2JMNVlkNjlQakZpZmhRdFVCZlBPWlBuNEJtaUY0MkxkTzNSaElDU0Uxc09ETzBGSk5IWUNGcW9DOUYxOW9KSkRTa1hncU9OaGM0WldIenpwU1hZeXdLOVFmRmxUbEZJTXBkMlZJQWhHVU1yT1JxWW4wWlFlbG00QW9odFFLTDJJejNGa0VfZGVidUQtNm9HZnpuc28?oc=5",
+      "source": "CPG Click Oil and Gas",
+      "published_utc": "2025-06-23T07:00:00+00:00",
+      "query": "CMOC Catalão nióbio OR niobium",
+      "flag": "green",
+      "title_en": "The Sale of $1.5 Billion in 2016: The Niobium Operation in Goiás That Anglo American Sold and Today Is a Success in China’s Hands - CPG Click Oil and Gas",
       "title_en_source": "passthrough"
     },
     {
@@ -399,16 +409,6 @@
       "query": "Niobec niobium OR niobium Quebec",
       "flag": "green",
       "title_en": "Magris acquisition of Niobec Niobium Mine - Torys LLP",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Redpath completes largest raisebore by volume in the Americas at Niobec niobium mine in Quebec - International Mining",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeVp6VTlOa0ZLMmo2amVzVjYxMm9zWXA3eU45UlpDSWtsREFsZWJKamdsZXRyQVRtaW9zUW11WC1DYlFUTS0zV0hyNFZMT25QRjdfMGtkSDdhRWJTdUE4U25aYlU4ZE1kTmtnOG5pempQREhidVZsRTVZazVHcGplTDljbXJMRFNyQ1ZDMVR3TldJdENfenVJNnBMMTJ4dFVRbXl3ZUkyLUVKVklfc3BvSWtR?oc=5",
-      "source": "International Mining",
-      "published_utc": "2021-02-11T08:00:00+00:00",
-      "query": "Niobec niobium OR niobium Quebec",
-      "flag": "green",
-      "title_en": "Redpath completes largest raisebore by volume in the Americas at Niobec niobium mine in Quebec - International Mining",
       "title_en_source": "passthrough"
     }
   ],
