@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-16T12:07:04.739647+00:00",
+  "as_of_utc": "2026-12-16T22:26:32.422106+00:00",
   "source": "google_news_rss",
   "commodity": "palladium",
   "queries": [
@@ -11,14 +11,14 @@
     "palladium sanctions OR Russia palladium antidumping",
     "Zimplats palladium OR South Africa load shedding PGM"
   ],
-  "item_count": 65,
+  "item_count": 66,
   "items": [
     {
       "title": "Russia’s Norilsk Nickel expects global palladium deficit to double in 2027 - IntelliNews",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMlpzdEhDYVhCdEk2cVRuc04xbDM3aERhX3YtSi04VDN6dXBIeklJeFNZOEFtWVRNeEhVTWV0enRkeHZBeVJXTWJlelNKV013RG1scmFwMnlKT2Y4S2NCd3pUa0E0MXQ1Ykx4bTIwVTg4NXFBM2lOUmhZbEVVdXoxSkxhcmIxS005UmMyaW83OUg1bUh1bE9wQXd6NE9XNVhUS1JaNw?oc=5",
       "source": "IntelliNews",
       "published_utc": "2026-12-15T21:07:59+00:00",
-      "query": "Norilsk Nickel palladium OR Nornickel palladium",
+      "query": "palladium supply OR palladium shortage",
       "flag": "green",
       "title_en": "Russia’s Norilsk Nickel expects global palladium deficit to double in 2027 - IntelliNews",
       "title_en_source": "passthrough"
@@ -31,6 +31,16 @@
       "query": "Norilsk Nickel palladium OR Nornickel palladium",
       "flag": "green",
       "title_en": "Nornickel sees global palladium market swinging to slight deficit this year - Mining.com",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "CORPWATCH: Russia's Norilsk Nickel now sees palladium deficit in 2027 as global mine output falls - IntelliNews",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaGFxS1E1b09wRGtBM211RzdOWk5WUHAtNks3VjJ0TUo0S2JKTFZucTZhMEY4MVI5VU1LcEpKZDF0dU1adDFiMU10S2luQTFab0s5dUI0WFRuNmttMHdnYm5WbzdCZ2VrNmVXaTk4NjRGbVl3eXhKWHktbE9qalZCTThrVWFmc3VwWnRzRlVuY0gyOHliSjJSU2FWaU93ZjJlYmRYRkZBbGt3TFhrazltWF9pWVYyMmdTQjFpMjBtN29Gdw?oc=5",
+      "source": "IntelliNews",
+      "published_utc": "2026-12-14T18:05:47+00:00",
+      "query": "Norilsk Nickel palladium OR Nornickel palladium",
+      "flag": "green",
+      "title_en": "CORPWATCH: Russia's Norilsk Nickel now sees palladium deficit in 2027 as global mine output falls - IntelliNews",
       "title_en_source": "passthrough"
     },
     {
@@ -84,6 +94,16 @@
       "title_en_source": "passthrough"
     },
     {
+      "title": "South Africa's newest platinum projects turn to gold and chrome - MiningMX",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWklDZkJCb3RtekpFZlJCNTdpUGJKejFaZ2lLVDdKQjN0VF9PUE5nY0UwTmMtd1VfSllVU3JQVHY0bzA5LXBvYTZvdVhOaFJsZ1VBXzRwSjh2VnlFbXF6ZEhaZHloOUowTTBQcnFQMURkVGQ2OHRhWk5xZmZfWGtycTVNVnlaTWlwbHoxYUxNRDU?oc=5",
+      "source": "MiningMX",
+      "published_utc": "2026-10-26T07:00:00+00:00",
+      "query": "Impala Platinum PGM OR Impala palladium",
+      "flag": "green",
+      "title_en": "South Africa's newest platinum projects turn to gold and chrome - MiningMX",
+      "title_en_source": "passthrough"
+    },
+    {
       "title": "Palladium tariffs and a 20-year production low are driving a quiet rally - Startup Fortune",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZWZvNWo5Z0Fzbl9tYWVMd2dsajNkaUdVcDVhbk5vZXRKM2xXcElxazBPeE9nQmgxVGVsYnoxUXJKNG1mQkNwLTFOVWdZMTJmVUpmRWVUWDEwaDB5YnlPVW1GamJUQ2RqMFZGcWxJM0pydmpXdnBtZ2tsTFlabkFGSHN0a2tLMHJmUTFtbzFPZURmaW8wOU5fR0tEZVhBOWhwcGc?oc=5",
       "source": "Startup Fortune",
@@ -124,6 +144,16 @@
       "title_en_source": "passthrough"
     },
     {
+      "title": "Strike at Sibanye’s Stillwater East ends with wage deal - Business Day",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbVR5aVdvTmI2c1RNcTZpbEMyb3ItM0NiR0JydDkwT0lTak5CRll1VXpBUjl4cjNnV2hCRXE4dGM5eEtXWW41LWhLSVBZY0ZRN2FpajMxMzJCS1ItTVJ4bXBDWTVoc3ZPb0FzQkREN1dGdFhvZ21oTlNnNUZpcm9YRDRqSFJRdmVjbHdFUzEta0Y4aWdhMjhCbWR0em1kbC05TzRzM1JlMGdSMnVGaGhUaF9hVG9Hak1mOVdhYURjcW4?oc=5",
+      "source": "Business Day",
+      "published_utc": "2026-10-07T07:00:00+00:00",
+      "query": "Sibanye Stillwater palladium OR East Boulder",
+      "flag": "red",
+      "title_en": "Strike at Sibanye’s Stillwater East ends with wage deal - Business Day",
+      "title_en_source": "passthrough"
+    },
+    {
       "title": "Palladium Stays Near Its Lows as Vehicle Demand Weakens: Sibanye-Stillwater (NYSE:SBSW), Impala Platinum (OTC:IMPUF) in Focus - kalkine.ca",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaUxfSURxcUw2R1VGM3hxVDFRancwUnY5bHRNNDhJeDc5WktMMzdvOG4zZ3pTb0hpZUZfZUp1d0FXaWM0YVNEUW5yVndNYm1SUHlwUS1BYkxJTkxYS2FQR3BTUll2dkU3bU1OWlRBelpfWjBvVnU4V1dHdl9uUXFBOFpxWUxlN3B5UU1pVE1MT3FkMWNIOEdKSjZoeHZGWHQ5SmY5RVk4d09zNGhZZU93YkM4ZWpScjhNeW1hSGlPV0YwV2h0cVR6SG5pSEhOb21yUVppcUk2SEhST2J4eTQzY2d3?oc=5",
       "source": "kalkine.ca",
@@ -141,16 +171,6 @@
       "query": "Sibanye Stillwater palladium OR East Boulder",
       "flag": "red",
       "title_en": "Sibanye confirms wage agreement for East Boulder workers, strikes continue at Stillwater East, Columbus continue - Mining Weekly",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Sibanye-Stillwater finalises wage agreement at its US PGM operations East Boulder mine - Swiss Resource Capital AG",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRHpNQXcxclZlMUhiN3AwMkJnNGRHdV83VTdUeWVyZlZ6c2NfdUhuUmFQbll6QTE2QlVkNzg2SUxmRjRvUUp2VTI4UjUxWllLUnNVQTBqcXBhOWZoUW5ZY1pxWGZ5Z0duYVEwQWpyS01IMHBveFVDelVoQmY3aFBsS1kyZHJrLUtwSWVjVXZpNnBVYTZ4MDVmcVhPMHM1YXBvSmJuYWwwX1BZV3d3ZHUxM2VZV2VFWG1vTFJibUFvcnpFZ2NUQUZlZnhUY2Q?oc=5",
-      "source": "Swiss Resource Capital AG",
-      "published_utc": "2026-09-30T07:00:00+00:00",
-      "query": "Sibanye Stillwater palladium OR East Boulder",
-      "flag": "green",
-      "title_en": "Sibanye-Stillwater finalises wage agreement at its US PGM operations East Boulder mine - Swiss Resource Capital AG",
       "title_en_source": "passthrough"
     },
     {
@@ -191,16 +211,6 @@
       "query": "Impala Platinum PGM OR Impala palladium",
       "flag": "green",
       "title_en": "Impala Platinum After Earnings: Reiterating Buy Rating Due To Bullish Trends (IMPUY) - Seeking Alpha",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Implats pays out R17bn to shareholders as metal price recovery fills coffers - News24",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNU256WWxBcmRrRjYyWDdMMmZvdEQ1NHFDa1dBUTFyb3NjRUtGSERSUDhpSktzVC1jNFVlOWM1cXdnY0FiWm8yMlhFME81WU9xUjVuUU5YaENoZlEzWXlhbVg2UC16c1JzcUdNSWt3bDEybnVELTlSbVBOZGNoNmVPcGQxZjIzcjR2aDY2aHRSUjhXYjNrMHRGb0Vna0JlRU90emJuR3BkVjFRN1BmT1F1blBzVGUtWU1QN1F5c1JRS1czWWxX?oc=5",
-      "source": "News24",
-      "published_utc": "2026-09-03T07:00:00+00:00",
-      "query": "Impala Platinum PGM OR Impala palladium",
-      "flag": "green",
-      "title_en": "Implats pays out R17bn to shareholders as metal price recovery fills coffers - News24",
       "title_en_source": "passthrough"
     },
     {
@@ -261,6 +271,16 @@
       "query": "Sibanye Stillwater palladium OR East Boulder",
       "flag": "green",
       "title_en": "Sibanye-Stillwater warns US mine may close if workers oppose plan - MiningMX",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "It’s not us: Sibanye, Implats deny Northam overture - News24",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX0RtdzFEa1hhVzVlRGFyRGlVWXhBWXpnSDJCRkNkdnktNWdCWlZJTjVKa3k2SHRsYzNtOXlLaFhUNjB1ZU5iQ3REbDE0NkRMUTJRQ3hDazNYU0VVSnFsbjF3WUwyei1RQXhCc3JZalJURDBKWThiYTdBVmVDY0JGTDQ4YW9NNG01SUd6OW9DQnZqd2VHNlUyblh2dXFIV1BGdFdsYm5qS0o?oc=5",
+      "source": "News24",
+      "published_utc": "2026-08-26T07:00:00+00:00",
+      "query": "Impala Platinum PGM OR Impala palladium",
+      "flag": "green",
+      "title_en": "It’s not us: Sibanye, Implats deny Northam overture - News24",
       "title_en_source": "passthrough"
     },
     {
@@ -334,6 +354,16 @@
       "title_en_source": "passthrough"
     },
     {
+      "title": "Global Palladium Market Size, Share & Forecast to 2034 - Market Data Forecast",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pUlRtQWUzUUltNXFtR0Y1OFhhYXM4ZFJnNUpiSlAwLVk5QTExYkczNVlpRUxiSl94bTBYNVdFN2xIamFGeGpJVFk0MzZUZUR0eURiMGFVdGo3Z3RVQ1FrY3owR3dHcjNxcmV2cEtyRHkwVUxa?oc=5",
+      "source": "Market Data Forecast",
+      "published_utc": "2026-07-01T07:00:00+00:00",
+      "query": "Amplats OR Anglo American Platinum palladium",
+      "flag": "green",
+      "title_en": "Global Palladium Market Size, Share & Forecast to 2034 - Market Data Forecast",
+      "title_en_source": "passthrough"
+    },
+    {
       "title": "Norilsk Nickel sees 2026 global palladium surplus of 300,000 oz - Mining.com",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM284YWNuVXlRZWVQbWw5eUVNTjlBbTNBNElRakFsVEpyd0ZzUndqVy1MTGM5UGZWdlh5SVBwTE5RMTNGaWpKUFNUWHpLS2xOZ2xqWnZtaVN5RnRVUThIdHZhOHV1cUwyZHoyLXZfbnpKVkNvSVhpUnVyOWhFc0xlcXBCOWNJNjJXc2pKeEVtbV9FSF9h?oc=5",
       "source": "Mining.com",
@@ -381,36 +411,6 @@
       "query": "Norilsk Nickel palladium OR Nornickel palladium",
       "flag": "yellow",
       "title_en": "Fed Policy Dissent & Russian Palladium Tariffs Reprice Platinum Group Metals Beyond the Automotive Cycle - Crux Investor",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Russia’s Nornickel Reports Sharp First-Quarter Drop in Metal Output - The Moscow Times",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWll6MEUyOVdvZ0F3QzNzOXVFOWIyaS1Ua2I1cXJJazczWF91LWFHbXI1c0lpLXVsY2FXYW42Y3lXNXpfYjVSTDFMUkpCQlpzeUZkUjJ6MkNzQXQ4c18ydXBjUFpCQ19oanVMSmpDeXpKSWZ5d1dEQXVfQ2lXQlVxR3huemllOWIwZDludzdmY3kyd3JiS2F6emZha3dKTkkzZEVtd25lY1R6dkRvQml4V2lLeHhLUQ?oc=5",
-      "source": "The Moscow Times",
-      "published_utc": "2026-04-28T07:00:00+00:00",
-      "query": "Norilsk Nickel palladium OR Nornickel palladium",
-      "flag": "green",
-      "title_en": "Russia’s Nornickel Reports Sharp First-Quarter Drop in Metal Output - The Moscow Times",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Platinum or palladium: Which metal is a better investment? - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdk0wYVZ1aEN5YjBHRS12ZEpfZDluMFZPQmgyRTZmNC1qWm9kOEZ0MHVkTlI2MlNvTWlMS0dTMzU0YUFWZUh1c0c3cmtBQXRXUW04QkFyRFFCX3pTRUhmcmJSZkN4RDNpaFNtT0dmUXlOM3pGSUdDTHNnMDFiTHVXYmlQM0xCVi1z?oc=5",
-      "source": "USA Today",
-      "published_utc": "2026-04-23T07:00:00+00:00",
-      "query": "palladium supply OR palladium shortage",
-      "flag": "green",
-      "title_en": "Platinum or palladium: Which metal is a better investment? - USA Today",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Nornickel seeks new market for palladium in EVs with catalyst for lithium‑sulphur batteries - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQ3ZWMm5lcmhwRndNOWwyT0ZUS2lENWJoUjZ0S0hvQ01weXNLSkpnT1RmaG1BQ1k2aVUzekJmajdWb19nQ0dUWkl3LXB4U2lfQkxleF9rdXBmY180VTJMZGJlWThwd3BjbW92QmV2ZFVlaGpsTTFMdWVkRDk2LXNiYzgySTMtOGVFNTVPNUtnWDQ1clNERVhSQzVidThFSlNiSXRfRDF6SlBMZVpLUzFUOXRrWjN3R05GOTVnOUh5Q29lQ0lUbUVtMnBCTQ?oc=5",
-      "source": "Reuters",
-      "published_utc": "2026-04-14T07:00:00+00:00",
-      "query": "Norilsk Nickel palladium OR Nornickel palladium",
-      "flag": "green",
-      "title_en": "Nornickel seeks new market for palladium in EVs with catalyst for lithium‑sulphur batteries - Reuters",
       "title_en_source": "passthrough"
     }
   ],
