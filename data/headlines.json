@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-16T22:26:32.422106+00:00",
+  "as_of_utc": "2026-12-17T06:55:06.226215+00:00",
   "source": "google_news_rss",
   "commodity": "niobium",
   "queries": [
@@ -102,16 +102,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "Sh700bn niobium deal puts Tanzania in US supply chain - www.thecitizen.co.tz",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQanYxdzVrYi1rQ1FRSzRHcVN6RW9EcHhnZU5JdXlKSTJXMEFKSDVmUUJ0UU1XdzJHR3hxdEZZWmxKSDVSeER6Z2VseTB1dXZ4UlExYlpYX0pDNE9ySGxPa2pmcndudldSZFJRTWJJMTBjVENobXk5R3hoUnV1cGdxVEYxcUJnemlnUUkxbGFMM19wY2xRYlJxZnpGOVBBcXF0S1A3dmdTa1lHSjZmaHc?oc=5",
-      "source": "www.thecitizen.co.tz",
-      "published_utc": "2026-06-06T07:00:00+00:00",
-      "query": "Brazil ferroniobium OR ferronióbio export",
-      "flag": "green",
-      "title_en": "Sh700bn niobium deal puts Tanzania in US supply chain - www.thecitizen.co.tz",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "Tanzania's Mbeya Is About to Become One of Only Four Places on Earth That Produces Ferroniobium - Uchumi360",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hc3g0Tks2NVY5UTRKRkt4Y0JmMUpwR1EwUmFPVGJCUy1RYTZ3TjlxWWo2SFJzWWJPM3AyMGdwZ0FZZTE4Y0V1MXhwQjdLdy03TXZIRVZYd0V4WkY0ZE96QVpoTQ?oc=5",
       "source": "Uchumi360",
@@ -199,16 +189,6 @@
       "query": "Araxá CBMM OR nióbio",
       "flag": "green",
       "title_en": "Codemig, CBMM renew niobium deal until 2070 - Valor International",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Komatsu MC51 gets its next underground project - International Mining",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRGo3N3hwc3RGRmZseG1lc2pWbkREYWtwaWZudlZtYW0welZmdEdEV3dvTnBIbU45VWpGWk4tNnJlaldpbVNtY240aUhPQ1QwR0R2WU5oelAxN1BBcGVlR3FiSmhCQ3F1eGE5eGJWeDRzaHZKaEdqMnNiSXprQmpvLS1PT3ZrYVBsMlItdTZUZHVqY3pSaVhHdks0ZWxMM2tET1dCS3lKRVJMNnNMbjlmRmpjQQ?oc=5",
-      "source": "International Mining",
-      "published_utc": "2025-09-17T07:00:00+00:00",
-      "query": "Niobec niobium OR niobium Quebec",
-      "flag": "green",
-      "title_en": "Komatsu MC51 gets its next underground project - International Mining",
       "title_en_source": "passthrough"
     },
     {
@@ -372,6 +352,16 @@
       "title_en_source": "passthrough"
     },
     {
+      "title": "International trade in critical raw materials - ec.europa.eu",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaTRYTkZNQ09CYWhnczNsS2tBQ2Q0MzBhbFVxamxRVUpZT3A3eEFDUkpORmN1alhjOWV1M0ZmTndObnVucXJ5OTVRWDlVbUlaaURLMjhYbEZPbzhZa2xvUlBhYUk0dkU1bVhTb2dKSWFvbF9Db1lxakQ3Q3Jyc1M5eElmT3ZOTk1tVGZsUzNwbzgyb3pkWDhCNXJFd3NGS0NNTDJTRVRnclFMc2lTNkswUnl3?oc=5",
+      "source": "ec.europa.eu",
+      "published_utc": "2023-11-06T11:53:15+00:00",
+      "query": "Brazil ferroniobium OR ferronióbio export",
+      "flag": "green",
+      "title_en": "International trade in critical raw materials - ec.europa.eu",
+      "title_en_source": "passthrough"
+    },
+    {
       "title": "CA2DM@NUS and CBMM develop advanced niobium-graphene batteries with 30-year lifecycles - Graphene-Info",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ3Z5azZLQWxqa3BQZmpyTFhzWnlpdzhkVEd3d2hlMUxRY3QtVUhPN3pDOXkzVzE5R1gwS2drMWV5Y3dES0xrLXI0bXNVRkFacG91V3VMOTl2RkwtZWJuREJXNFFvSF9EbWcycklpS181RUE5ZkVRcHJEVUl4eWloSkpGME54VTF3MUplSVZrRlVjWHlXa2psQkZIMU5MY3NK?oc=5",
       "source": "Graphene-Info",
@@ -409,6 +399,16 @@
       "query": "Niobec niobium OR niobium Quebec",
       "flag": "green",
       "title_en": "Niobec unique in North America - Canadian Mining Journal",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Redpath completes largest raisebore by volume in the Americas at Niobec niobium mine in Quebec - International Mining",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeVp6VTlOa0ZLMmo2amVzVjYxMm9zWXA3eU45UlpDSWtsREFsZWJKamdsZXRyQVRtaW9zUW11WC1DYlFUTS0zV0hyNFZMT25QRjdfMGtkSDdhRWJTdUE4U25aYlU4ZE1kTmtnOG5pempQREhidVZsRTVZazVHcGplTDljbXJMRFNyQ1ZDMVR3TldJdENfenVJNnBMMTJ4dFVRbXl3ZUkyLUVKVklfc3BvSWtR?oc=5",
+      "source": "International Mining",
+      "published_utc": "2021-02-11T08:00:00+00:00",
+      "query": "Niobec niobium OR niobium Quebec",
+      "flag": "green",
+      "title_en": "Redpath completes largest raisebore by volume in the Americas at Niobec niobium mine in Quebec - International Mining",
       "title_en_source": "passthrough"
     }
   ],
