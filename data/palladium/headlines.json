@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-19T05:57:02.710714+00:00",
+  "as_of_utc": "2026-12-19T18:58:15.759084+00:00",
   "source": "google_news_rss",
   "commodity": "palladium",
   "queries": [
@@ -11,7 +11,7 @@
     "palladium sanctions OR Russia palladium antidumping",
     "Zimplats palladium OR South Africa load shedding PGM"
   ],
-  "item_count": 66,
+  "item_count": 67,
   "items": [
     {
       "title": "Russia’s Norilsk Nickel expects global palladium deficit to double in 2027 - IntelliNews",
@@ -61,6 +61,16 @@
       "query": "palladium supply OR palladium shortage",
       "flag": "green",
       "title_en": "Russia's Nornickel sees 2026 global palladium deficit of 0.1 million ounces - TradingView",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "U.S. imports from Russia were up 59% in October, with uranium and palladium leading the way - https://theins.press/en",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FMkFTYUZtTlZQZmUxbFVnZzItVUF3V0x2Y01TTnRGeFpYeWlMcC1wSWZKQWlxQldieHRwZGlJdUZWU053SU5jbHc3VQ?oc=5",
+      "source": "https://theins.press/en",
+      "published_utc": "2026-12-09T08:00:00+00:00",
+      "query": "palladium sanctions OR Russia palladium antidumping",
+      "flag": "green",
+      "title_en": "U.S. imports from Russia were up 59% in October, with uranium and palladium leading the way - https://theins.press/en",
       "title_en_source": "passthrough"
     },
     {
@@ -234,16 +244,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "Sibanye-Stillwater (SBSW) receives strike notice for sections of its US pgm operations; East boulder mine not included in strike notice; negotiations continuing - Newsquawk",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxObDBuU1UtVkh1ejZYZXVYYkZxaTdBRzkycHI2YTItOTZMWmg3cUh0allBLWxIY0dCLWt4UDNJZGQ5MHMxQ1MyT0o2OVB3MGRKUDFWNDRORU9nWF8yR1NOMU1rUUNzMmp6SFlNelpjMHI1VkVwYmFlWFE2bVdBY1E1Y1dhdkJDdjVIRElSV0tpa0EzTm9oN3JYbGxoOE03dnB0Q1RYQjFkXzVjZDJ5Y2c5aEVpYzh3TUtFekFrVXpRQS1kRG5KcVQ1bjFmZDhYOElvZklCSk8wa0FBck1Vakl1c0JCQlNkdFRTM2JVM2ZyUTRRUlNVQ3JWazNsV0pZeTRBM0JDZXRaZ25XajVpcXZsdUtDRVNvRU50bVlhVw?oc=5",
-      "source": "Newsquawk",
-      "published_utc": "2026-09-02T07:00:00+00:00",
-      "query": "Sibanye Stillwater palladium OR East Boulder",
-      "flag": "red",
-      "title_en": "Sibanye-Stillwater (SBSW) receives strike notice for sections of its US pgm operations; East boulder mine not included in strike notice; negotiations continuing - Newsquawk",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "Sibanye-Stillwater warns US mine may close if workers oppose plan - MiningMX",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLVVXY2JfM0pnR2ZmelZTcm5QeGxjaTk0VlA4OF83QlJmNW1oTlVQMEg0WURzbXcyS0VPOEF2MlVSWWhNZ2g5cVR3SHI4OFhkVjRaSjN3LWtLWl94Znc4Mmw0VTZXbUFIX01ZUm5wSHdJTUdMckZ3dy1VQVNLMjlWMWtiYUV2UWdaR2xZcm0wZFR0RVJQMEJsY2VSbGhjQS1uRk16U05BZEdvTzFH?oc=5",
       "source": "MiningMX",
@@ -251,6 +251,26 @@
       "query": "Sibanye Stillwater palladium OR East Boulder",
       "flag": "green",
       "title_en": "Sibanye-Stillwater warns US mine may close if workers oppose plan - MiningMX",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Strike to begin at Sibanye-Stillwater’s US operations - Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZDZMMXdkZG8zUjluOGJGUjEyRFB1NDVWcEwwNC0tZ1NxRzhiSmFQaHM1cGt1V1FDLWpQZzBOZGV1akgtbHc5cUtJeU5LMFlYdGozejJ0akpMRXlCQkpVSmV5ZTNmUDY3cTc2a2VFNnBzRVYyOGgtZXV0eWl1SFZvNWpB?oc=5",
+      "source": "Mining.com",
+      "published_utc": "2026-09-02T07:00:00+00:00",
+      "query": "Sibanye Stillwater palladium OR East Boulder",
+      "flag": "red",
+      "title_en": "Strike to begin at Sibanye-Stillwater’s US operations - Mining.com",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Strike looming at Sibanye Stillwater mine as contract talks fall apart - KTVQ",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNN3FsbTM5MUJNY3VueVVMWU5hVjlNd0c2UnhyVGd4UkFIQXBTZUc1X0RrTGRfQ3dnbVF1aGttWVFVTkExUlpjcmEycFJPcjJpTXBheTdDcllSTHo0NjR4d0JMeEJSd3BvZ3VZWlJ6UjRxTFIzREh2Znc5OUdRWWEyZ21UVE1ON2EzdE5vWjdVdnB5ZjZ3QWg0S3ZNRW4?oc=5",
+      "source": "KTVQ",
+      "published_utc": "2026-09-01T07:00:00+00:00",
+      "query": "Sibanye Stillwater palladium OR East Boulder",
+      "flag": "red",
+      "title_en": "Strike looming at Sibanye Stillwater mine as contract talks fall apart - KTVQ",
       "title_en_source": "passthrough"
     },
     {
@@ -311,16 +331,6 @@
       "query": "Norilsk Nickel palladium OR Nornickel palladium",
       "flag": "green",
       "title_en": "Experts raise concerns as Russia shifts palladium refining closer to Finland - Yle",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Impala Platinum: Flat Production, Higher PGM Prices, Vulnerable To Volatility - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTXVRamdIZVVBUWlDUWx4UmFWeHZqek5ndkVGb29adVBMVTlVNFRDTXhXa1FIbjhid3cyNU5IaENVT3IyMWZQWUN1MkUwcjJfSkw4dUh4T0lXTDFTNjJucXlHamM3aF9jdkN6ZVY2M3VPSDJMNXZUZHk2b2FmaG4zNEs4Nk1LcGlERUxkZ1NiTzNqUFdZem9tMGI1UmJ0UlJPX0tjVmpmcno5RGJnVDQ0Ni1tMDBzdw?oc=5",
-      "source": "Seeking Alpha",
-      "published_utc": "2026-07-02T07:00:00+00:00",
-      "query": "Impala Platinum PGM OR Impala palladium",
-      "flag": "green",
-      "title_en": "Impala Platinum: Flat Production, Higher PGM Prices, Vulnerable To Volatility - Seeking Alpha",
       "title_en_source": "passthrough"
     },
     {
@@ -401,16 +411,6 @@
       "query": "Norilsk Nickel palladium OR Nornickel palladium",
       "flag": "green",
       "title_en": "Russia’s Nornickel Reports Sharp First-Quarter Drop in Metal Output - The Moscow Times",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Platinum or palladium: Which metal is a better investment? - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdk0wYVZ1aEN5YjBHRS12ZEpfZDluMFZPQmgyRTZmNC1qWm9kOEZ0MHVkTlI2MlNvTWlMS0dTMzU0YUFWZUh1c0c3cmtBQXRXUW04QkFyRFFCX3pTRUhmcmJSZkN4RDNpaFNtT0dmUXlOM3pGSUdDTHNnMDFiTHVXYmlQM0xCVi1z?oc=5",
-      "source": "USA Today",
-      "published_utc": "2026-04-23T07:00:00+00:00",
-      "query": "palladium supply OR palladium shortage",
-      "flag": "green",
-      "title_en": "Platinum or palladium: Which metal is a better investment? - USA Today",
       "title_en_source": "passthrough"
     }
   ],
