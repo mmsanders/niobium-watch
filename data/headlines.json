@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-19T18:58:15.759084+00:00",
+  "as_of_utc": "2026-12-20T05:56:20.116341+00:00",
   "source": "google_news_rss",
   "commodity": "niobium",
   "queries": [
@@ -35,7 +35,7 @@
       "title": "NiobiumX Mining Inc. (OTCQB: NIOXF): Niobium Is Behind US - GlobeNewswire",
       "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNdVN2TTBQSkRxUjl5TFV0alItTmtTWjgtODR2MkZKVWx4bHZ3bDlpYTB0cjZwWmJEOWJfX2ZxV0k0aVA0T1g1UzFJbmg3RHdxZ1B2RjNDVHF0NnA0RWdlZm5yYmpkeGtldGNtVy15bE5QUEdtbjd4YjVLX3IzRTc1VHlrdzc0V2tETmloN0JFMmRHSEpKQ0F0WGV3UEItM2FSd3ZwNkJYVzJIYlhFSXhidk9PTy1NUDZsS3ppQ0JJRG9DNHJ0QmcydGV5SFYxNDBXSG9rVklVcGkyVWZ3NEl4X0ZXWHQ2SFFrb1ZKQmJabVlLUV92OXF1MVBRVEE4ZlFoSC10YlV2RzNyeWFqQmstOXMteGlRQQ?oc=5",
       "source": "GlobeNewswire",
-      "published_utc": "2026-11-23T17:30:08+00:00",
+      "published_utc": "2026-11-23T08:00:00+00:00",
       "query": "Niobec niobium OR niobium Quebec",
       "flag": "green",
       "title_en": "NiobiumX Mining Inc. (OTCQB: NIOXF): Niobium Is Behind US - GlobeNewswire",
@@ -119,6 +119,16 @@
       "query": "Brazil ferroniobium OR ferronióbio export",
       "flag": "green",
       "title_en": "Sh700bn niobium deal puts Tanzania in US supply chain - The Citizen",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Tanzania seals strategic minerals deal - Daily News",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WUlhrQWpuZHdCc0pHaUZfMTVJc0RqWk5KRU94UmNPaHBZc0hTUkprMlNNVHFUSlIxMmVzdzR2SHlGZm16N01zR3pGN3kzdnRfdWJuWlV2OThvYnpEdHZEVVJhVzA2QmlUQTJlZW82azQ?oc=5",
+      "source": "Daily News",
+      "published_utc": "2026-03-25T07:00:00+00:00",
+      "query": "Brazil ferroniobium OR ferronióbio export",
+      "flag": "green",
+      "title_en": "Tanzania seals strategic minerals deal - Daily News",
       "title_en_source": "passthrough"
     },
     {
@@ -339,16 +349,6 @@
       "query": "Brazil ferroniobium OR ferronióbio export",
       "flag": "green",
       "title_en": "International trade in critical raw materials - ec.europa.eu",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Ferro-niobium in Turkey Trade - The Observatory of Economic Complexity",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Odkd3YWJGaE11cFppNTM3bDFDZVFPTnR3Yzl4b1pqbnN0VVQ0eUotTFI2Nml4OHQyc3NfODQ5ZzUxYkN4R0hqOV8wS1JBa2pFbEJBd2dLMWg5UUhRa25nNDR0ZEhKUXV2YW9XbWV4ZHl6OWJ6QnY3d0hKYmNQZw?oc=5",
-      "source": "The Observatory of Economic Complexity",
-      "published_utc": "2022-10-19T19:07:49+00:00",
-      "query": "Brazil ferroniobium OR ferronióbio export",
-      "flag": "green",
-      "title_en": "Ferro-niobium in Turkey Trade - The Observatory of Economic Complexity",
       "title_en_source": "passthrough"
     },
     {
