@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-20T05:56:20.116341+00:00",
+  "as_of_utc": "2026-12-20T18:58:06.235685+00:00",
   "source": "google_news_rss",
   "commodity": "helium",
   "queries": [
@@ -404,13 +404,13 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "MRI providers keep eye on rising helium prices amid war in Iran - Fierce Biotech",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaTduY3NpTGJLSXByQzhKa0EtY2FlMnZSekdLa09ycnM3d3VvaGF1VF9mdUZJUmdsVWhIOW41bHFodTBBSWQ4ZWloaE4tck9GNXVBcVVzWUkxaUtzV2hOV3hmbHdZdlp6LURKLXpMNFpwQTh6bndvM3BNQk5GVmtWV2J4Z0JONVg2RG1HLTAzc3ZDVWFrakY5UFI5TQ?oc=5",
-      "source": "Fierce Biotech",
-      "published_utc": "2026-03-23T07:00:00+00:00",
+      "title": "Helium supply crunch puts MRI services at risk amid Qatar disruptions - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRWYxSGR1UjdRcnctaHVsMnptYWYyaFB5MWFQRmtQY1N0M0x5LVVaeTZKWkZMVGdSeXhVdGxJZjlFQjN3OFcxek5VZ05HNGpHa2dCNW5hUjVtUFBRWGJrbGY0ZTJGNnd3VzRRLW5ZN2NKSk1nZjNMOXFhSkh2OXM2SkhMRG1aRGRoMWpQMThQaHJHbVAxamdOOS10d0J5SGVqYTNFZXBLaHY?oc=5",
+      "source": "Euronews.com",
+      "published_utc": "2026-03-25T07:00:00+00:00",
       "query": "MRI helium shortage",
       "flag": "green",
-      "title_en": "MRI providers keep eye on rising helium prices amid war in Iran - Fierce Biotech",
+      "title_en": "Helium supply crunch puts MRI services at risk amid Qatar disruptions - Euronews.com",
       "title_en_source": "passthrough"
     }
   ],

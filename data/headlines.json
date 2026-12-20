@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-20T05:56:20.116341+00:00",
+  "as_of_utc": "2026-12-20T18:58:06.235685+00:00",
   "source": "google_news_rss",
   "commodity": "niobium",
   "queries": [
@@ -9,7 +9,7 @@
     "Niobec niobium OR niobium Quebec",
     "Brazil ferroniobium OR ferronióbio export"
   ],
-  "item_count": 47,
+  "item_count": 46,
   "items": [
     {
       "title": "Tantalum and Niobium | Who Leads Global Imports and Exports? - Shanghai Metals Market",
@@ -19,16 +19,6 @@
       "query": "Brazil ferroniobium OR ferronióbio export",
       "flag": "green",
       "title_en": "Tantalum and Niobium | Who Leads Global Imports and Exports? - Shanghai Metals Market",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Ferro-niobium (HS: 720293) Product Trade, Exporters and Importers - The Observatory of Economic Complexity",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtQzhpWDhfZnNYa0dBalJyd0hRWlJLa0ZrRWtwSzJUZ0xlYkJydG82Q29WbUxnNjZoSWJnV1VBUUVFU3VZTzNUeTZUa0JzQVZoalBvb0k1UjM?oc=5",
-      "source": "The Observatory of Economic Complexity",
-      "published_utc": "2026-12-03T15:23:07+00:00",
-      "query": "Brazil ferroniobium OR ferronióbio export",
-      "flag": "green",
-      "title_en": "Ferro-niobium (HS: 720293) Product Trade, Exporters and Importers - The Observatory of Economic Complexity",
       "title_en_source": "passthrough"
     },
     {
@@ -142,16 +132,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "CMOC Brasil's record-breaking niobium production confirms its leading global position. - IBRAM - Mineração do Brasil",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUjh3TnVPQVZrZ0ZEZWxSai1naE9RMEQ2bVM3RnhBTHVtMDhFVU9WY0VPcVBaaGFzOGVaZG9tZHluOE5PV2NCS190SWw5SXhyYVJFRjFpaVVxbS1iNUtITWZSalBWSF9GTTAxUUp1NGZXM2J5QU9rS1RwU0JHWjBIWGRHeTVjQkF3aktZNUQzRkFSZmRVeWNXWFpHdW03d1ZncHhfMFRqWUhLUzhkM3lJT2d6aW91WmVQYlhkLWFGUVRsTDVRU3c?oc=5",
-      "source": "IBRAM - Mineração do Brasil",
-      "published_utc": "2026-02-26T15:29:25+00:00",
-      "query": "CMOC Catalão nióbio OR niobium",
-      "flag": "green",
-      "title_en": "CMOC Brasil's record-breaking niobium production confirms its leading global position. - IBRAM - Mineração do Brasil",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "China’s CMOC makes US$1 billion Brazil gold push as bullion jumps on rising global risks - South China Morning Post",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPemJoUVZZT3ZQLWNBOUNXemwtM2JxMVBydG5TVG9FN1N1aGpVUllJaXBod2RYV1ppUU1JdVdxQ3c0bDZHUHg1YnlaTmFVUE1oZVpiaUZ1WmthQU9yZzNIRWVWZ0gtQ3g2STRBVm11b0kwLWdXemUxblF5QkZkc3RTTTlfcmdhY0FHS1VQVDFlV2lDZ1RQajNuS3Jia2J0N0drTzItWm1HWVVaeDdLYlQ5enZwTnNPSllrQU9zcnJUQWtVUVZ3Rldn0gHHAUFVX3lxTFB6dzM0TXlQY1VmMFZXV3VVUklESWpqQ24wMTBKM1Myend6QW1tbGFFWlhzNWRhMUdmdHVUTFFuUXdnczRnNGpaTENuTlVkVDRCR3NvUHhNSGstZkJVMl90ZTQwMXlualNkanBjUDFqM2xrSTVOZ2dRX3hjRVJKZFN4UlN3N3dlajNyYk5hV1diQjNMTVhhVkVLcUV0QXpEZ2NTbWtSa0VDMW84N1k0ZmpfM1l4M2tBNm1JcmdNNW9YWDlQcUx1T1k?oc=5",
       "source": "South China Morning Post",
@@ -219,6 +199,16 @@
       "query": "CBMM nióbio OR ferronióbio OR niobium",
       "flag": "green",
       "title_en": "Sojitz’s Niobium Business: Ensuring Stable Supply of an Essential Additive in High-Strength Steel Manufacturing - 双日株式会社",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Research centers and companies in Brazil finding new applications for niobium - Revista Pesquisa FAPESP",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSkpJZGZuUEE3aDlMakNMdEM5NVJaaWpTZzhlNVNsTVRyXzBEekdTOFY0TlBMeU9aVzdobkN6dFhNQ1RSWm9DbE9DYnJSMU1XSDZWZzRUWl9tR2FWT2tST1BHQUtYeE9LekRJZnVkYy1mU1FmTHp1YkVWck9ydjJWOVE5blRoX2VEOUg5M3pLUVpTSVN3MFpaYThOWE1YV2c5QUVXRnN0NUp4UG9VVHVNY0tNc1FyUQ?oc=5",
+      "source": "Revista Pesquisa FAPESP",
+      "published_utc": "2025-08-26T00:20:55+00:00",
+      "query": "Araxá CBMM OR nióbio",
+      "flag": "green",
+      "title_en": "Research centers and companies in Brazil finding new applications for niobium - Revista Pesquisa FAPESP",
       "title_en_source": "passthrough"
     },
     {
@@ -352,16 +342,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "CBMM plans new niobium oxide plant - Valor International",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOU0Y0TEhIOFdVRWVLbi1sWEhVVERMQlJMOGhoanpKUFlNQ19NU0pseXJ1WTg4MFVKT1VvaGp5blpXVnNvMGxRVUM2RWMxTDJoX3JwbjZyc2pmR2J5dXlsNzgtZkVidFhRaW54V2ZLblhUWGptcFpYSnFfdk5McTdtS1hYeEtadE9QcEtqalF2dm4xb0J5TTNXaWk2UGNXYzNOaW9hNdIBswFBVV95cUxNS29HbWtSV19BU1doajJaRTA0bkpqV3llMzdKMm1WclpRdDU1ZFRqRmQ1Y2dPNVZoOElfbWtJYXI4aVQ2d3NfRWduaGVRN3BsenQwekllc05QT2F2RENlVDZQUU1hYjh1R181bmNQME1VclR5VE5nVWdHVWV1Wk1PMVZFbzJlOU9ySDJYUnlMM05NZWkwb3dyekZOcG9JM3lyMmhTWUkwQlFqMDZya2w3eVF3QQ?oc=5",
-      "source": "Valor International",
-      "published_utc": "2022-07-06T07:00:00+00:00",
-      "query": "Araxá CBMM OR nióbio",
-      "flag": "green",
-      "title_en": "CBMM plans new niobium oxide plant - Valor International",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "Magris acquisition of Niobec Niobium Mine - Torys LLP",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tc0d2YnNPZDF0N2Vta2ZSSEZ3cm5icDFYZE1VRU1vRnlEWmZSbi1iMDBBMGtZZXJkcmZDNGdoM1BNeXlGY1ZlOFB3UV9tNmc4UEdtV1hBNEtqMmVEVFdrLVZGRDR2Ykt4NmoxSmhlNTNBSm9uUklTNHc1Zw?oc=5",
       "source": "Torys LLP",
@@ -409,6 +389,26 @@
       "query": "Araxá CBMM OR nióbio",
       "flag": "green",
       "title_en": "Boston Metal to trial molten oxide electrolysis on CBMM ore - International Mining",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "At a Glance: Niobium powerhouse CBMM - BNamericas",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01RGYwSE5TOElGb1hxRXNKNVo1THhZbkx6bWt3UFY2eUhWWkpwWHU1Y1ZmbGtIaHFmVVJxb2J6eGdES3FfbmdRRkpjd3l5WERoWkdLQ3VvZzd6ZThPVEg1dGJ3alRUYXhOMkNVVFhTX0FFV0hWVUlSTVJLWlpnbkU?oc=5",
+      "source": "BNamericas",
+      "published_utc": "2019-08-30T07:00:00+00:00",
+      "query": "CBMM nióbio OR ferronióbio OR niobium",
+      "flag": "green",
+      "title_en": "At a Glance: Niobium powerhouse CBMM - BNamericas",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Former Barrick Gold chief the new owner of Iamgold’s Niobec mine in Quebec - Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVzJvbTdLamF2RExoWTMxbXZRSjUxU29lenJmdjVOWmp4ak5BYUZCWEMwSU9ReTV6bmhZMFl2Z3BwbkgxTDNhMVdka25tOU9saG54cXF0SDRhTHZLemNzTkpEd0ZXSERPU1B6ckEzdy03T09Oa25Zek5pYVJrNVVNTDhjOFJoS3ZDVXFhNXlNNHB2OE1VVUhtajNCNW9vbGo2MjdxZ0ZkUU82S1ZlZFE?oc=5",
+      "source": "Mining.com",
+      "published_utc": "2019-06-13T14:20:20+00:00",
+      "query": "Niobec niobium OR niobium Quebec",
+      "flag": "green",
+      "title_en": "Former Barrick Gold chief the new owner of Iamgold’s Niobec mine in Quebec - Mining.com",
       "title_en_source": "passthrough"
     }
   ],
