@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-20T18:58:06.235685+00:00",
+  "as_of_utc": "2026-12-21T06:57:30.107246+00:00",
   "source": "google_news_rss",
   "commodity": "palladium",
   "queries": [
@@ -11,8 +11,18 @@
     "palladium sanctions OR Russia palladium antidumping",
     "Zimplats palladium OR South Africa load shedding PGM"
   ],
-  "item_count": 68,
+  "item_count": 67,
   "items": [
+    {
+      "title": "ANGPY Stock Price and Chart — OTC:ANGPY - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mREFSTEw0d2YwQ1phSnpEWWthSjN4WTEtYzFqUm5PN3dKUm5nZGhuY2JyS2Y3bmF0WWhVSzFmeGloRGN2ckNVSENsR3BVV3JVZEpoSkxoRVhQQQ?oc=5",
+      "source": "TradingView",
+      "published_utc": "2026-12-18T16:32:48+00:00",
+      "query": "Amplats OR Anglo American Platinum palladium",
+      "flag": "green",
+      "title_en": "ANGPY Stock Price and Chart — OTC:ANGPY - TradingView",
+      "title_en_source": "passthrough"
+    },
     {
       "title": "Russia’s Norilsk Nickel expects global palladium deficit to double in 2027 - IntelliNews",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMlpzdEhDYVhCdEk2cVRuc04xbDM3aERhX3YtSi04VDN6dXBIeklJeFNZOEFtWVRNeEhVTWV0enRkeHZBeVJXTWJlelNKV013RG1scmFwMnlKT2Y4S2NCd3pUa0E0MXQ1Ykx4bTIwVTg4NXFBM2lOUmhZbEVVdXoxSkxhcmIxS005UmMyaW83OUg1bUh1bE9wQXd6NE9XNVhUS1JaNw?oc=5",
@@ -154,16 +164,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "Sibanye confirms wage deal, strike end at remainder of US operations - Mining Weekly",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX3pZeUltWEpZcnpQR0k3XzFMWGZkQlZWUE5VVENmUllvM3JKZnJURlFJQ21QQjZZblp6Zld5M3piM0M0eS1RY3dZQjJLM25FSVVxVU12S29xZGFFTGtIYUNLZ3hyVXRvdGdtdDBLb05Nb3Z3Tk9fdjl0Y212dU5RVFdlNGNaWUtLVTdqVllYOGZBN013QTFpTjBDSk9kY2tieVlhRmZoNE1Pc3NuNEhjcFEwM3Fqdw?oc=5",
-      "source": "Mining Weekly",
-      "published_utc": "2026-10-07T07:00:00+00:00",
-      "query": "Sibanye Stillwater palladium OR East Boulder",
-      "flag": "red",
-      "title_en": "Sibanye confirms wage deal, strike end at remainder of US operations - Mining Weekly",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "Palladium Stays Near Its Lows as Vehicle Demand Weakens: Sibanye-Stillwater (NYSE:SBSW), Impala Platinum (OTC:IMPUF) in Focus - kalkine.ca",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaUxfSURxcUw2R1VGM3hxVDFRancwUnY5bHRNNDhJeDc5WktMMzdvOG4zZ3pTb0hpZUZfZUp1d0FXaWM0YVNEUW5yVndNYm1SUHlwUS1BYkxJTkxYS2FQR3BTUll2dkU3bU1OWlRBelpfWjBvVnU4V1dHdl9uUXFBOFpxWUxlN3B5UU1pVE1MT3FkMWNIOEdKSjZoeHZGWHQ5SmY5RVk4d09zNGhZZU93YkM4ZWpScjhNeW1hSGlPV0YwV2h0cVR6SG5pSEhOb21yUVppcUk2SEhST2J4eTQzY2d3?oc=5",
       "source": "kalkine.ca",
@@ -264,6 +264,16 @@
       "title_en_source": "passthrough"
     },
     {
+      "title": "Sibanye-Stillwater receives strike notice for sections of its US PGM operations - Mining Weekly",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPempJN1N2TWdBYUNJT3pKUGJFQmJZVjRuYVB3QWVkYW9KeXlIaU5BWTdqeFhhcXNqWHdjRFNKaVU5dzBWcnBfY3BCSVVLRVVYcW1uQ1cyekUwRWMxZzFjelJ2SHRiTG80aHoyM3ZDbTRvZkFWZG5MZUFaa1JfOGRHeGZCTmZORGI1UkMyUFZpYW9EdjBReUhjZHUyb2hqQkdqUzRhQ01NbTh5NVNodU1ZWGJhSTRoazQtVlp3VGwzMzVzOU9XVHc?oc=5",
+      "source": "Mining Weekly",
+      "published_utc": "2026-09-02T07:00:00+00:00",
+      "query": "Sibanye Stillwater palladium OR East Boulder",
+      "flag": "red",
+      "title_en": "Sibanye-Stillwater receives strike notice for sections of its US PGM operations - Mining Weekly",
+      "title_en_source": "passthrough"
+    },
+    {
       "title": "Strike to begin at Sibanye-Stillwater’s US operations - Mining.com",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZDZMMXdkZG8zUjluOGJGUjEyRFB1NDVWcEwwNC0tZ1NxRzhiSmFQaHM1cGt1V1FDLWpQZzBOZGV1akgtbHc5cUtJeU5LMFlYdGozejJ0akpMRXlCQkpVSmV5ZTNmUDY3cTc2a2VFNnBzRVYyOGgtZXV0eWl1SFZvNWpB?oc=5",
       "source": "Mining.com",
@@ -271,26 +281,6 @@
       "query": "Sibanye Stillwater palladium OR East Boulder",
       "flag": "red",
       "title_en": "Strike to begin at Sibanye-Stillwater’s US operations - Mining.com",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Strike looming at Sibanye Stillwater mine as contract talks fall apart - KTVQ",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNN3FsbTM5MUJNY3VueVVMWU5hVjlNd0c2UnhyVGd4UkFIQXBTZUc1X0RrTGRfQ3dnbVF1aGttWVFVTkExUlpjcmEycFJPcjJpTXBheTdDcllSTHo0NjR4d0JMeEJSd3BvZ3VZWlJ6UjRxTFIzREh2Znc5OUdRWWEyZ21UVE1ON2EzdE5vWjdVdnB5ZjZ3QWg0S3ZNRW4?oc=5",
-      "source": "KTVQ",
-      "published_utc": "2026-09-01T07:00:00+00:00",
-      "query": "Sibanye Stillwater palladium OR East Boulder",
-      "flag": "red",
-      "title_en": "Strike looming at Sibanye Stillwater mine as contract talks fall apart - KTVQ",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "It’s not us: Sibanye, Implats deny Northam overture - News24",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX0RtdzFEa1hhVzVlRGFyRGlVWXhBWXpnSDJCRkNkdnktNWdCWlZJTjVKa3k2SHRsYzNtOXlLaFhUNjB1ZU5iQ3REbDE0NkRMUTJRQ3hDazNYU0VVSnFsbjF3WUwyei1RQXhCc3JZalJURDBKWThiYTdBVmVDY0JGTDQ4YW9NNG01SUd6OW9DQnZqd2VHNlUyblh2dXFIV1BGdFdsYm5qS0o?oc=5",
-      "source": "News24",
-      "published_utc": "2026-08-26T07:00:00+00:00",
-      "query": "Impala Platinum PGM OR Impala palladium",
-      "flag": "green",
-      "title_en": "It’s not us: Sibanye, Implats deny Northam overture - News24",
       "title_en_source": "passthrough"
     },
     {
@@ -321,16 +311,6 @@
       "query": "palladium supply OR palladium shortage",
       "flag": "green",
       "title_en": "PGM Deficit Set to Widen as AI Data Center Demand Exceeds Forecasts - Crux Investor",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Sibanye challenges US over Russia palladium imports - MiningMX",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZWpqNWZyVGxLLXF2SXQ4XzVINTZGMGxTdWtDYUtSRzlGdmlNZ0pqbHNOSkFfbE5iR0NuWEFxcmkzVjlkdEJJLU11Zm1fQW8wNmtXZEM4U1kzd3FONXVldS1GcTFSOGpaX3dtY0ZvQnFZQkxkYUkwZVhJUU9PbDVfbG40S2xtOHBvTkJ4UnltRy1Ld3BPdHlWRFR3?oc=5",
-      "source": "MiningMX",
-      "published_utc": "2026-07-21T07:00:00+00:00",
-      "query": "palladium sanctions OR Russia palladium antidumping",
-      "flag": "green",
-      "title_en": "Sibanye challenges US over Russia palladium imports - MiningMX",
       "title_en_source": "passthrough"
     },
     {
@@ -411,6 +391,26 @@
       "query": "Norilsk Nickel palladium OR Nornickel palladium",
       "flag": "green",
       "title_en": "Russia’s Nornickel Reports Sharp First-Quarter Drop in Metal Output - The Moscow Times",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Platinum or palladium: Which metal is a better investment? - USA Today",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdk0wYVZ1aEN5YjBHRS12ZEpfZDluMFZPQmgyRTZmNC1qWm9kOEZ0MHVkTlI2MlNvTWlMS0dTMzU0YUFWZUh1c0c3cmtBQXRXUW04QkFyRFFCX3pTRUhmcmJSZkN4RDNpaFNtT0dmUXlOM3pGSUdDTHNnMDFiTHVXYmlQM0xCVi1z?oc=5",
+      "source": "USA Today",
+      "published_utc": "2026-04-23T07:00:00+00:00",
+      "query": "palladium supply OR palladium shortage",
+      "flag": "green",
+      "title_en": "Platinum or palladium: Which metal is a better investment? - USA Today",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Nornickel seeks new market for palladium in EVs with catalyst for lithium‑sulphur batteries - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQ3ZWMm5lcmhwRndNOWwyT0ZUS2lENWJoUjZ0S0hvQ01weXNLSkpnT1RmaG1BQ1k2aVUzekJmajdWb19nQ0dUWkl3LXB4U2lfQkxleF9rdXBmY180VTJMZGJlWThwd3BjbW92QmV2ZFVlaGpsTTFMdWVkRDk2LXNiYzgySTMtOGVFNTVPNUtnWDQ1clNERVhSQzVidThFSlNiSXRfRDF6SlBMZVpLUzFUOXRrWjN3R05GOTVnOUh5Q29lQ0lUbUVtMnBCTQ?oc=5",
+      "source": "Reuters",
+      "published_utc": "2026-04-14T07:00:00+00:00",
+      "query": "Norilsk Nickel palladium OR Nornickel palladium",
+      "flag": "green",
+      "title_en": "Nornickel seeks new market for palladium in EVs with catalyst for lithium‑sulphur batteries - Reuters",
       "title_en_source": "passthrough"
     }
   ],
