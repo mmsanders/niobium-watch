@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-21T06:57:30.107246+00:00",
+  "as_of_utc": "2026-12-21T22:18:11.831361+00:00",
   "source": "google_news_rss",
   "commodity": "palladium",
   "queries": [
@@ -11,7 +11,7 @@
     "palladium sanctions OR Russia palladium antidumping",
     "Zimplats palladium OR South Africa load shedding PGM"
   ],
-  "item_count": 67,
+  "item_count": 65,
   "items": [
     {
       "title": "ANGPY Stock Price and Chart — OTC:ANGPY - TradingView",
@@ -64,16 +64,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "U.S. imports from Russia were up 59% in October, with uranium and palladium leading the way - https://theins.press/en",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FMkFTYUZtTlZQZmUxbFVnZzItVUF3V0x2Y01TTnRGeFpYeWlMcC1wSWZKQWlxQldieHRwZGlJdUZWU053SU5jbHc3VQ?oc=5",
-      "source": "https://theins.press/en",
-      "published_utc": "2026-12-09T08:00:00+00:00",
-      "query": "palladium sanctions OR Russia palladium antidumping",
-      "flag": "green",
-      "title_en": "U.S. imports from Russia were up 59% in October, with uranium and palladium leading the way - https://theins.press/en",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "Palladium Price Forecast: Top Trends for Palladium in 2027 - Investing News Network",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBrQVpoaDFfN0d6Z2lrVkhrMlVheFZSaTduZU1wMlk2RWZ6VUNNcnBIa182ZXgtaTAzZkV1YkJWUElGNWNDcXpQaTd0ZUhlX096eFRBVl9CSUo?oc=5",
       "source": "Investing News Network",
@@ -88,7 +78,7 @@
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZDFJSFBuV1kyZWNobmFnNmM4NkRUSzJEaFBQNlpqODI0cXc4UXZYQnRVRjVVdjRiTG5fLUF6cFJ3aGRoQnhmc3NkdEhnOFJTX3lxNWlYSkxsWHVQMFY5WTRjdDJXRnlmMWhzcjRqOGpoWTN0V0hVRmVmX3k0dzFYbmxPbkY?oc=5",
       "source": "Mining.com",
       "published_utc": "2026-11-05T08:00:00+00:00",
-      "query": "Sibanye Stillwater palladium OR East Boulder",
+      "query": "Amplats OR Anglo American Platinum palladium",
       "flag": "red",
       "title_en": "Sibanye cuts US output forecast after five-week strike - Mining.com",
       "title_en_source": "passthrough"
@@ -175,7 +165,7 @@
     },
     {
       "title": "Sibanye-Stillwater finalises US wage deal ahead of A2X listing - Mining Review Africa",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMHNpbno4SzY2NHVjXzZVa09DTzlZbEhSemp0cnhJMk0td2tlNk9jbjNJY1RseXZMY1lNRXpYNTY4WXpQRUZxbEFnZXFDRExJdXA5WVpLVnl0enpad2w5MGhSWWdYV2tJdWNZOUJpOE42dTB2Z2lBa3ZNQzNvT21lTHBJTHJxMUJiQ3BoYU10VzMxbFFNNEFRUVVwQ2RHZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMHNpbno4SzY2NHVjXzZVa09DTzlZbEhSemp0cnhJMk0td2tlNk9jbjNJY1RseXZMY1lNRXpYNTY4WXpQRUZxbEFnZXFDRExJdXA5WVpLVnl0enpad2w5MGhSWWdYV2tJdWNZOUJpOE42dTB2Z2lBa3ZNQzNvT21lTHBJTHJxMUJiQ3BoYU10VzMxbFFNNEFRUVVwQ2RHZ9IBpgFBVV95cUxOS0FLWlAtR1hJQ241aVlSWGlvVzRqRnlVSHdjbFp6WnpTNDlpRW44TmNJSUY2NktuUE9mTm5UdjJKMUJlRXNDOF9zVGZNamFhMUlqSHhBYXdYb1hOOGxYLW9UazdMejRSOXZRRVFwcllIUkktXy1pcXY4LVFsMDhHSDl0YXBfSG4wRGRBWHdKV01BbS1lUWw4clVqN0J3THRwbk5LM1hR?oc=5",
       "source": "Mining Review Africa",
       "published_utc": "2026-10-02T07:00:00+00:00",
       "query": "Sibanye Stillwater palladium OR East Boulder",
@@ -211,6 +201,16 @@
       "query": "Amplats OR Anglo American Platinum palladium",
       "flag": "green",
       "title_en": "3 Best Platinum Stocks for 2026 and How to Invest - The Motley Fool",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "BMI cuts platinum, palladium price forecasts as car sales shrink and South African supply recovers - Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORl9MMGlDeXluN3FzT2JHRTVNUGFfbjhOQzliYTFnUEFUQnlvSXVMcE1reFpmcHFzbUVSZlg0WVAzMVdQRVRfZ0djWGFnVE1DU1JZSGhvMlZybzEtdDBWTUY1THNaSFB3cmg5V0FtVDQ1aWFBZ3Jqa2pScHVQY3pzMGNUVHVkZ0dvbC1yRWtSSHZEYVdGOU0wNmpBUlNKTG9zajFkam1wR0VQWnN0bW5LUm9qWVFYNG9mRVUzeDZHbUk?oc=5",
+      "source": "Mining.com",
+      "published_utc": "2026-09-10T07:00:00+00:00",
+      "query": "Amplats OR Anglo American Platinum palladium",
+      "flag": "yellow",
+      "title_en": "BMI cuts platinum, palladium price forecasts as car sales shrink and South African supply recovers - Mining.com",
       "title_en_source": "passthrough"
     },
     {
@@ -304,16 +304,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "PGM Deficit Set to Widen as AI Data Center Demand Exceeds Forecasts - Crux Investor",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ2ZhTjc4NWRiWVM5YklYUFFyQkc4QXF0anFSWm1ZRjVxWW1aYlpidi1yeXBUQ085OUwxM2Y4dXBzWkpxZWxSbXZUeFU3NXh2X05wX0V2SkIyc1RIVUZ4d3pjbGg1dzBHSTZnSmoxTWx2YjNmVndUM0RTS3dXT3hDNVVmeVRUbkZjZE5mZVVSbHNiQmo5TTBxMTFvdjBRR3RvVHBTVw?oc=5",
-      "source": "Crux Investor",
-      "published_utc": "2026-08-07T07:00:00+00:00",
-      "query": "palladium supply OR palladium shortage",
-      "flag": "green",
-      "title_en": "PGM Deficit Set to Widen as AI Data Center Demand Exceeds Forecasts - Crux Investor",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "Experts raise concerns as Russia shifts palladium refining closer to Finland - Yle",
       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE51WHNVeW1WdWtIeGtOMU1yRU1nYmpLV3FJcllGM0NEZGJlU0RKSDMydGFRbmMzUE1sQTVkMmxiRUZXUQ?oc=5",
       "source": "Yle",
@@ -381,6 +371,16 @@
       "query": "palladium sanctions OR Russia palladium antidumping",
       "flag": "yellow",
       "title_en": "US moves closer to prohibitive tariffs on Russian palladium - Mining.com",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Fed Policy Dissent & Russian Palladium Tariffs Reprice Platinum Group Metals Beyond the Automotive Cycle - Crux Investor",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNUkyekJpSElSMWtvNUR4WHM2YkJkY2RKV0RkVldUNzJQYThhcHpwTlJVUmQ4ZHExNGFiZ3lxQ2FjVUxlcTlDbGthQ0NoR3pvbHE2LXhEemxEZjNxYjUzSFlrOTB6aThEcVBscnBEazc0ZE1HQkhIdGdHRHJQRTZMdk95U2JtdE1zcXFJZ05MVk1mek1LTTNjc2pDVTFqTy1aSlRwVXZabjN0M1ZLM0FSZE9RbjBaYmpPR1FmTTNIcmZzcU5jR2NTMzltcW5YZmdlbThB?oc=5",
+      "source": "Crux Investor",
+      "published_utc": "2026-05-07T07:00:00+00:00",
+      "query": "Norilsk Nickel palladium OR Nornickel palladium",
+      "flag": "yellow",
+      "title_en": "Fed Policy Dissent & Russian Palladium Tariffs Reprice Platinum Group Metals Beyond the Automotive Cycle - Crux Investor",
       "title_en_source": "passthrough"
     },
     {
