@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-21T22:18:11.831361+00:00",
+  "as_of_utc": "2026-12-22T07:20:59.798980+00:00",
   "source": "google_news_rss",
   "commodity": "helium",
   "queries": [
@@ -11,28 +11,8 @@
     "MRI helium shortage",
     "Shute Creek helium OR LaBarge helium"
   ],
-  "item_count": 72,
+  "item_count": 54,
   "items": [
-    {
-      "title": "Helium: supply, conflict, security and energy futures - Durham University",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVEVmbGN3OVNldlp3M2lzdFlCX2pxMWdQR1hTYnk5SXBoVGcydGNjN1Z1SlhsNGxnZkNkWmZLaDBrc2hiTFhVMUpTSFlJTVQ5ZG50LTFsU0JPcWo0UGt0dTJIaWd5dzV4ank3RmRXSlloV2szdnA5aFJPRUR1RnplREJsVHk0NnJFWUZ6S0FFTnhpSmtDcDV4YUtidzY1MlJxLUloREZNM3d3YVRDUHN3dg?oc=5",
-      "source": "Durham University",
-      "published_utc": "2026-12-19T17:39:01+00:00",
-      "query": "Qatar helium OR QatarEnergy helium",
-      "flag": "green",
-      "title_en": "Helium: supply, conflict, security and energy futures - Durham University",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Ras Laffan: everything you need to know about Qatar’s LNG, GTL and helium hub - Oil & Gas Middle East",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nUDRmOEZOYkxEYm9IQ2Q3dV8tRmYxWThYZDQ0RlNSZC1YWTFIZEQwTGhNYUdtWnJzeE9taHhhS1Y4NmRpQ1FnVGtzbEtFczN1eWxBQ2RDWmZNbGxUd1M3SQ?oc=5",
-      "source": "Oil & Gas Middle East",
-      "published_utc": "2026-12-19T06:00:00+00:00",
-      "query": "helium Ras Laffan",
-      "flag": "green",
-      "title_en": "Ras Laffan: everything you need to know about Qatar’s LNG, GTL and helium hub - Oil & Gas Middle East",
-      "title_en_source": "passthrough"
-    },
     {
       "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen - Ars Technica",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcGYtbFBVQmtETDZ4MjBZNGJFQjhBUXRwNE5fbGtidnRJRlVYSDFxYXI2d0l3OWhNeEVYYm5PT2MxSzlhUTBtdnVIX1BDVjlHZzdKYW5VZl9EWkt1bzBqWG1aVlRGSmJkOGl0SkZMV0tVNlNXNUJhZ1dKRlNXejBNYXo1NEtXd29RTDA1eU9ZWlFiVHBOUUJTSDRfaU83dVlZZDBDcUFxLTZFdjBDajEwOEJsUWZ0MjZS?oc=5",
@@ -64,16 +44,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "Adding This Industry to My Watchlist - ETF Trends",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLOGpBaFNNWFlyWWE3Yk0xeUFLdDgxQ2xNTi1LQi1TNnJLVVNTblo3NXg3aVRtcjc2MWU1eXo2YXFMc09aYkJadzVkQUdBcnkxWjMzRzBIdmh2TEJTNW5ma1VaT3ljUdIBa0FVX3lxTE9rcDVkeHVGbHlMRXRIWG1KMWUxa1BnQUtrZW1CUnpCUEVRVjZWeHEtOEt0OVhWUkRLYWxZRGZYaUlfaFZpNHBkamVfUlFoM1VXck8wNkxia0E5TW1WNFVkcXhRV2hvWkQ3STdV?oc=5",
-      "source": "ETF Trends",
-      "published_utc": "2026-12-13T12:00:26+00:00",
-      "query": "Shute Creek helium OR LaBarge helium",
-      "flag": "green",
-      "title_en": "Adding This Industry to My Watchlist - ETF Trends",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "Global Helium Supply Concerns Grow as Qatar Expansion Faces Delays - Streetwise Reports",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMlhkVkhCbktmLUlyVGdPajVLZDdLWXdIam9WTWpQRVVTbndRV1NFWW1fMUt2RnRnREYwUE9pSVVWOHQ5ZnhKZE1RREo2VkZYanY3Q2M3bzNYN2puNHByMGJsbVZnVmJrbmhJUmtDWE1YZTU0OHZXamRDdDJPMHlYbUhzMUVfOTRJNXhCeW5Wd1RjNlNqSWs0ak9GVnFHdWxuY2JOQUZRV1E2UElodnQ3ZnZVelBHSDFNR1RjelN3V1ZsZw?oc=5",
       "source": "Streetwise Reports",
@@ -81,16 +51,6 @@
       "query": "Qatar helium OR QatarEnergy helium",
       "flag": "yellow",
       "title_en": "Global Helium Supply Concerns Grow as Qatar Expansion Faces Delays - Streetwise Reports",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "BLM Launches Map Identifying Helium Concentrations on Public Lands - Bureau of Land Management (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU1JLenp0bUt0RTUxaFV0ZFBrTVpDVjN1UFppQ2dvWTZpbnN1Yk8wR1VQUTJpN0NlRC1odU8yY3dNNkRtOHNIMFg4VWZXc08wSFNBR2RBbDc0TWtrUlhUaDQ5UDJ4LS1qTGtRQjg1aHNhRG1GR1VqdTN4MmF6SjNqbmlJX0xtaGtPeklYdEg1dmgxYUdRS2lRUUFLRkw?oc=5",
-      "source": "Bureau of Land Management (.gov)",
-      "published_utc": "2026-10-29T07:00:00+00:00",
-      "query": "BLM helium OR Cliffside helium",
-      "flag": "green",
-      "title_en": "BLM Launches Map Identifying Helium Concentrations on Public Lands - Bureau of Land Management (.gov)",
       "title_en_source": "passthrough"
     },
     {
@@ -118,19 +78,19 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObHZ5UHFsTURVTkZtSmhXdXhLODl4dUd6TnRIYk4tdHBiQzhEbllDTkp3RTZPNXFfdG8tUG1WeC1xY1RfNmpscG1ESjVKdU43alk5dEt3cUtUUjVtOGg0UThLRVdiV0Fad2dEVGRFX092OEpZQ3phaFBtODZEM3pGT1oxYTVHWnFqRjJZWg?oc=5",
       "source": "CBS News",
       "published_utc": "2026-10-18T07:00:00+00:00",
-      "query": "helium Ras Laffan",
+      "query": "Qatar helium OR QatarEnergy helium",
       "flag": "green",
       "title_en": "Helium is way more important than you might think. And the supply chain is in crisis. - CBS News",
       "title_en_source": "passthrough"
     },
     {
-      "title": "The 2026 worldwide helium market - gasworld",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTjY2Y0pRZXVoSHNEYkdxbnNSY1dWMm5kNll4VEVZcy1hVUgxV1E5M0N0d05aMDJ1RTVOWXpFZTVOc2ZCbnN4TEswWVBRLUFKcTgwSzFWS1AwV0JNODBoRFpHTXhCaThPVEhBcGFCMnlYT25NM0pHT256dlNMMU5neWlMbnM3YmgxS3c?oc=5",
-      "source": "gasworld",
-      "published_utc": "2026-10-05T07:00:00+00:00",
-      "query": "helium Ras Laffan",
+      "title": "US Helium Market Remains Supply-Constrained Amid Qatar Disruption and Rising Demand - ChemAnalyst",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeEhnZ2xBZFFLcWxGM1k0Sm9pMW82RjMycU9LUHVjYnZ6RkRRcDUxOGhzSFBXT1dmQTVZMGI2di13ZEVVRkdGVDZmdEtDMFJ6d1RIak1sdGtHVUJMQVhHcjZtcTRRcGdCOFdCNUF4OEUwMmRhVlBONUlEdWRDUzd1NVJhc2NudmV5aEloUS1DZFZyTFBJNENud0tIRGhEOTZDWkJIU2NxeGw1MGpnSU5pMzEtMA?oc=5",
+      "source": "ChemAnalyst",
+      "published_utc": "2026-09-30T07:00:00+00:00",
+      "query": "helium plant outage OR helium force majeure",
       "flag": "green",
-      "title_en": "The 2026 worldwide helium market - gasworld",
+      "title_en": "US Helium Market Remains Supply-Constrained Amid Qatar Disruption and Rising Demand - ChemAnalyst",
       "title_en_source": "passthrough"
     },
     {
@@ -148,7 +108,7 @@
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hU1ZOanI3Vzl1NUNSTndac0xER3czRTZ1UGhEUDg5RDI1a0lXX2ZSV3hueExOYzh3bmlsTFpiZ3daZG1Ya1c4aHRLazBxU1ZndDdaOExyVVp5MVd0Uk5nRDE1cDZRTDRKZWJaOHpVdjRudHdodU5XMS13?oc=5",
       "source": "Columbia Political Review",
       "published_utc": "2026-09-01T07:00:00+00:00",
-      "query": "helium Ras Laffan",
+      "query": "helium plant outage OR helium force majeure",
       "flag": "green",
       "title_en": "From Ras Laffan to Algiers: Helium, Conflict, and Opportunity - Columbia Political Review",
       "title_en_source": "passthrough"
@@ -158,7 +118,7 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeGVhblpkNGJBWnJTVko5NG1PTTBwbnFJOXJTbmxsZUd5bTRsa1E0czBGc1NxTjZMclAtTFdCWUxuRTZYdnBoTktOY3ppNlFWTjE5aDFwNWFzU19RWlRBTDYtOU45ZGtTY2RZUDJyTVBWd2tJZVYwS1o5RFZGdWZJVV9GSXdMeVJQNEFiQWEybkF6WDFMLXlBU3d3MW9CREEzVDNGNkZyTzNkVzRBenNZbUxB?oc=5",
       "source": "Environment+Energy Leader",
       "published_utc": "2026-07-23T07:00:00+00:00",
-      "query": "helium Ras Laffan",
+      "query": "Qatar helium OR QatarEnergy helium",
       "flag": "green",
       "title_en": "Qatar Helium Shock Keeps Asia's Chip Supply Under Pressure - Environment+Energy Leader",
       "title_en_source": "passthrough"
@@ -181,6 +141,16 @@
       "query": "MRI helium shortage",
       "flag": "red",
       "title_en": "Is There a Helium Shortage? - InvestorNews",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Colorado's forgotten helium fields are suddenly the most valuable patch of dirt in the energy world - Energies Media",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4zN0ZkTjRFdDhSVWpUODJXcTk1WlFPSFhxdlF6V0ZKRXIta1h0WkhWNWI3QjhaNEdZakI1ZWpCbThpLXNGQTBIdTR2ZUNWWHdyMzlKU2NpOEpQdjdTTWFjQ1k0TlZ3X3Q0dWo5bjJSZHh6bVNmQlc3cg?oc=5",
+      "source": "Energies Media",
+      "published_utc": "2026-06-29T07:00:00+00:00",
+      "query": "helium plant outage OR helium force majeure",
+      "flag": "green",
+      "title_en": "Colorado's forgotten helium fields are suddenly the most valuable patch of dirt in the energy world - Energies Media",
       "title_en_source": "passthrough"
     },
     {
@@ -218,7 +188,7 @@
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VaFBnM2tWSjhqZmtLQmwwQnpCSTA1R0Vkam1KbDhfUmNWc3pXVno0NW1qc19oQmVQVk9qV0N0RWpwSFF1Rzd1OU42Qm44clNaTV9rVTdGcWFpUWpDWEFLQzU4aVFxVmp5dnhCX2hhMA?oc=5",
       "source": "International Union of Marine Insurance",
       "published_utc": "2026-06-10T07:00:00+00:00",
-      "query": "helium Ras Laffan",
+      "query": "Qatar helium OR QatarEnergy helium",
       "flag": "red",
       "title_en": "Qatari helium shortages - International Union of Marine Insurance",
       "title_en_source": "passthrough"
@@ -234,26 +204,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "We Are Experiencing a Helium Shortage — What This Could Mean for an \"Irreplaceable\" Element - Discover Magazine",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdEphazVSOWlvQTJsZGp5M25Jbmk1ZnhPVXlOSnVqNE9UbkV5U0dvT1JOdnBVLVZWTjlPRWxNS3pvUUx6dmVsbTY1Q3VIRTh5RlRnZk02bzRMMGNha0tNRkZFODdzNWdPNWh1cm1iYkhEUWhzYnRNbWhYTGtlMEQyUzJCbVNNZEplazNRR1NPT3FwbGk2OWgxSzZMUFJCdGFjdnF0RWtKcTVkYnlQa0ZMbGJzX251dThZQXpKdmdMN0Z0aDJ2?oc=5",
-      "source": "Discover Magazine",
-      "published_utc": "2026-05-25T07:00:00+00:00",
-      "query": "BLM helium OR Cliffside helium",
-      "flag": "red",
-      "title_en": "We Are Experiencing a Helium Shortage — What This Could Mean for an \"Irreplaceable\" Element - Discover Magazine",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Helium supplies are tight—and it could get worse - Chemical & Engineering News",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcmlfYnpob05nbkhldzlvMDhDekRqUVZXQmNUYTdWMUxRQ244REJWa1hUcHhsSXR5Y2QyV0dhc3RKMDZwZjd6dno0RGp2TVBpaGUtRTVMWnNZdm5aaXhtRGk4T0tLb0RHNEZlalJqNE0wTXZsQjQxZWRoMkQ3WUhyRi1XbXVzekUyelFmNC1DM3hmNjIyemE4?oc=5",
-      "source": "Chemical & Engineering News",
-      "published_utc": "2026-05-12T07:00:00+00:00",
-      "query": "helium Ras Laffan",
-      "flag": "green",
-      "title_en": "Helium supplies are tight—and it could get worse - Chemical & Engineering News",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "Helium shortage puts lab vacuum technology under pressure - R&D World",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTXFJWUc3S1JvTF92LVNOMURrSjVIaVQ3UTAzQ3plMnhxVHR6ZEk5emFmR0U3QWFBazMzMFEtT0loYUdGOVVRdGZraExCYXk3Qzc1WHotTWsxMTQwWmpkYUxYN0k4VHFnaEx2bTJiZGhUdVZhaTZTNW9oLWo4cXNsUGR3M0JBMGpHU0NFR0RhaFdTQQ?oc=5",
       "source": "R&D World",
@@ -264,21 +214,11 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "Air Liquide says Qatar's Ras Laffan restart would bring quickest helium supply relief - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcC1zMURvcDRMUEZ6aXlvT00wOVNaNWRzSG9tRmZQQTUzY2g0eDJjdWFXUnhhbGt1SjZjeVotdW1NVlNHVTU4NGZxdkJEbjRubW5oLU05OVktQXdYMVl2Ny1OTUpacUkxUHU2NFNlQnFmaWVMZ1FFWEVaUEo1VVh6bk1lUkpWZmQ4ZVlUM0M1cHE3cEZSVmtj?oc=5",
-      "source": "Reuters",
-      "published_utc": "2026-04-28T07:00:00+00:00",
-      "query": "helium Ras Laffan",
-      "flag": "yellow",
-      "title_en": "Air Liquide says Qatar's Ras Laffan restart would bring quickest helium supply relief - Reuters",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "Bring back the helium reserve—before the next shock hits - Peterson Institute for International Economics",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZzBYTGxNdVFhbG1vZFhkLThGWmM2MkxsSmQtcGdvVG5rWVZNTDNNQlZNTTNTWDhVclF2SmJsWXVybXI3SHNXWVBENFltNHV2Ull1SktTZm5BUUFDTUg0QnZFak90aEowdDNVWmZkTFIyZUVFMzNxR0NOS0JLajhBeFNUV3VnVHYxZTRWYkJfck9FTWo5SWJF?oc=5",
       "source": "Peterson Institute for International Economics",
       "published_utc": "2026-04-21T07:00:00+00:00",
-      "query": "helium Ras Laffan",
+      "query": "Qatar helium OR QatarEnergy helium",
       "flag": "green",
       "title_en": "Bring back the helium reserve—before the next shock hits - Peterson Institute for International Economics",
       "title_en_source": "passthrough"
@@ -301,36 +241,6 @@
       "query": "helium plant outage OR helium force majeure",
       "flag": "red",
       "title_en": "Helium Shortage Threatens AI Chips Amid Iran War Disruption - MarketWise",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "The sudden scramble for helium - WP Intelligence",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQXhHaXdnSW1sNk00NTNwTFZhZXAxbGRnTXRiTU55eTRXdkZJcVFjSjdxVnp4enI5YzlHSTk4OVk0aGxWTW5ySmd2bDFCYUd0dDVvYjJGY2ltRG1tVmtqeGlHNXhMakEwclRnV2hUNWt1LUR2SnFzLS1HNm9BVmYtOWhxOVM3NlNLeVJV?oc=5",
-      "source": "WP Intelligence",
-      "published_utc": "2026-04-15T07:00:00+00:00",
-      "query": "helium Ras Laffan",
-      "flag": "green",
-      "title_en": "The sudden scramble for helium - WP Intelligence",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Top 5 issues for helium startups in Middle East crisis - gasworld",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUUJwWEVmODNCczlCb1NUUi02YUQteXBpNTdab3JnYVRkcHZER25iMVdyVTlLaFl5MC1qOEptV0M0RllySHRiQjlsLXRxYWJCb1VuR1lkTEJhREdCZVZmLS1sa0VmMXI0MnFuMkV0NzU4XzQ0Z1dhTW15eTZKNlJVeXRJby1CUi11SWNtYlI0NElINVg2QjhBa3FGZWJnM0d5dWIwZQ?oc=5",
-      "source": "gasworld",
-      "published_utc": "2026-04-14T07:00:00+00:00",
-      "query": "helium plant outage OR helium force majeure",
-      "flag": "green",
-      "title_en": "Top 5 issues for helium startups in Middle East crisis - gasworld",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Helium Crisis Tightens Grip On Global Chip Supply Chain - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVXpBbXhETXZqWk5OYWw4RVJkZi1MYXBrWHVqWDFzNWZqQU00Q3B3VTBuVGlUcWM4SHp0ZG82VVNCc0UxemduaDYyZjR3S2E3NGFrb1BQbUstaFZ3OXJqek5TYXRLYkJEOGJ2Zm1MRUxpRUg1MHExdkN6MkVJbVFpajA1TG1RbXdRWGtDckVfX0NJajRPN2psekV5cWd1djNkOFdQUXNhN0prWXk5QktuQw?oc=5",
-      "source": "Forbes",
-      "published_utc": "2026-04-07T07:00:00+00:00",
-      "query": "helium Ras Laffan",
-      "flag": "green",
-      "title_en": "Helium Crisis Tightens Grip On Global Chip Supply Chain - Forbes",
       "title_en_source": "passthrough"
     },
     {
@@ -412,8 +322,101 @@
       "flag": "green",
       "title_en": "With Iran war, Wyoming’s helium value rises - WyomingNews.com",
       "title_en_source": "passthrough"
+    },
+    {
+      "title": "Helium supply crunch puts MRI services at risk amid Qatar disruptions - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRWYxSGR1UjdRcnctaHVsMnptYWYyaFB5MWFQRmtQY1N0M0x5LVVaeTZKWkZMVGdSeXhVdGxJZjlFQjN3OFcxek5VZ05HNGpHa2dCNW5hUjVtUFBRWGJrbGY0ZTJGNnd3VzRRLW5ZN2NKSk1nZjNMOXFhSkh2OXM2SkhMRG1aRGRoMWpQMThQaHJHbVAxamdOOS10d0J5SGVqYTNFZXBLaHY?oc=5",
+      "source": "Euronews.com",
+      "published_utc": "2026-03-25T07:00:00+00:00",
+      "query": "MRI helium shortage",
+      "flag": "green",
+      "title_en": "Helium supply crunch puts MRI services at risk amid Qatar disruptions - Euronews.com",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "MRI providers keep eye on rising helium prices amid war in Iran - Fierce Biotech",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaTduY3NpTGJLSXByQzhKa0EtY2FlMnZSekdLa09ycnM3d3VvaGF1VF9mdUZJUmdsVWhIOW41bHFodTBBSWQ4ZWloaE4tck9GNXVBcVVzWUkxaUtzV2hOV3hmbHdZdlp6LURKLXpMNFpwQTh6bndvM3BNQk5GVmtWV2J4Z0JONVg2RG1HLTAzc3ZDVWFrakY5UFI5TQ?oc=5",
+      "source": "Fierce Biotech",
+      "published_utc": "2026-03-23T07:00:00+00:00",
+      "query": "MRI helium shortage",
+      "flag": "green",
+      "title_en": "MRI providers keep eye on rising helium prices amid war in Iran - Fierce Biotech",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Iran war halts Qatar helium output, threatening global tech supply chains - AP News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnQ4RTlUNUxyMmJwZUNQVXRPam9SMjc4cF9kRmx3RFJqaEV0c3kya0ZDVlF5SUJXQkQydVJLLThORHlnQW9rbV82Q2FMMjFNV01IZnZscTg3RW9RRTNsQ2hjdUlMSjYyTjk3R19BRFZmdXhXRXNhc21QSFZfN1R5R0g3Z1AxclJXRXQ4RGo5eDBxU1o5WVlKeXFQd2VMVEFuclVTUVRB?oc=5",
+      "source": "AP News",
+      "published_utc": "2026-03-21T05:04:17+00:00",
+      "query": "helium plant outage OR helium force majeure",
+      "flag": "red",
+      "title_en": "Iran war halts Qatar helium output, threatening global tech supply chains - AP News",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "The Iran war is threatening supply of a little-thought-of resource — helium. What it means for markets - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOalhCZGxOdE95ZE93dk9YS2tTaWwzOGJQMzBaTU1saXlRT2l4NjYyN19SR3ViQlBPcUw0aWF0M3dEc2hIdWhzUUhtcVdIZk5EdnlRWXVwdlVZNGpUbjJZcjV1d3d6cmRCdy11Z3NDQUFDSmFUbGFYY2txQi1OdF9sOG9tWFpZWG9zWGdjUGVsWVhKcXV2ZWN2bXhjTGgyTnpJMnJEU0YzZ9IBrAFBVV95cUxQYjBhMlNzT29nUm95SFpVMkRjWHpLMmdYNXBYaGp4WGU1ZHNXcUdPMjhNcF82VTlJRnpBQXh6LWpPUDJlT2ZWMmZvd2pWYkZ0QUNOSXU4cW5KYzItRVMxM1ZZb1I4Z1o5cGNKX3NLc3JWUVZ0MFA4YURvZWpmVTY5bDJLY1B2UDZ6T3dzdzZkdDB6WlRRblhoS2I0X2s5c2NfZlh3TEJob2RKOHg0?oc=5",
+      "source": "CNBC",
+      "published_utc": "2026-03-19T07:00:00+00:00",
+      "query": "helium plant outage OR helium force majeure",
+      "flag": "green",
+      "title_en": "The Iran war is threatening supply of a little-thought-of resource — helium. What it means for markets - CNBC",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "The Iran war disrupts global helium supply and artificial intelligence chipmakers - Scientific American",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNkJfRXpjZ1VrcHN4U01JdUxad0R0MzNhb1J0THhlQ09wSWRHU3FZbzN4SExudFU2ZzRQZEtUekUwU0ZqYXgxTmtKS0xsLTk0QXc0Sm9halpITnZhaEhic0hCZlVVSjJsN3hXcEowczJneXJDcndXN1BuMnl3a3B6c091S2ZJWWZLcl9lRjBJeFZkdVJyZFJxM3otam1oRC1IVFFoTmlUeU1xNTdIdER0ZkJ1NlBaMjRFMFY4?oc=5",
+      "source": "Scientific American",
+      "published_utc": "2026-03-18T07:00:00+00:00",
+      "query": "MRI helium shortage",
+      "flag": "green",
+      "title_en": "The Iran war disrupts global helium supply and artificial intelligence chipmakers - Scientific American",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Gazprom Works to Complete Second Train Addition at Amur Gas Proce... - Industrial Info Resources",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeWZUVnZBb0IzbFMtS0NZcHhqb1l4My15dVhiSkJvU2dDNFkzWHpQUkJiMC0zUWo5WWdZS2k4MmdMQnBDbGR1bXNCZkNzaGlBUU9HdWNkZ0RZWV85WDJNV0NGVUVMQ3dSMFZJclc5Qkg4bm1TNktjU1VZZmxIS05lWkxQODhDdF84aWJaS2VwczVOZUxPNDF1aWRFczhzbUY3djVXN25WRy1nbmRMOHhMQ0xqV3NidjNlZUtCVGVZakpnMGxmcWVYbm4xNnZWYzVQQ0RkUGlvTWUzNWFzY0t1Mmt5WThuU2R3djZTU1FrTkZqZw?oc=5",
+      "source": "Industrial Info Resources",
+      "published_utc": "2026-03-12T11:01:06+00:00",
+      "query": "Amur helium",
+      "flag": "green",
+      "title_en": "Gazprom Works to Complete Second Train Addition at Amur Gas Proce... - Industrial Info Resources",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Helium prices soar as Qatar LNG halt exposes fragile supply chain - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYi14a2JoTGJTc3dmMDJ4WW5rMUlsRFlNVzQ0Q1JDYTVtUlpTUXd0c1RMNmhsZngzeEVIdnhaRUhFNnpVMXNranVSUkRBbTd1T1RtVWg5U0s5ZHpKYXNUWi1pLXJDdXlyTnRZSVBuVnoxbVp2d0h2Ums5dFZKLUlWdFB3NVdkV0Y3N2ZsSzNiUHZpTjFSYVlnbUxSYzJHcmE1U0lERUdTSnBCOTZWNGpoYXBqTmI?oc=5",
+      "source": "Reuters",
+      "published_utc": "2026-03-12T07:00:00+00:00",
+      "query": "helium plant outage OR helium force majeure",
+      "flag": "red",
+      "title_en": "Helium prices soar as Qatar LNG halt exposes fragile supply chain - Reuters",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Iran war threatens global helium supply - Chemical & Engineering News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU1lWGZaUDB4UzdTNzFLS1VzZm5lMU5IZC1DYnpXaXNGU3ZBUGRsMTUzSG5ES3BsbktzV1RsdXBHOE05b08wc0JFWlVkV1dtc0xoYURRRXY4Y3M4dEg3Tll4NlZMZWhHNlFaMmt0WVZnODZQelRQUUkydUlQaExNQk1PdXJGZWlfNXkzbGZ3TGlFTGRHYWtsLThkZ2dtQQ?oc=5",
+      "source": "Chemical & Engineering News",
+      "published_utc": "2026-03-06T08:00:00+00:00",
+      "query": "helium plant outage OR helium force majeure",
+      "flag": "green",
+      "title_en": "Iran war threatens global helium supply - Chemical & Engineering News",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Feds, Wyoming greenlight new helium plant, among world’s largest - WyoFile",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcWx4TmktRkRSRjA3ekxCSzNYMVU4OUU5VElITXoyUzJ3N09JX21MYWd4OHJ0eVFtZXQxLV9hUmNMYUp2RkppTUhBTGJUV3lHR1ZiYmJZMFQ3ZmVaS3J5SF9aM3NhdGtjVEFyZXZXZDFuRTJiSFZaakRaWnNOcVRlRFNOdVV0cjJvRXc?oc=5",
+      "source": "WyoFile",
+      "published_utc": "2025-12-17T08:00:00+00:00",
+      "query": "Shute Creek helium OR LaBarge helium",
+      "flag": "green",
+      "title_en": "Feds, Wyoming greenlight new helium plant, among world’s largest - WyoFile",
+      "title_en_source": "passthrough"
     }
   ],
-  "errors": [],
+  "errors": [
+    "helium Ras Laffan: HTTP Error 429: Too Many Requests",
+    "BLM helium OR Cliffside helium: HTTP Error 429: Too Many Requests"
+  ],
   "status": "ok"
 }
