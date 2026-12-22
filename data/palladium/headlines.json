@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-22T07:20:59.798980+00:00",
+  "as_of_utc": "2026-12-22T20:37:44.866944+00:00",
   "source": "google_news_rss",
   "commodity": "palladium",
   "queries": [
@@ -78,7 +78,7 @@
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZDFJSFBuV1kyZWNobmFnNmM4NkRUSzJEaFBQNlpqODI0cXc4UXZYQnRVRjVVdjRiTG5fLUF6cFJ3aGRoQnhmc3NkdEhnOFJTX3lxNWlYSkxsWHVQMFY5WTRjdDJXRnlmMWhzcjRqOGpoWTN0V0hVRmVmX3k0dzFYbmxPbkY?oc=5",
       "source": "Mining.com",
       "published_utc": "2026-11-05T08:00:00+00:00",
-      "query": "Amplats OR Anglo American Platinum palladium",
+      "query": "Sibanye Stillwater palladium OR East Boulder",
       "flag": "red",
       "title_en": "Sibanye cuts US output forecast after five-week strike - Mining.com",
       "title_en_source": "passthrough"
@@ -274,16 +274,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "Sibanye-Stillwater receives strike notice for sections of its US PGM operations - Mining Weekly",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPempJN1N2TWdBYUNJT3pKUGJFQmJZVjRuYVB3QWVkYW9KeXlIaU5BWTdqeFhhcXNqWHdjRFNKaVU5dzBWcnBfY3BCSVVLRVVYcW1uQ1cyekUwRWMxZzFjelJ2SHRiTG80aHoyM3ZDbTRvZkFWZG5MZUFaa1JfOGRHeGZCTmZORGI1UkMyUFZpYW9EdjBReUhjZHUyb2hqQkdqUzRhQ01NbTh5NVNodU1ZWGJhSTRoazQtVlp3VGwzMzVzOU9XVHc?oc=5",
-      "source": "Mining Weekly",
-      "published_utc": "2026-09-02T07:00:00+00:00",
-      "query": "Sibanye Stillwater palladium OR East Boulder",
-      "flag": "red",
-      "title_en": "Sibanye-Stillwater receives strike notice for sections of its US PGM operations - Mining Weekly",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "Palladium Has Quietly Surged 90% and Russia Tariffs Could Push It Further - Startup Fortune",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS2dDekdqT2RQdE5oVHpJQU5CMFBnUGRJdm1ZMHR2R2dQY280NWZ2WjVLY1hkT2pRZHFtd0dTMURjTVctU2l5RVB3eHhjeVI3UFI3aVJSMmpQTU85bm9vVXBXdVdUb1VvaEJkTS1zRUU5MUE1R3FNYjJLeTNkSV9iUHV0eEdEckdFdjgwN2ZWOGlBbFEtWDM4b0d3a2tGcUtHa3c?oc=5",
       "source": "Startup Fortune",
@@ -411,6 +401,16 @@
       "query": "Norilsk Nickel palladium OR Nornickel palladium",
       "flag": "green",
       "title_en": "Nornickel seeks new market for palladium in EVs with catalyst for lithium‑sulphur batteries - Reuters",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Chalice taps Cutifani’s firm for WA palladium push - Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5rNC1pTHFpWm5LRDQxeHNNMXRuNjVscXVoTGRpZFFCbVZmSjBQWjJ0VUZYMk5CMXJqQ3hBYjM1MHFlVjVIcDg0cjJyaW1IRE9PUEpzVUE2ODRnMDZCTTEwUG1DRGZpOVlHRm1mMHljcTlMaFg5UGdhaTRLeUZiUQ?oc=5",
+      "source": "Mining.com",
+      "published_utc": "2026-04-13T07:00:00+00:00",
+      "query": "Amplats OR Anglo American Platinum palladium",
+      "flag": "yellow",
+      "title_en": "Chalice taps Cutifani’s firm for WA palladium push - Mining.com",
       "title_en_source": "passthrough"
     }
   ],
