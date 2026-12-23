@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-22T20:37:44.866944+00:00",
+  "as_of_utc": "2026-12-23T06:55:29.979496+00:00",
   "source": "google_news_rss",
   "commodity": "niobium",
   "queries": [
@@ -9,7 +9,7 @@
     "Niobec niobium OR niobium Quebec",
     "Brazil ferroniobium OR ferronióbio export"
   ],
-  "item_count": 47,
+  "item_count": 48,
   "items": [
     {
       "title": "Tantalum and Niobium | Who Leads Global Imports and Exports? - Shanghai Metals Market",
@@ -162,6 +162,16 @@
       "title_en_source": "passthrough"
     },
     {
+      "title": "St George Mining 'poised to redefine Araxá' - Mining Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNanV0alpGcmlZX1Q2QnhGLV9Xcm1JWkJNb1I5ek5zOW43U0R2VERCX1ZodUZtVTd1c2p6S0NIRzRWNEVzOGRxOERPZWZFRzcyNzlyUnlHR3FLdWgzTkkxSlpGT3NxMmtVRnhKQ3ZZRGI4Xzh3bm5saUZzUmk0SjdsWEJpU2VlV0ZVRzVGMEJ5dWZqcVBucW85VTZNV3Vxa0xtZUE?oc=5",
+      "source": "Mining Magazine",
+      "published_utc": "2026-02-11T08:00:00+00:00",
+      "query": "Araxá CBMM OR nióbio",
+      "flag": "yellow",
+      "title_en": "St George Mining 'poised to redefine Araxá' - Mining Magazine",
+      "title_en_source": "passthrough"
+    },
+    {
       "title": "China’s CMOC makes US$1 billion Brazil gold push as bullion jumps on rising global risks - South China Morning Post",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPemJoUVZZT3ZQLWNBOUNXemwtM2JxMVBydG5TVG9FN1N1aGpVUllJaXBod2RYV1ppUU1JdVdxQ3c0bDZHUHg1YnlaTmFVUE1oZVpiaUZ1WmthQU9yZzNIRWVWZ0gtQ3g2STRBVm11b0kwLWdXemUxblF5QkZkc3RTTTlfcmdhY0FHS1VQVDFlV2lDZ1RQajNuS3Jia2J0N0drTzItWm1HWVVaeDdLYlQ5enZwTnNPSllrQU9zcnJUQWtVUVZ3Rldn0gHHAUFVX3lxTFB6dzM0TXlQY1VmMFZXV3VVUklESWpqQ24wMTBKM1Myend6QW1tbGFFWlhzNWRhMUdmdHVUTFFuUXdnczRnNGpaTENuTlVkVDRCR3NvUHhNSGstZkJVMl90ZTQwMXlualNkanBjUDFqM2xrSTVOZ2dRX3hjRVJKZFN4UlN3N3dlajNyYk5hV1diQjNMTVhhVkVLcUV0QXpEZ2NTbWtSa0VDMW84N1k0ZmpfM1l4M2tBNm1JcmdNNW9YWDlQcUx1T1k?oc=5",
       "source": "South China Morning Post",
@@ -209,6 +219,16 @@
       "query": "Araxá CBMM OR nióbio",
       "flag": "green",
       "title_en": "Codemig, CBMM renew niobium deal until 2070 - Valor International",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Cavendish Lecture Series: Niobium Usage in the Steel Industry 50 Years On, and an Outlook on Future Applications - IOM3",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOeUtfbGFXekN0eDdFek10bFpZcmZXejVBbVlJaENMNUpFQzdlMFZmVzMwYjAtd3djWmtjSXI3WjE1UGhPdV9NUmRlUGFJSWhCVWItSTc4WHoyOEVaaGdvMVd4N0hTVUxlaEVhdTNIZ05HaWpJS21QdGs2dmlLbENwZXk1N2xobC1YdklaaUhUbWhqR3dtLXBJUnE3em5uaExMR3NPS0pTWFhjOGVhSThGTHUtWmJWRFdlNTQyUjdqeDQtNWo5eW9Wbi1PTms1dFpXVTNmTjJPeDdodnZHeVIxcWw5bDJGRC1YcnV3WXFVTGtWaFprUXJja0ZrT3AxUQ?oc=5",
+      "source": "IOM3",
+      "published_utc": "2025-09-25T07:00:00+00:00",
+      "query": "CBMM nióbio OR ferronióbio OR niobium",
+      "flag": "green",
+      "title_en": "Cavendish Lecture Series: Niobium Usage in the Steel Industry 50 Years On, and an Outlook on Future Applications - IOM3",
       "title_en_source": "passthrough"
     },
     {
@@ -302,16 +322,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "Niobium: Magic Metal for Battery Anodes? - Tech Briefs",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTGtIYTFrSnNaOEM0QjVzRmJxLWFfVzZyNlBQZGVLSlBjcDlCVGU2aUlFbmY4N1hPeGM5SzF1ZFh1ckR2VVIwSkM1d1BCdDhoekQ2N3JBYnl5S3VwekdiZExYRnpsSTF2RFRxVmV3LWI0Vk43TzFsajFqTFp2RS1aNlU4UzBPTDh6ODNEcmFJZ0lPaW92ZFZIYV85ODVZdw?oc=5",
-      "source": "Tech Briefs",
-      "published_utc": "2024-09-24T07:00:00+00:00",
-      "query": "CBMM nióbio OR ferronióbio OR niobium",
-      "flag": "green",
-      "title_en": "Niobium: Magic Metal for Battery Anodes? - Tech Briefs",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "Niobium pandemonium: ASX explorers are going crazy for the mineral in Brazil - Stockhead",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORG9hclkyeTZyWWFRX1ZnWXo0ZDJoQnl1MU9wZlVzbHYyRXpBVlRTbVBxcVNrbWZLVzVZWDU2MWJ1NUlNNG1lVlFIV1o4QkQxRUtyWEZhMUJjNEVfQmJXVzQ3blJib3huWTFQQzlUeVdveEpCaDlCZ1RDTzE4bTMwZXd0Z0ExM21oWF94NGZ1dmFyeVByaExaY283b05pUTRjamI2YTJId3RhNFlRbS1ESg?oc=5",
       "source": "Stockhead",
@@ -399,16 +409,6 @@
       "query": "Araxá CBMM OR nióbio",
       "flag": "green",
       "title_en": "The niobium controversy - Revista Pesquisa FAPESP",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Boston Metal to trial molten oxide electrolysis on CBMM ore - International Mining",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ2lLT1NJVXdmV2VpRnRKTThfRmdmVWlPSDQ3OEVZWjB5d01JRVJSVWcwTmgxUmlCb095dzBZTnRqRnZGb2tVS2wzZ25DNWtfZUtrWUhOS0pzeGFuRWpoVUtxdmNTZTF4aG1fT1oxdENhYW1mY2RoaThzbDFYbmtodUp1MHY1YW1Ea3UxX0dCNk1JRTZJOHpRZg?oc=5",
-      "source": "International Mining",
-      "published_utc": "2020-05-04T07:00:00+00:00",
-      "query": "Araxá CBMM OR nióbio",
-      "flag": "green",
-      "title_en": "Boston Metal to trial molten oxide electrolysis on CBMM ore - International Mining",
       "title_en_source": "passthrough"
     }
   ],
