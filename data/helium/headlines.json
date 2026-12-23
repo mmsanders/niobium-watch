@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-23T06:55:29.979496+00:00",
+  "as_of_utc": "2026-12-23T20:19:30.744591+00:00",
   "source": "google_news_rss",
   "commodity": "helium",
   "queries": [
@@ -11,8 +11,18 @@
     "MRI helium shortage",
     "Shute Creek helium OR LaBarge helium"
   ],
-  "item_count": 71,
+  "item_count": 72,
   "items": [
+    {
+      "title": "Seven developments that shaped MR in 2026 - DOTmed",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10N1RacGhaNXg0S0tMazltdWV6YXJoSTUxSk1oQWxiclhQWFFlc09ITm5naFRXbHp6VzBkRmpLSERNYWVwWTRwWDRyVGRfRDho?oc=5",
+      "source": "DOTmed",
+      "published_utc": "2026-12-23T06:51:12+00:00",
+      "query": "Qatar helium OR QatarEnergy helium",
+      "flag": "green",
+      "title_en": "Seven developments that shaped MR in 2026 - DOTmed",
+      "title_en_source": "passthrough"
+    },
     {
       "title": "Ras Laffan: everything you need to know about Qatar’s LNG, GTL and helium hub - Oil & Gas Middle East",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nUDRmOEZOYkxEYm9IQ2Q3dV8tRmYxWThYZDQ0RlNSZC1YWTFIZEQwTGhNYUdtWnJzeE9taHhhS1Y4NmRpQ1FnVGtzbEtFczN1eWxBQ2RDWmZNbGxUd1M3SQ?oc=5",
@@ -51,6 +61,16 @@
       "query": "Qatar helium OR QatarEnergy helium",
       "flag": "green",
       "title_en": "Minimizing beam-induced damage in helium ion beam nanopatterning of suspended hexagonal boron nitride - Nature",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Adding This Industry to My Watchlist - ETF Trends",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLOGpBaFNNWFlyWWE3Yk0xeUFLdDgxQ2xNTi1LQi1TNnJLVVNTblo3NXg3aVRtcjc2MWU1eXo2YXFMc09aYkJadzVkQUdBcnkxWjMzRzBIdmh2TEJTNW5ma1VaT3ljUdIBa0FVX3lxTE9rcDVkeHVGbHlMRXRIWG1KMWUxa1BnQUtrZW1CUnpCUEVRVjZWeHEtOEt0OVhWUkRLYWxZRGZYaUlfaFZpNHBkamVfUlFoM1VXck8wNkxia0E5TW1WNFVkcXhRV2hvWkQ3STdV?oc=5",
+      "source": "ETF Trends",
+      "published_utc": "2026-12-13T12:00:26+00:00",
+      "query": "Shute Creek helium OR LaBarge helium",
+      "flag": "green",
+      "title_en": "Adding This Industry to My Watchlist - ETF Trends",
       "title_en_source": "passthrough"
     },
     {
@@ -264,16 +284,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "How the Iran war could disrupt helium supply for auto semiconductor production - Automotive News",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xLWZNUzJueFZIZ2RjSVpuYkdvSzRPckJ6UTcxVTlqMkFQYmRKQ2FCUjBYV0xnQ0x2NUZnVHdabjFMZXhjblBRWnpYXzhmbzBtMkJ2WFFNcjF0MVc2a1B2cmJUd2lRRmQya0d0ZzUtc2Q0NXVWOGpaYQ?oc=5",
-      "source": "Automotive News",
-      "published_utc": "2026-04-17T07:00:00+00:00",
-      "query": "Shute Creek helium OR LaBarge helium",
-      "flag": "green",
-      "title_en": "How the Iran war could disrupt helium supply for auto semiconductor production - Automotive News",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "Helium Shortage Threatens AI Chips Amid Iran War Disruption - MarketWise",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLTVlVkFlUG1BUWhmeUdCZmV3N1M1MVh4Ylp1WHVoNFVnZGtzMHVBSnA5UVJ5YU5rX0tLZ1RpMVNWTjFFWDNSdDROUVRKOWRTejZnYm1yR1lFMG82ZEZtN3JIWmRVN1pwUlU4UWlWNXlHcFRNMVJFYlRBRlNra2gyZzhJX1E0VUxDUGc?oc=5",
       "source": "MarketWise",
@@ -401,16 +411,6 @@
       "query": "MRI helium shortage",
       "flag": "green",
       "title_en": "Helium supply crunch puts MRI services at risk amid Qatar disruptions - Euronews.com",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "MRI providers keep eye on rising helium prices amid war in Iran - Fierce Biotech",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaTduY3NpTGJLSXByQzhKa0EtY2FlMnZSekdLa09ycnM3d3VvaGF1VF9mdUZJUmdsVWhIOW41bHFodTBBSWQ4ZWloaE4tck9GNXVBcVVzWUkxaUtzV2hOV3hmbHdZdlp6LURKLXpMNFpwQTh6bndvM3BNQk5GVmtWV2J4Z0JONVg2RG1HLTAzc3ZDVWFrakY5UFI5TQ?oc=5",
-      "source": "Fierce Biotech",
-      "published_utc": "2026-03-23T07:00:00+00:00",
-      "query": "MRI helium shortage",
-      "flag": "green",
-      "title_en": "MRI providers keep eye on rising helium prices amid war in Iran - Fierce Biotech",
       "title_en_source": "passthrough"
     }
   ],
