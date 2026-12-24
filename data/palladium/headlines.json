@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-23T20:19:30.744591+00:00",
+  "as_of_utc": "2026-12-24T07:06:45.081653+00:00",
   "source": "google_news_rss",
   "commodity": "palladium",
   "queries": [
@@ -154,16 +154,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "Palladium Stays Near Its Lows as Vehicle Demand Weakens: Sibanye-Stillwater (NYSE:SBSW), Impala Platinum (OTC:IMPUF) in Focus - kalkine.ca",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaUxfSURxcUw2R1VGM3hxVDFRancwUnY5bHRNNDhJeDc5WktMMzdvOG4zZ3pTb0hpZUZfZUp1d0FXaWM0YVNEUW5yVndNYm1SUHlwUS1BYkxJTkxYS2FQR3BTUll2dkU3bU1OWlRBelpfWjBvVnU4V1dHdl9uUXFBOFpxWUxlN3B5UU1pVE1MT3FkMWNIOEdKSjZoeHZGWHQ5SmY5RVk4d09zNGhZZU93YkM4ZWpScjhNeW1hSGlPV0YwV2h0cVR6SG5pSEhOb21yUVppcUk2SEhST2J4eTQzY2d3?oc=5",
-      "source": "kalkine.ca",
-      "published_utc": "2026-10-06T07:00:00+00:00",
-      "query": "Impala Platinum PGM OR Impala palladium",
-      "flag": "green",
-      "title_en": "Palladium Stays Near Its Lows as Vehicle Demand Weakens: Sibanye-Stillwater (NYSE:SBSW), Impala Platinum (OTC:IMPUF) in Focus - kalkine.ca",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "Sibanye-Stillwater finalises US wage deal ahead of A2X listing - Mining Review Africa",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMHNpbno4SzY2NHVjXzZVa09DTzlZbEhSemp0cnhJMk0td2tlNk9jbjNJY1RseXZMY1lNRXpYNTY4WXpQRUZxbEFnZXFDRExJdXA5WVpLVnl0enpad2w5MGhSWWdYV2tJdWNZOUJpOE42dTB2Z2lBa3ZNQzNvT21lTHBJTHJxMUJiQ3BoYU10VzMxbFFNNEFRUVVwQ2RHZ9IBpgFBVV95cUxOS0FLWlAtR1hJQ241aVlSWGlvVzRqRnlVSHdjbFp6WnpTNDlpRW44TmNJSUY2NktuUE9mTm5UdjJKMUJlRXNDOF9zVGZNamFhMUlqSHhBYXdYb1hOOGxYLW9UazdMejRSOXZRRVFwcllIUkktXy1pcXY4LVFsMDhHSDl0YXBfSG4wRGRBWHdKV01BbS1lUWw4clVqN0J3THRwbk5LM1hR?oc=5",
       "source": "Mining Review Africa",
@@ -244,16 +234,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "Sibanye-Stillwater workers set to strike - Mining.com.au",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tREJkS0tjb3pMUUozLVM1THp3b3hBMUtHZThMSXk4OGFvYlRUMUlfTzRNWHNVUTExUmxTNXJsbFNzbkNPSVpvR3NjVy1RNGhWOWxQSUt0UVZkcE81eWo5b2kyUUdLd3N2OTFiSGFkTXU?oc=5",
-      "source": "Mining.com.au",
-      "published_utc": "2026-09-03T07:00:00+00:00",
-      "query": "Sibanye Stillwater palladium OR East Boulder",
-      "flag": "red",
-      "title_en": "Sibanye-Stillwater workers set to strike - Mining.com.au",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "Strike to begin at Sibanye-Stillwater’s US operations - Mining.com",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZDZMMXdkZG8zUjluOGJGUjEyRFB1NDVWcEwwNC0tZ1NxRzhiSmFQaHM1cGt1V1FDLWpQZzBOZGV1akgtbHc5cUtJeU5LMFlYdGozejJ0akpMRXlCQkpVSmV5ZTNmUDY3cTc2a2VFNnBzRVYyOGgtZXV0eWl1SFZvNWpB?oc=5",
       "source": "Mining.com",
@@ -294,6 +274,16 @@
       "title_en_source": "passthrough"
     },
     {
+      "title": "Sibanye-Stillwater appeals US decision over Russian palladium import dumping - Mining Weekly",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZjBVNGtPc0V0VFk4LTNwRGxvV2pnakF3M0dKa2Z4a2I1THJ6dTQxLTl0amtqd3pXOTNKcERTQmVpWG9qR0ZONXRpREtKWFdHMWtjTUhRV0tUSlJfZzlWempTYUozRnRUWjJ3UzZaZ3hQMXZldHRxT09sVkJjOXhvbUcwZ0dKa19WWGVjY0cxQlB5Nk5Wc3pYOTNJM1N5OF9idWlVdGx0dVhTT2R3SmhkeWhfNmp5N0VaZmJnMlowUmtSUQ?oc=5",
+      "source": "Mining Weekly",
+      "published_utc": "2026-07-21T07:00:00+00:00",
+      "query": "Sibanye Stillwater palladium OR East Boulder",
+      "flag": "green",
+      "title_en": "Sibanye-Stillwater appeals US decision over Russian palladium import dumping - Mining Weekly",
+      "title_en_source": "passthrough"
+    },
+    {
       "title": "Experts raise concerns as Russia shifts palladium refining closer to Finland - Yle",
       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE51WHNVeW1WdWtIeGtOMU1yRU1nYmpLV3FJcllGM0NEZGJlU0RKSDMydGFRbmMzUE1sQTVkMmxiRUZXUQ?oc=5",
       "source": "Yle",
@@ -321,16 +311,6 @@
       "query": "Amplats OR Anglo American Platinum palladium",
       "flag": "green",
       "title_en": "Top 10: Mining Countries - Mining Digital",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Palladium Market Size, Trends & Growth Forecast to 2034 - Market Data Forecast",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pUlRtQWUzUUltNXFtR0Y1OFhhYXM4ZFJnNUpiSlAwLVk5QTExYkczNVlpRUxiSl94bTBYNVdFN2xIamFGeGpJVFk0MzZUZUR0eURiMGFVdGo3Z3RVQ1FrY3owR3dHcjNxcmV2cEtyRHkwVUxa?oc=5",
-      "source": "Market Data Forecast",
-      "published_utc": "2026-07-01T07:00:00+00:00",
-      "query": "Amplats OR Anglo American Platinum palladium",
-      "flag": "green",
-      "title_en": "Palladium Market Size, Trends & Growth Forecast to 2034 - Market Data Forecast",
       "title_en_source": "passthrough"
     },
     {
@@ -411,6 +391,26 @@
       "query": "Norilsk Nickel palladium OR Nornickel palladium",
       "flag": "green",
       "title_en": "Nornickel seeks new market for palladium in EVs with catalyst for lithium‑sulphur batteries - Reuters",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Chalice taps Cutifani’s firm for WA palladium push - Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5rNC1pTHFpWm5LRDQxeHNNMXRuNjVscXVoTGRpZFFCbVZmSjBQWjJ0VUZYMk5CMXJqQ3hBYjM1MHFlVjVIcDg0cjJyaW1IRE9PUEpzVUE2ODRnMDZCTTEwUG1DRGZpOVlHRm1mMHljcTlMaFg5UGdhaTRLeUZiUQ?oc=5",
+      "source": "Mining.com",
+      "published_utc": "2026-04-13T07:00:00+00:00",
+      "query": "Amplats OR Anglo American Platinum palladium",
+      "flag": "yellow",
+      "title_en": "Chalice taps Cutifani’s firm for WA palladium push - Mining.com",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Nornickel bets on AI to find palladium uses - MiningMX",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdjlfbEVnNFc0clo4VUwxV1dFMkc2TDBYU3RBSDZBbWRldkY2SWZpUU5FMTZuc3FvdzBnWWptS3huTHJJWmNpSFdvWUQ3ZVhTenRxUFI2V29CYTVLcFpUTzZ5TFRGYXUwUFhMZ2RuUEhPWm5VdWFkVGJCVzR6VWtmNmMxM2NEdDRUZHZWQm5Ybw?oc=5",
+      "source": "MiningMX",
+      "published_utc": "2026-03-24T07:00:00+00:00",
+      "query": "Norilsk Nickel palladium OR Nornickel palladium",
+      "flag": "green",
+      "title_en": "Nornickel bets on AI to find palladium uses - MiningMX",
       "title_en_source": "passthrough"
     }
   ],

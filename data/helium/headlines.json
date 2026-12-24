@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-23T20:19:30.744591+00:00",
+  "as_of_utc": "2026-12-24T07:06:45.081653+00:00",
   "source": "google_news_rss",
   "commodity": "helium",
   "queries": [
@@ -11,18 +11,8 @@
     "MRI helium shortage",
     "Shute Creek helium OR LaBarge helium"
   ],
-  "item_count": 72,
+  "item_count": 70,
   "items": [
-    {
-      "title": "Seven developments that shaped MR in 2026 - DOTmed",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10N1RacGhaNXg0S0tMazltdWV6YXJoSTUxSk1oQWxiclhQWFFlc09ITm5naFRXbHp6VzBkRmpLSERNYWVwWTRwWDRyVGRfRDho?oc=5",
-      "source": "DOTmed",
-      "published_utc": "2026-12-23T06:51:12+00:00",
-      "query": "Qatar helium OR QatarEnergy helium",
-      "flag": "green",
-      "title_en": "Seven developments that shaped MR in 2026 - DOTmed",
-      "title_en_source": "passthrough"
-    },
     {
       "title": "Ras Laffan: everything you need to know about Qatar’s LNG, GTL and helium hub - Oil & Gas Middle East",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nUDRmOEZOYkxEYm9IQ2Q3dV8tRmYxWThYZDQ0RlNSZC1YWTFIZEQwTGhNYUdtWnJzeE9taHhhS1Y4NmRpQ1FnVGtzbEtFczN1eWxBQ2RDWmZNbGxUd1M3SQ?oc=5",
@@ -44,26 +34,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "Five lessons from gasworld’s 2026 Helium Super Summit - gasworld",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN3VJR2FPbEFJOGVjLVhTS0hIQ1FyOWFKNURnWUxSV0F6dlFFQ1VpOTBiVUYwaFhvczRBSHlNUUdoWDFHcFhIY25iVmtlcFB1SGZPbGlyS3BjYmtzUnNmRk1JYldyMFJSX0pMelVYLTA1bzVMYjlhVWJ1VXY2cmFNazhLVGZkd1EyUTNrb0xMRm04V3dzdnZEcVY5ZDBDZVpDbHc?oc=5",
-      "source": "gasworld",
-      "published_utc": "2026-12-18T09:45:06+00:00",
-      "query": "Qatar helium OR QatarEnergy helium",
-      "flag": "green",
-      "title_en": "Five lessons from gasworld’s 2026 Helium Super Summit - gasworld",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Minimizing beam-induced damage in helium ion beam nanopatterning of suspended hexagonal boron nitride - Nature",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5T0JHSlJIdUhObjNLWjB5WkdRTmpqTXZLX1FFWUFmaENrLVU1eURZQ0tGNjRiT3c4eGV0aHF6VlB5ZndDb1liQ1lfV19hejNaZkJUTTVnS1VBUy01djZJ?oc=5",
-      "source": "Nature",
-      "published_utc": "2026-12-17T21:50:03+00:00",
-      "query": "Qatar helium OR QatarEnergy helium",
-      "flag": "green",
-      "title_en": "Minimizing beam-induced damage in helium ion beam nanopatterning of suspended hexagonal boron nitride - Nature",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "Adding This Industry to My Watchlist - ETF Trends",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLOGpBaFNNWFlyWWE3Yk0xeUFLdDgxQ2xNTi1LQi1TNnJLVVNTblo3NXg3aVRtcjc2MWU1eXo2YXFMc09aYkJadzVkQUdBcnkxWjMzRzBIdmh2TEJTNW5ma1VaT3ljUdIBa0FVX3lxTE9rcDVkeHVGbHlMRXRIWG1KMWUxa1BnQUtrZW1CUnpCUEVRVjZWeHEtOEt0OVhWUkRLYWxZRGZYaUlfaFZpNHBkamVfUlFoM1VXck8wNkxia0E5TW1WNFVkcXhRV2hvWkQ3STdV?oc=5",
       "source": "ETF Trends",
@@ -81,6 +51,16 @@
       "query": "Qatar helium OR QatarEnergy helium",
       "flag": "yellow",
       "title_en": "Global Helium Supply Concerns Grow as Qatar Expansion Faces Delays - Streetwise Reports",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "LNG shipment growth raises hopes of Qatar helium recovery - gasworld",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcXJHTjNtamlLN0hrdU9PeWR5T2hXdERHcTRlRTIxaE1FWUN3UXlsX3U2NnFjdVNYRGwxcDZpV1I5b2hncUVTQm13QjE5NURtT0M2RVRfRUpLREpzNUNhR2VfYWxUQzZxamJvMC1xQTF1ZHZ3N0xkWUcwU2VpZVhZM0lyUG1xYVY1aDYyS1hlQ3NhTlJUQ1k1a2NVdXdEX3BXSVhKMzJsRzA?oc=5",
+      "source": "gasworld",
+      "published_utc": "2026-11-11T08:00:00+00:00",
+      "query": "Qatar helium OR QatarEnergy helium",
+      "flag": "green",
+      "title_en": "LNG shipment growth raises hopes of Qatar helium recovery - gasworld",
       "title_en_source": "passthrough"
     },
     {
@@ -411,6 +391,26 @@
       "query": "MRI helium shortage",
       "flag": "green",
       "title_en": "Helium supply crunch puts MRI services at risk amid Qatar disruptions - Euronews.com",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "MRI providers keep eye on rising helium prices amid war in Iran - Fierce Biotech",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaTduY3NpTGJLSXByQzhKa0EtY2FlMnZSekdLa09ycnM3d3VvaGF1VF9mdUZJUmdsVWhIOW41bHFodTBBSWQ4ZWloaE4tck9GNXVBcVVzWUkxaUtzV2hOV3hmbHdZdlp6LURKLXpMNFpwQTh6bndvM3BNQk5GVmtWV2J4Z0JONVg2RG1HLTAzc3ZDVWFrakY5UFI5TQ?oc=5",
+      "source": "Fierce Biotech",
+      "published_utc": "2026-03-23T07:00:00+00:00",
+      "query": "MRI helium shortage",
+      "flag": "green",
+      "title_en": "MRI providers keep eye on rising helium prices amid war in Iran - Fierce Biotech",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Iran war halts Qatar helium output, threatening global tech supply chains - AP News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnQ4RTlUNUxyMmJwZUNQVXRPam9SMjc4cF9kRmx3RFJqaEV0c3kya0ZDVlF5SUJXQkQydVJLLThORHlnQW9rbV82Q2FMMjFNV01IZnZscTg3RW9RRTNsQ2hjdUlMSjYyTjk3R19BRFZmdXhXRXNhc21QSFZfN1R5R0g3Z1AxclJXRXQ4RGo5eDBxU1o5WVlKeXFQd2VMVEFuclVTUVRB?oc=5",
+      "source": "AP News",
+      "published_utc": "2026-03-21T05:04:17+00:00",
+      "query": "helium Ras Laffan",
+      "flag": "red",
+      "title_en": "Iran war halts Qatar helium output, threatening global tech supply chains - AP News",
       "title_en_source": "passthrough"
     }
   ],
