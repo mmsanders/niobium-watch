@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-24T07:06:45.081653+00:00",
+  "as_of_utc": "2026-12-24T20:22:46.699326+00:00",
   "source": "google_news_rss",
   "commodity": "niobium",
   "queries": [
@@ -119,16 +119,6 @@
       "query": "Brazil ferroniobium OR ferronióbio export",
       "flag": "green",
       "title_en": "Sh700bn niobium deal puts Tanzania in US supply chain - The Citizen",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Tanzania's Mbeya Is About to Become One of Only Four Places on Earth That Produces Ferroniobium - Uchumi360",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hc3g0Tks2NVY5UTRKRkt4Y0JmMUpwR1EwUmFPVGJCUy1RYTZ3TjlxWWo2SFJzWWJPM3AyMGdwZ0FZZTE4Y0V1MXhwQjdLdy03TXZIRVZYd0V4WkY0ZE96QVpoTQ?oc=5",
-      "source": "Uchumi360",
-      "published_utc": "2026-03-27T07:00:00+00:00",
-      "query": "Brazil ferroniobium OR ferronióbio export",
-      "flag": "green",
-      "title_en": "Tanzania's Mbeya Is About to Become One of Only Four Places on Earth That Produces Ferroniobium - Uchumi360",
       "title_en_source": "passthrough"
     },
     {
@@ -369,6 +359,16 @@
       "query": "Niobec niobium OR niobium Quebec",
       "flag": "green",
       "title_en": "SLAM Exploration Acquires New Niobium Critical Mineral Project - Junior Mining Network",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Ferro-niobium in Turkey Trade - The Observatory of Economic Complexity",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Odkd3YWJGaE11cFppNTM3bDFDZVFPTnR3Yzl4b1pqbnN0VVQ0eUotTFI2Nml4OHQyc3NfODQ5ZzUxYkN4R0hqOV8wS1JBa2pFbEJBd2dLMWg5UUhRa25nNDR0ZEhKUXV2YW9XbWV4ZHl6OWJ6QnY3d0hKYmNQZw?oc=5",
+      "source": "The Observatory of Economic Complexity",
+      "published_utc": "2022-10-19T19:07:49+00:00",
+      "query": "Brazil ferroniobium OR ferronióbio export",
+      "flag": "green",
+      "title_en": "Ferro-niobium in Turkey Trade - The Observatory of Economic Complexity",
       "title_en_source": "passthrough"
     },
     {

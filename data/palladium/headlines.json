@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-24T07:06:45.081653+00:00",
+  "as_of_utc": "2026-12-24T20:22:46.699326+00:00",
   "source": "google_news_rss",
   "commodity": "palladium",
   "queries": [
@@ -21,16 +21,6 @@
       "query": "Impala Platinum PGM OR Impala palladium",
       "flag": "green",
       "title_en": "Update On Impala Platinum: Continue To Scale-Down Buy (OTCMKTS:IMPUY) - Seeking Alpha",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "ANGPY Stock Price and Chart — OTC:ANGPY - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mREFSTEw0d2YwQ1phSnpEWWthSjN4WTEtYzFqUm5PN3dKUm5nZGhuY2JyS2Y3bmF0WWhVSzFmeGloRGN2ckNVSENsR3BVV3JVZEpoSkxoRVhQQQ?oc=5",
-      "source": "TradingView",
-      "published_utc": "2026-12-18T16:32:48+00:00",
-      "query": "Amplats OR Anglo American Platinum palladium",
-      "flag": "green",
-      "title_en": "ANGPY Stock Price and Chart — OTC:ANGPY - TradingView",
       "title_en_source": "passthrough"
     },
     {
@@ -234,6 +224,16 @@
       "title_en_source": "passthrough"
     },
     {
+      "title": "Sibanye-Stillwater (SBSW) receives strike notice for sections of its US pgm operations; East boulder mine not included in strike notice; negotiations continuing - Newsquawk",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxObDBuU1UtVkh1ejZYZXVYYkZxaTdBRzkycHI2YTItOTZMWmg3cUh0allBLWxIY0dCLWt4UDNJZGQ5MHMxQ1MyT0o2OVB3MGRKUDFWNDRORU9nWF8yR1NOMU1rUUNzMmp6SFlNelpjMHI1VkVwYmFlWFE2bVdBY1E1Y1dhdkJDdjVIRElSV0tpa0EzTm9oN3JYbGxoOE03dnB0Q1RYQjFkXzVjZDJ5Y2c5aEVpYzh3TUtFekFrVXpRQS1kRG5KcVQ1bjFmZDhYOElvZklCSk8wa0FBck1Vakl1c0JCQlNkdFRTM2JVM2ZyUTRRUlNVQ3JWazNsV0pZeTRBM0JDZXRaZ25XajVpcXZsdUtDRVNvRU50bVlhVw?oc=5",
+      "source": "Newsquawk",
+      "published_utc": "2026-09-02T07:00:00+00:00",
+      "query": "Sibanye Stillwater palladium OR East Boulder",
+      "flag": "red",
+      "title_en": "Sibanye-Stillwater (SBSW) receives strike notice for sections of its US pgm operations; East boulder mine not included in strike notice; negotiations continuing - Newsquawk",
+      "title_en_source": "passthrough"
+    },
+    {
       "title": "Strike to begin at Sibanye-Stillwater’s US operations - Mining.com",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZDZMMXdkZG8zUjluOGJGUjEyRFB1NDVWcEwwNC0tZ1NxRzhiSmFQaHM1cGt1V1FDLWpQZzBOZGV1akgtbHc5cUtJeU5LMFlYdGozejJ0akpMRXlCQkpVSmV5ZTNmUDY3cTc2a2VFNnBzRVYyOGgtZXV0eWl1SFZvNWpB?oc=5",
       "source": "Mining.com",
@@ -271,16 +271,6 @@
       "query": "palladium supply OR palladium shortage",
       "flag": "green",
       "title_en": "Platinum’s Changing Investment Story: Deficits, Geopolitics and New Sources of Demand - Medium",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Sibanye-Stillwater appeals US decision over Russian palladium import dumping - Mining Weekly",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZjBVNGtPc0V0VFk4LTNwRGxvV2pnakF3M0dKa2Z4a2I1THJ6dTQxLTl0amtqd3pXOTNKcERTQmVpWG9qR0ZONXRpREtKWFdHMWtjTUhRV0tUSlJfZzlWempTYUozRnRUWjJ3UzZaZ3hQMXZldHRxT09sVkJjOXhvbUcwZ0dKa19WWGVjY0cxQlB5Nk5Wc3pYOTNJM1N5OF9idWlVdGx0dVhTT2R3SmhkeWhfNmp5N0VaZmJnMlowUmtSUQ?oc=5",
-      "source": "Mining Weekly",
-      "published_utc": "2026-07-21T07:00:00+00:00",
-      "query": "Sibanye Stillwater palladium OR East Boulder",
-      "flag": "green",
-      "title_en": "Sibanye-Stillwater appeals US decision over Russian palladium import dumping - Mining Weekly",
       "title_en_source": "passthrough"
     },
     {
@@ -394,16 +384,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "Chalice taps Cutifani’s firm for WA palladium push - Mining.com",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5rNC1pTHFpWm5LRDQxeHNNMXRuNjVscXVoTGRpZFFCbVZmSjBQWjJ0VUZYMk5CMXJqQ3hBYjM1MHFlVjVIcDg0cjJyaW1IRE9PUEpzVUE2ODRnMDZCTTEwUG1DRGZpOVlHRm1mMHljcTlMaFg5UGdhaTRLeUZiUQ?oc=5",
-      "source": "Mining.com",
-      "published_utc": "2026-04-13T07:00:00+00:00",
-      "query": "Amplats OR Anglo American Platinum palladium",
-      "flag": "yellow",
-      "title_en": "Chalice taps Cutifani’s firm for WA palladium push - Mining.com",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "Nornickel bets on AI to find palladium uses - MiningMX",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdjlfbEVnNFc0clo4VUwxV1dFMkc2TDBYU3RBSDZBbWRldkY2SWZpUU5FMTZuc3FvdzBnWWptS3huTHJJWmNpSFdvWUQ3ZVhTenRxUFI2V29CYTVLcFpUTzZ5TFRGYXUwUFhMZ2RuUEhPWm5VdWFkVGJCVzR6VWtmNmMxM2NEdDRUZHZWQm5Ybw?oc=5",
       "source": "MiningMX",
@@ -411,6 +391,26 @@
       "query": "Norilsk Nickel palladium OR Nornickel palladium",
       "flag": "green",
       "title_en": "Nornickel bets on AI to find palladium uses - MiningMX",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Russia's Nornickel sees new palladium demand from China’s fibreglass sector - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORFJlTk5TUzRvbTlJVUlqS21nOHY3eVZIbTR6Z1RoNEc0TkZTU2E5X2phRGtHZjVaelM1WW9hMWpEdlBULWNrb2xMbGRvMU5wYWx2S0ZxaW5Rek9vTmpuMWFNckdvNm00Q0cwSEJzazdJa1NaT0U3OUEySDRhNnFwekhJOGFzMTBHeUQxbVMtZ0dLREJMcERhUG5GQ0Q0cG1lX2pVN1hBek9NTFpweGZVSW9hLXZUdTJ2dlZxVXpzalE?oc=5",
+      "source": "Reuters",
+      "published_utc": "2026-03-23T07:00:00+00:00",
+      "query": "Norilsk Nickel palladium OR Nornickel palladium",
+      "flag": "green",
+      "title_en": "Russia's Nornickel sees new palladium demand from China’s fibreglass sector - Reuters",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Sibanye-Stillwater welcomes new US tariff on Russian palladium - MiningMX",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOEZvQmstQWNmTGZjOWs1YkRNVlZ3QXg2dllTSThNM1VYQjJuWXZPN3RiWW5rdVVvbjJQcDBNQkpyM3A2M3BNdUwxamhvUlpzaUpWazEwYS1CcHRFeU1NeGNfSng2eno3bFBvOWlGMlZaNG5OQjBveXNzYjRnOFJTR01UQUpkSlFFblRxMml0Qy1NTl9KN0RzSFFmall5elViMU5UOG4yNVU?oc=5",
+      "source": "MiningMX",
+      "published_utc": "2026-03-18T07:00:00+00:00",
+      "query": "palladium sanctions OR Russia palladium antidumping",
+      "flag": "yellow",
+      "title_en": "Sibanye-Stillwater welcomes new US tariff on Russian palladium - MiningMX",
       "title_en_source": "passthrough"
     }
   ],

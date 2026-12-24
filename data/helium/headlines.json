@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-24T07:06:45.081653+00:00",
+  "as_of_utc": "2026-12-24T20:22:46.699326+00:00",
   "source": "google_news_rss",
   "commodity": "helium",
   "queries": [
@@ -13,16 +13,6 @@
   ],
   "item_count": 70,
   "items": [
-    {
-      "title": "Ras Laffan: everything you need to know about Qatar’s LNG, GTL and helium hub - Oil & Gas Middle East",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nUDRmOEZOYkxEYm9IQ2Q3dV8tRmYxWThYZDQ0RlNSZC1YWTFIZEQwTGhNYUdtWnJzeE9taHhhS1Y4NmRpQ1FnVGtzbEtFczN1eWxBQ2RDWmZNbGxUd1M3SQ?oc=5",
-      "source": "Oil & Gas Middle East",
-      "published_utc": "2026-12-19T06:00:00+00:00",
-      "query": "helium Ras Laffan",
-      "flag": "green",
-      "title_en": "Ras Laffan: everything you need to know about Qatar’s LNG, GTL and helium hub - Oil & Gas Middle East",
-      "title_en_source": "passthrough"
-    },
     {
       "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen - Ars Technica",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcGYtbFBVQmtETDZ4MjBZNGJFQjhBUXRwNE5fbGtidnRJRlVYSDFxYXI2d0l3OWhNeEVYYm5PT2MxSzlhUTBtdnVIX1BDVjlHZzdKYW5VZl9EWkt1bzBqWG1aVlRGSmJkOGl0SkZMV0tVNlNXNUJhZ1dKRlNXejBNYXo1NEtXd29RTDA1eU9ZWlFiVHBOUUJTSDRfaU83dVlZZDBDcUFxLTZFdjBDajEwOEJsUWZ0MjZS?oc=5",
@@ -391,6 +381,16 @@
       "query": "MRI helium shortage",
       "flag": "green",
       "title_en": "Helium supply crunch puts MRI services at risk amid Qatar disruptions - Euronews.com",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "When a Commodity Becomes Rare: The Helium Crisis, the Ras Laffan Shock, and the Fragility of Global Supply - Rare Earth Exchanges",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZ2Ytcm9IMm5sNkhaVHN4blhxOFJxODIyVVM0SXRLSDZZdjhlZjkyV2lySGJDUGNKdWhYWXRId25xaGlfelhxTU5kcF9VbEJiMThmaWMyZ1Q2WTJLc0pNS09ibGljbGVPWDN6UGlVQTAtaEtqNUpWOEZZTDdaaGJIdEV5dFdNaFFudnc3RXVfLUNtUmlRQnROU3VjTEVhY25jOUQ5d3laa1lsdmNZbFlTU2JFY0w3aDNMTDNzZVdqWXF5YVVpOHRRclc4VFBKWUhQaThGcHFpTQ?oc=5",
+      "source": "Rare Earth Exchanges",
+      "published_utc": "2026-03-23T07:00:00+00:00",
+      "query": "helium Ras Laffan",
+      "flag": "green",
+      "title_en": "When a Commodity Becomes Rare: The Helium Crisis, the Ras Laffan Shock, and the Fragility of Global Supply - Rare Earth Exchanges",
       "title_en_source": "passthrough"
     },
     {
