@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-24T20:22:46.699326+00:00",
+  "as_of_utc": "2026-12-25T07:27:57.606482+00:00",
   "source": "google_news_rss",
   "commodity": "helium",
   "queries": [
@@ -254,6 +254,16 @@
       "title_en_source": "passthrough"
     },
     {
+      "title": "How the Iran war could disrupt helium supply for auto semiconductor production - Automotive News",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xLWZNUzJueFZIZ2RjSVpuYkdvSzRPckJ6UTcxVTlqMkFQYmRKQ2FCUjBYV0xnQ0x2NUZnVHdabjFMZXhjblBRWnpYXzhmbzBtMkJ2WFFNcjF0MVc2a1B2cmJUd2lRRmQya0d0ZzUtc2Q0NXVWOGpaYQ?oc=5",
+      "source": "Automotive News",
+      "published_utc": "2026-04-17T07:00:00+00:00",
+      "query": "Shute Creek helium OR LaBarge helium",
+      "flag": "green",
+      "title_en": "How the Iran war could disrupt helium supply for auto semiconductor production - Automotive News",
+      "title_en_source": "passthrough"
+    },
+    {
       "title": "Helium Shortage Threatens AI Chips Amid Iran War Disruption - MarketWise",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLTVlVkFlUG1BUWhmeUdCZmV3N1M1MVh4Ylp1WHVoNFVnZGtzMHVBSnA5UVJ5YU5rX0tLZ1RpMVNWTjFFWDNSdDROUVRKOWRTejZnYm1yR1lFMG82ZEZtN3JIWmRVN1pwUlU4UWlWNXlHcFRNMVJFYlRBRlNra2gyZzhJX1E0VUxDUGc?oc=5",
       "source": "MarketWise",
@@ -401,16 +411,6 @@
       "query": "MRI helium shortage",
       "flag": "green",
       "title_en": "MRI providers keep eye on rising helium prices amid war in Iran - Fierce Biotech",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Iran war halts Qatar helium output, threatening global tech supply chains - AP News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnQ4RTlUNUxyMmJwZUNQVXRPam9SMjc4cF9kRmx3RFJqaEV0c3kya0ZDVlF5SUJXQkQydVJLLThORHlnQW9rbV82Q2FMMjFNV01IZnZscTg3RW9RRTNsQ2hjdUlMSjYyTjk3R19BRFZmdXhXRXNhc21QSFZfN1R5R0g3Z1AxclJXRXQ4RGo5eDBxU1o5WVlKeXFQd2VMVEFuclVTUVRB?oc=5",
-      "source": "AP News",
-      "published_utc": "2026-03-21T05:04:17+00:00",
-      "query": "helium Ras Laffan",
-      "flag": "red",
-      "title_en": "Iran war halts Qatar helium output, threatening global tech supply chains - AP News",
       "title_en_source": "passthrough"
     }
   ],
