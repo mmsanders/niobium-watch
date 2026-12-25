@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-25T07:27:57.606482+00:00",
+  "as_of_utc": "2026-12-25T20:19:47.911170+00:00",
   "source": "google_news_rss",
   "commodity": "helium",
   "queries": [
@@ -14,13 +14,13 @@
   "item_count": 70,
   "items": [
     {
-      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen - Ars Technica",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcGYtbFBVQmtETDZ4MjBZNGJFQjhBUXRwNE5fbGtidnRJRlVYSDFxYXI2d0l3OWhNeEVYYm5PT2MxSzlhUTBtdnVIX1BDVjlHZzdKYW5VZl9EWkt1bzBqWG1aVlRGSmJkOGl0SkZMV0tVNlNXNUJhZ1dKRlNXejBNYXo1NEtXd29RTDA1eU9ZWlFiVHBOUUJTSDRfaU83dVlZZDBDcUFxLTZFdjBDajEwOEJsUWZ0MjZS?oc=5",
-      "source": "Ars Technica",
-      "published_utc": "2026-12-18T16:33:45+00:00",
-      "query": "Qatar helium OR QatarEnergy helium",
+      "title": "A plant in the Wyoming high desert pulls 20 percent of the world's helium out of a sour gas stream nobody else wanted, while the operator counts eight decades of reserves still sitting underground - Energies Media",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BSnhiZVdFMXFSTlMyVlQxcUlGWDJRSXlmWUlVODlUZENSOG9xOWNuN1F0ckoteU5SWEdRbnF4bUtvUmdIQS1udGtiLVg4YW9IT0hWVnMzS3QxV1Q1WEFlVHlfWkM3NjV1UnpHZ1lrNA?oc=5",
+      "source": "Energies Media",
+      "published_utc": "2026-12-25T12:50:00+00:00",
+      "query": "Shute Creek helium OR LaBarge helium",
       "flag": "green",
-      "title_en": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen - Ars Technica",
+      "title_en": "A plant in the Wyoming high desert pulls 20 percent of the world's helium out of a sour gas stream nobody else wanted, while the operator counts eight decades of reserves still sitting underground - Energies Media",
       "title_en_source": "passthrough"
     },
     {
@@ -51,6 +51,16 @@
       "query": "Qatar helium OR QatarEnergy helium",
       "flag": "green",
       "title_en": "LNG shipment growth raises hopes of Qatar helium recovery - gasworld",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Can chip manufacturers find an alternative to helium? - Marketplace.org",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xaV81U3QyaUNvcExSQ2FGYm1McHhoQ0NfVlpwVGFEVy1FNWxqOWtFeTlzdG1tWUVPM2FLMWhwTUlRMGE3MkdOT3hkSkFLQ3dXZklxVnhBR09LZi1ld2dWT3ZXbGZhR2dONVFFLQ?oc=5",
+      "source": "Marketplace.org",
+      "published_utc": "2026-11-06T08:00:00+00:00",
+      "query": "Qatar helium OR QatarEnergy helium",
+      "flag": "green",
+      "title_en": "Can chip manufacturers find an alternative to helium? - Marketplace.org",
       "title_en_source": "passthrough"
     },
     {
@@ -401,16 +411,6 @@
       "query": "helium Ras Laffan",
       "flag": "green",
       "title_en": "When a Commodity Becomes Rare: The Helium Crisis, the Ras Laffan Shock, and the Fragility of Global Supply - Rare Earth Exchanges",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "MRI providers keep eye on rising helium prices amid war in Iran - Fierce Biotech",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaTduY3NpTGJLSXByQzhKa0EtY2FlMnZSekdLa09ycnM3d3VvaGF1VF9mdUZJUmdsVWhIOW41bHFodTBBSWQ4ZWloaE4tck9GNXVBcVVzWUkxaUtzV2hOV3hmbHdZdlp6LURKLXpMNFpwQTh6bndvM3BNQk5GVmtWV2J4Z0JONVg2RG1HLTAzc3ZDVWFrakY5UFI5TQ?oc=5",
-      "source": "Fierce Biotech",
-      "published_utc": "2026-03-23T07:00:00+00:00",
-      "query": "MRI helium shortage",
-      "flag": "green",
-      "title_en": "MRI providers keep eye on rising helium prices amid war in Iran - Fierce Biotech",
       "title_en_source": "passthrough"
     }
   ],
