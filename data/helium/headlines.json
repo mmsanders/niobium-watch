@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-25T20:19:47.911170+00:00",
+  "as_of_utc": "2026-12-26T07:00:27.178446+00:00",
   "source": "google_news_rss",
   "commodity": "helium",
   "queries": [
@@ -13,16 +13,6 @@
   ],
   "item_count": 70,
   "items": [
-    {
-      "title": "A plant in the Wyoming high desert pulls 20 percent of the world's helium out of a sour gas stream nobody else wanted, while the operator counts eight decades of reserves still sitting underground - Energies Media",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BSnhiZVdFMXFSTlMyVlQxcUlGWDJRSXlmWUlVODlUZENSOG9xOWNuN1F0ckoteU5SWEdRbnF4bUtvUmdIQS1udGtiLVg4YW9IT0hWVnMzS3QxV1Q1WEFlVHlfWkM3NjV1UnpHZ1lrNA?oc=5",
-      "source": "Energies Media",
-      "published_utc": "2026-12-25T12:50:00+00:00",
-      "query": "Shute Creek helium OR LaBarge helium",
-      "flag": "green",
-      "title_en": "A plant in the Wyoming high desert pulls 20 percent of the world's helium out of a sour gas stream nobody else wanted, while the operator counts eight decades of reserves still sitting underground - Energies Media",
-      "title_en_source": "passthrough"
-    },
     {
       "title": "Adding This Industry to My Watchlist - ETF Trends",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLOGpBaFNNWFlyWWE3Yk0xeUFLdDgxQ2xNTi1LQi1TNnJLVVNTblo3NXg3aVRtcjc2MWU1eXo2YXFMc09aYkJadzVkQUdBcnkxWjMzRzBIdmh2TEJTNW5ma1VaT3ljUdIBa0FVX3lxTE9rcDVkeHVGbHlMRXRIWG1KMWUxa1BnQUtrZW1CUnpCUEVRVjZWeHEtOEt0OVhWUkRLYWxZRGZYaUlfaFZpNHBkamVfUlFoM1VXck8wNkxia0E5TW1WNFVkcXhRV2hvWkQ3STdV?oc=5",
@@ -341,6 +331,16 @@
       "query": "MRI helium shortage",
       "flag": "green",
       "title_en": "The world is running out of helium — again : Short Wave - NPR",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "America Has a Helium Problem - Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QOTMzN0JCRjZ5ZWswcENPblFGNEY1bUxfVjc0eEZOTHdBbDFwQU0wMWRtNEJiY1hxWHk0OG1tclM5WkZWSWlfWHF2My0xYl9TY281R3Vrdzdwb3ZMdEFlRkk1VzNMVWVfNklKZWN2bw?oc=5",
+      "source": "Newsweek",
+      "published_utc": "2026-04-05T07:00:00+00:00",
+      "query": "BLM helium OR Cliffside helium",
+      "flag": "green",
+      "title_en": "America Has a Helium Problem - Newsweek",
       "title_en_source": "passthrough"
     },
     {

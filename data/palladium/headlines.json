@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-25T20:19:47.911170+00:00",
+  "as_of_utc": "2026-12-26T07:00:27.178446+00:00",
   "source": "google_news_rss",
   "commodity": "palladium",
   "queries": [
@@ -11,7 +11,7 @@
     "palladium sanctions OR Russia palladium antidumping",
     "Zimplats palladium OR South Africa load shedding PGM"
   ],
-  "item_count": 66,
+  "item_count": 63,
   "items": [
     {
       "title": "Update On Impala Platinum: Continue To Scale-Down Buy (OTCMKTS:IMPUY) - Seeking Alpha",
@@ -64,6 +64,16 @@
       "title_en_source": "passthrough"
     },
     {
+      "title": "New UK Platinum Refinery Highlights Industrial Opportunities Amid Zimbabwe-Britain Re-engagement - The Zimbabwe Mail",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTG0ydDF2cjQwODdOanRVN25aQlozdXJraHRXbDFGNUxFWDRucm5XZEFPb3dPaENldFRxZHZoaUM3dzZkZnk5LTVuR3dvWTZYVzJSejF5UXM5ekl5NWgydjk2dDRya0dwR2RfTV9UcjYtRnZ1RlB4Sng0VGxhTGxMclFOU01QX3R6bWFsRU5ISVJsRG5vTWNzUUtOSVBlUQ?oc=5",
+      "source": "The Zimbabwe Mail",
+      "published_utc": "2026-11-20T08:00:00+00:00",
+      "query": "Zimplats palladium OR South Africa load shedding PGM",
+      "flag": "green",
+      "title_en": "New UK Platinum Refinery Highlights Industrial Opportunities Amid Zimbabwe-Britain Re-engagement - The Zimbabwe Mail",
+      "title_en_source": "passthrough"
+    },
+    {
       "title": "PGM outlook rosy despite some pricing volatility, says Implats CEO - thenational.co.za",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU2ZINXFBS2I4VmNtZTFpZEIzN0VfNEVZckF6ZWFUQjFaTDF0dDdzcVI5MGdvSGV1V3pDOVQ1Q01uMG1jREpNaDMyZnRBN00zWkMycmhSVlctMDg3VWx4dDhBQTJZVnZ1ODM5MDJ1c1NFUXRqdHVwQk1zaFVubHpSRkdjMldZUHlaVnhUT3k1QmRDZ3pmNjRKN0s1QzcxNmRwRlNOclF6TXlBalpz?oc=5",
       "source": "thenational.co.za",
@@ -71,16 +81,6 @@
       "query": "Impala Platinum PGM OR Impala palladium",
       "flag": "green",
       "title_en": "PGM outlook rosy despite some pricing volatility, says Implats CEO - thenational.co.za",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "South Africa's newest platinum projects turn to gold and chrome - MiningMX",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWklDZkJCb3RtekpFZlJCNTdpUGJKejFaZ2lLVDdKQjN0VF9PUE5nY0UwTmMtd1VfSllVU3JQVHY0bzA5LXBvYTZvdVhOaFJsZ1VBXzRwSjh2VnlFbXF6ZEhaZHloOUowTTBQcnFQMURkVGQ2OHRhWk5xZmZfWGtycTVNVnlaTWlwbHoxYUxNRDU?oc=5",
-      "source": "MiningMX",
-      "published_utc": "2026-10-26T07:00:00+00:00",
-      "query": "Impala Platinum PGM OR Impala palladium",
-      "flag": "green",
-      "title_en": "South Africa's newest platinum projects turn to gold and chrome - MiningMX",
       "title_en_source": "passthrough"
     },
     {
@@ -104,63 +104,13 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "Union representing Sibanye-Stillwater mine workers ends strike - Montana Free Press",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaDlUd1UxaXFCZHJRWGg3TWxxX19vazRHUVBFaFB4TlFBZkZWakNacElOVS1CdWtwUTduNV9mTXkwWlhLc1pPMV9HM0RvdDdUbzBsUDdkM19zTG9UenJhUF9xYnROUTVUSkFaWC1JM1hoTjNlQ3M0X2FPRlBOTDRKVXRrbGdtSm13U3c?oc=5",
-      "source": "Montana Free Press",
-      "published_utc": "2026-10-07T07:00:00+00:00",
-      "query": "Sibanye Stillwater palladium OR East Boulder",
-      "flag": "red",
-      "title_en": "Union representing Sibanye-Stillwater mine workers ends strike - Montana Free Press",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Workers reach agreement at Stillwater Mine after month of striking - Bozeman Daily Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMWF4LU9pM0d6a1VoTTJkREdQVjVzMmdtN3hDel96YkhSRWNsN3Q2OUVhU1dONmx0MGlqaGVkd1Zyb19QeXlfWXJkX042eTI2bHA0N1l3VkNpMmN1SWhGRlpzcmF5Vk1GMVVZWXRmQzMwdWZ5WFdfSlV0Zmg4dlJtMmFXYTA5dFhOVlgyQ0c1MG8yenRCM0VNYldUNlg3aHRrUXdfbUE1aHNjX0JkYUhxb0ppZGVjTFFzeTIzc0dwNTJsQ2JOTGtfaHp1UENkaTZKa3NqSWZteVVCTDBxLVVvakg1YUdZTkktcHlOWmZiaUFpTzRoUmlTVEFTQQ?oc=5",
-      "source": "Bozeman Daily Chronicle",
-      "published_utc": "2026-10-07T07:00:00+00:00",
-      "query": "Sibanye Stillwater palladium OR East Boulder",
-      "flag": "green",
-      "title_en": "Workers reach agreement at Stillwater Mine after month of striking - Bozeman Daily Chronicle",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Strike at Sibanye’s Stillwater East ends with wage deal - Business Day",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbVR5aVdvTmI2c1RNcTZpbEMyb3ItM0NiR0JydDkwT0lTak5CRll1VXpBUjl4cjNnV2hCRXE4dGM5eEtXWW41LWhLSVBZY0ZRN2FpajMxMzJCS1ItTVJ4bXBDWTVoc3ZPb0FzQkREN1dGdFhvZ21oTlNnNUZpcm9YRDRqSFJRdmVjbHdFUzEta0Y4aWdhMjhCbWR0em1kbC05TzRzM1JlMGdSMnVGaGhUaF9hVG9Hak1mOVdhYURjcW4?oc=5",
-      "source": "Business Day",
-      "published_utc": "2026-10-07T07:00:00+00:00",
-      "query": "Sibanye Stillwater palladium OR East Boulder",
-      "flag": "red",
-      "title_en": "Strike at Sibanye’s Stillwater East ends with wage deal - Business Day",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Sibanye-Stillwater finalises US wage deal ahead of A2X listing - Mining Review Africa",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMHNpbno4SzY2NHVjXzZVa09DTzlZbEhSemp0cnhJMk0td2tlNk9jbjNJY1RseXZMY1lNRXpYNTY4WXpQRUZxbEFnZXFDRExJdXA5WVpLVnl0enpad2w5MGhSWWdYV2tJdWNZOUJpOE42dTB2Z2lBa3ZNQzNvT21lTHBJTHJxMUJiQ3BoYU10VzMxbFFNNEFRUVVwQ2RHZ9IBpgFBVV95cUxOS0FLWlAtR1hJQ241aVlSWGlvVzRqRnlVSHdjbFp6WnpTNDlpRW44TmNJSUY2NktuUE9mTm5UdjJKMUJlRXNDOF9zVGZNamFhMUlqSHhBYXdYb1hOOGxYLW9UazdMejRSOXZRRVFwcllIUkktXy1pcXY4LVFsMDhHSDl0YXBfSG4wRGRBWHdKV01BbS1lUWw4clVqN0J3THRwbk5LM1hR?oc=5",
-      "source": "Mining Review Africa",
-      "published_utc": "2026-10-02T07:00:00+00:00",
-      "query": "Sibanye Stillwater palladium OR East Boulder",
-      "flag": "green",
-      "title_en": "Sibanye-Stillwater finalises US wage deal ahead of A2X listing - Mining Review Africa",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Sibanye confirms wage agreement for East Boulder workers, strikes continue at Stillwater East, Columbus continue - Mining Weekly",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUnN5dnlpTnRJczZkbDN5TzBwT0dhaklrX1lpb004dzc1Y2xfMGJiaW0xcE5HU1lxSlJLaWNSS1p4ZEF2UFRfR2g0UEkzRWJueFBwUm1mbm4tQVlaUUR2YVdFUmFEMnUzV2ZFSzltZEpUYzlib091bHdEN3VYS2lOQjB4eW1XUXU5MTRZWnRxWTRHdUo2RFVndC1XVGQ1X0ZPQUZtU1VGY3JqT2NHdWdTWGd1TW0wajRONkRCLW1seTBodDlPdmgzb0RSeWE5a2JJdzFPUzNXZDhSR0NMbDhYX0E5SllDTC01eVN5VTRNaw?oc=5",
+      "title": "Zimbabwe State miner secures $100m for platinum project - Mining Weekly",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOM2VTZzA0c1lwYzhoU2VndkxKdG1EUXQwQUJSTlVlVkRhN19HQ2kyQ0lqODk5ZUlzUVlBTG1uWDh5aG5xeEpadXIxNjV6SUNHX1RPSkU5STU0NzhTSVBVUDNJUENWeG40NXRtZzkzVS1KM3BHSjlRcFJaODFWQzRfdWFGRjdWN0NtTVFXZDJzeHRKZzQteTQ3WGxRZU1GTElnVUk4UQ?oc=5",
       "source": "Mining Weekly",
-      "published_utc": "2026-09-30T07:00:00+00:00",
-      "query": "Sibanye Stillwater palladium OR East Boulder",
-      "flag": "red",
-      "title_en": "Sibanye confirms wage agreement for East Boulder workers, strikes continue at Stillwater East, Columbus continue - Mining Weekly",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Sibanye-Stillwater reaches contract agreement with East Boulder mine workers - KTVQ",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPczVYYUJoR3VVWU9KVTBjaGNIZlppRkpKekh0SzJ6eFcyX1piVnJ5bXpSaXItc2VoaEJxTmhxT2F6OUxWWFB0bXVjTmctODJJcFpsSEpFYzUwel9UaDZqeFdQeDZKRS00UWF1V042NVhHSHFCZFpfa1JBYnNyeUF1Nzl1R3g3YUx2V1diYVlnV29NZ2x2NlkwQnh4Rnl6Y3E2bGg0NQ?oc=5",
-      "source": "KTVQ",
-      "published_utc": "2026-09-29T07:00:00+00:00",
-      "query": "Sibanye Stillwater palladium OR East Boulder",
+      "published_utc": "2026-10-07T07:00:00+00:00",
+      "query": "Zimplats palladium OR South Africa load shedding PGM",
       "flag": "green",
-      "title_en": "Sibanye-Stillwater reaches contract agreement with East Boulder mine workers - KTVQ",
+      "title_en": "Zimbabwe State miner secures $100m for platinum project - Mining Weekly",
       "title_en_source": "passthrough"
     },
     {
@@ -214,56 +164,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "Strike to begin at Sibanye-Stillwater’s US operations - The Northern Miner",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ3NZbTJvYVB1a3lmcTFqSlU4dXV2VThhVW04MTZtX1RtM2RzSmZwdUNWcVc4X3lYVkMtSF9XTlZ6OG1OVmlxSURUaC1aRFZ4WmZpT3ZaZS04MWZaUUZPcDduNGQ2NTlLczlUUGxRN3JRQ1dfVDJvN29nU2ZROElOdTZCZ29JT2JBZEZHRlExR3pBemtIZVctN2puek9Pa2NE?oc=5",
-      "source": "The Northern Miner",
-      "published_utc": "2026-09-03T07:00:00+00:00",
-      "query": "Sibanye Stillwater palladium OR East Boulder",
-      "flag": "red",
-      "title_en": "Strike to begin at Sibanye-Stillwater’s US operations - The Northern Miner",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Sibanye-Stillwater (SBSW) receives strike notice for sections of its US pgm operations; East boulder mine not included in strike notice; negotiations continuing - Newsquawk",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxObDBuU1UtVkh1ejZYZXVYYkZxaTdBRzkycHI2YTItOTZMWmg3cUh0allBLWxIY0dCLWt4UDNJZGQ5MHMxQ1MyT0o2OVB3MGRKUDFWNDRORU9nWF8yR1NOMU1rUUNzMmp6SFlNelpjMHI1VkVwYmFlWFE2bVdBY1E1Y1dhdkJDdjVIRElSV0tpa0EzTm9oN3JYbGxoOE03dnB0Q1RYQjFkXzVjZDJ5Y2c5aEVpYzh3TUtFekFrVXpRQS1kRG5KcVQ1bjFmZDhYOElvZklCSk8wa0FBck1Vakl1c0JCQlNkdFRTM2JVM2ZyUTRRUlNVQ3JWazNsV0pZeTRBM0JDZXRaZ25XajVpcXZsdUtDRVNvRU50bVlhVw?oc=5",
-      "source": "Newsquawk",
-      "published_utc": "2026-09-02T07:00:00+00:00",
-      "query": "Sibanye Stillwater palladium OR East Boulder",
-      "flag": "red",
-      "title_en": "Sibanye-Stillwater (SBSW) receives strike notice for sections of its US pgm operations; East boulder mine not included in strike notice; negotiations continuing - Newsquawk",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Strike to begin at Sibanye-Stillwater’s US operations - Mining.com",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZDZMMXdkZG8zUjluOGJGUjEyRFB1NDVWcEwwNC0tZ1NxRzhiSmFQaHM1cGt1V1FDLWpQZzBOZGV1akgtbHc5cUtJeU5LMFlYdGozejJ0akpMRXlCQkpVSmV5ZTNmUDY3cTc2a2VFNnBzRVYyOGgtZXV0eWl1SFZvNWpB?oc=5",
-      "source": "Mining.com",
-      "published_utc": "2026-09-02T07:00:00+00:00",
-      "query": "Sibanye Stillwater palladium OR East Boulder",
-      "flag": "red",
-      "title_en": "Strike to begin at Sibanye-Stillwater’s US operations - Mining.com",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Sibanye-Stillwater warns US mine may close if workers oppose plan - MiningMX",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLVVXY2JfM0pnR2ZmelZTcm5QeGxjaTk0VlA4OF83QlJmNW1oTlVQMEg0WURzbXcyS0VPOEF2MlVSWWhNZ2g5cVR3SHI4OFhkVjRaSjN3LWtLWl94Znc4Mmw0VTZXbUFIX01ZUm5wSHdJTUdMckZ3dy1VQVNLMjlWMWtiYUV2UWdaR2xZcm0wZFR0RVJQMEJsY2VSbGhjQS1uRk16U05BZEdvTzFH?oc=5",
-      "source": "MiningMX",
-      "published_utc": "2026-09-02T07:00:00+00:00",
-      "query": "Sibanye Stillwater palladium OR East Boulder",
-      "flag": "green",
-      "title_en": "Sibanye-Stillwater warns US mine may close if workers oppose plan - MiningMX",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Sibanye-Stillwater receives strike notice for sections of its US PGM operations - Mining Weekly",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPempJN1N2TWdBYUNJT3pKUGJFQmJZVjRuYVB3QWVkYW9KeXlIaU5BWTdqeFhhcXNqWHdjRFNKaVU5dzBWcnBfY3BCSVVLRVVYcW1uQ1cyekUwRWMxZzFjelJ2SHRiTG80aHoyM3ZDbTRvZkFWZG5MZUFaa1JfOGRHeGZCTmZORGI1UkMyUFZpYW9EdjBReUhjZHUyb2hqQkdqUzRhQ01NbTh5NVNodU1ZWGJhSTRoazQtVlp3VGwzMzVzOU9XVHc?oc=5",
-      "source": "Mining Weekly",
-      "published_utc": "2026-09-02T07:00:00+00:00",
-      "query": "Sibanye Stillwater palladium OR East Boulder",
-      "flag": "red",
-      "title_en": "Sibanye-Stillwater receives strike notice for sections of its US PGM operations - Mining Weekly",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "Palladium Has Quietly Surged 90% and Russia Tariffs Could Push It Further - Startup Fortune",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS2dDekdqT2RQdE5oVHpJQU5CMFBnUGRJdm1ZMHR2R2dQY280NWZ2WjVLY1hkT2pRZHFtd0dTMURjTVctU2l5RVB3eHhjeVI3UFI3aVJSMmpQTU85bm9vVXBXdVdUb1VvaEJkTS1zRUU5MUE1R3FNYjJLeTNkSV9iUHV0eEdEckdFdjgwN2ZWOGlBbFEtWDM4b0d3a2tGcUtHa3c?oc=5",
       "source": "Startup Fortune",
@@ -284,6 +184,16 @@
       "title_en_source": "passthrough"
     },
     {
+      "title": "Strong rand PGM pricing lifts Implats' full-year refined output, sales - Mining Weekly",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQnVLZ1JHbXlyeDNUQl94dGNjbHhOaGVPSXpVc2Z1LVNHUDFQTGZKNGtWTEppYlZZWmRUdElHNFVtRHBEaFBwX0MyNkYwNGVrb3FrdGVaNVlDbThoOENzMlZ0clRjUmdRMlFrd0FWOUh5elQ5VWRRYnNKQjZ3S2hyRFI0Uy1CZXdCcVJOa0RGODlqdW52bk9qNkpkcDJ3OFVtMGQzd1c2UkdBU3BERjVrcFFXMjlRVWc?oc=5",
+      "source": "Mining Weekly",
+      "published_utc": "2026-07-31T07:00:00+00:00",
+      "query": "Zimplats palladium OR South Africa load shedding PGM",
+      "flag": "green",
+      "title_en": "Strong rand PGM pricing lifts Implats' full-year refined output, sales - Mining Weekly",
+      "title_en_source": "passthrough"
+    },
+    {
       "title": "Experts raise concerns as Russia shifts palladium refining closer to Finland - Yle",
       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE51WHNVeW1WdWtIeGtOMU1yRU1nYmpLV3FJcllGM0NEZGJlU0RKSDMydGFRbmMzUE1sQTVkMmxiRUZXUQ?oc=5",
       "source": "Yle",
@@ -291,6 +201,26 @@
       "query": "Norilsk Nickel palladium OR Nornickel palladium",
       "flag": "green",
       "title_en": "Experts raise concerns as Russia shifts palladium refining closer to Finland - Yle",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "All of Nornickel’s palladium to be processed on the Kola Peninsula - The Barents Observer",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSXF0b1Y4MXRkaWEwQWMwelBUb0VPbFp3MGppVGNaTnEzNzkwWDVEZVJhQTVVWjRVZXpIdFltSER5V2NWSWg2LUxDRVNxWDE2WTFSZ2dEZVR5ZklRUUI0aGNHV0hQNnJJdWh1Q0lPN3U2bXFkT1pXQ3R0WUN6M2c3ZGcwRkxwVFpzRUVoOTBWOTZiLXZUb3hxREZEeHd2akgzVFAzZFBpX0pJV0VnOXNqR0lR?oc=5",
+      "source": "The Barents Observer",
+      "published_utc": "2026-07-16T07:00:00+00:00",
+      "query": "Norilsk Nickel palladium OR Nornickel palladium",
+      "flag": "green",
+      "title_en": "All of Nornickel’s palladium to be processed on the Kola Peninsula - The Barents Observer",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Impala Platinum: Flat Production, Higher PGM Prices, Vulnerable To Volatility - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTXVRamdIZVVBUWlDUWx4UmFWeHZqek5ndkVGb29adVBMVTlVNFRDTXhXa1FIbjhid3cyNU5IaENVT3IyMWZQWUN1MkUwcjJfSkw4dUh4T0lXTDFTNjJucXlHamM3aF9jdkN6ZVY2M3VPSDJMNXZUZHk2b2FmaG4zNEs4Nk1LcGlERUxkZ1NiTzNqUFdZem9tMGI1UmJ0UlJPX0tjVmpmcno5RGJnVDQ0Ni1tMDBzdw?oc=5",
+      "source": "Seeking Alpha",
+      "published_utc": "2026-07-02T07:00:00+00:00",
+      "query": "Impala Platinum PGM OR Impala palladium",
+      "flag": "green",
+      "title_en": "Impala Platinum: Flat Production, Higher PGM Prices, Vulnerable To Volatility - Seeking Alpha",
       "title_en_source": "passthrough"
     },
     {
@@ -394,16 +324,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "Nornickel taps AI to seek new demand for its palladium - Mining.com",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQLXRUSkFlVnZmUG1vOHhJb3BqUFhrYnoycm5yVUNUaTMzeGRSZG56bjJwczZFcno0U2o1dlpnMTNpNjNTLXJ6V3ZSNXF0YnlnNEFod05EUTZyeVhuNlB5bXAxeHQxUG9VZ1lKZ21zSXVaM2V3ZV94MGJoLXh0ano4clBZX1lwX3Z4Wnc?oc=5",
-      "source": "Mining.com",
-      "published_utc": "2026-03-24T07:00:00+00:00",
-      "query": "Norilsk Nickel palladium OR Nornickel palladium",
-      "flag": "green",
-      "title_en": "Nornickel taps AI to seek new demand for its palladium - Mining.com",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "Russia's Nornickel sees new palladium demand from China’s fibreglass sector - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORFJlTk5TUzRvbTlJVUlqS21nOHY3eVZIbTR6Z1RoNEc0TkZTU2E5X2phRGtHZjVaelM1WW9hMWpEdlBULWNrb2xMbGRvMU5wYWx2S0ZxaW5Rek9vTmpuMWFNckdvNm00Q0cwSEJzazdJa1NaT0U3OUEySDRhNnFwekhJOGFzMTBHeUQxbVMtZ0dLREJMcERhUG5GQ0Q0cG1lX2pVN1hBek9NTFpweGZVSW9hLXZUdTJ2dlZxVXpzalE?oc=5",
       "source": "Reuters",
@@ -411,6 +331,86 @@
       "query": "Norilsk Nickel palladium OR Nornickel palladium",
       "flag": "green",
       "title_en": "Russia's Nornickel sees new palladium demand from China’s fibreglass sector - Reuters",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Top 10 Platinum Producing Countries, Led by South Africa - Farmonaut",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSFdQX05HUjFnTVlXZ1NpU1NTV2JhVzF0NjJwaHBzc01iVWdWV2R3SUxsUDJSblB4TVZqZzdDQXBvUm1SU2xpN1l6LXE0am5PTFU1SWl1Y0FpaEozNjk1NHNma3ZtVWpxUUhQbjh2b0VWVF9hem9vdDE4c0lBdktrMjZ5S3dxS09WbjZRREVSUGY4X3JPX2hNMXVELUpPWW85cktJ?oc=5",
+      "source": "Farmonaut",
+      "published_utc": "2026-03-21T07:00:00+00:00",
+      "query": "Zimplats palladium OR South Africa load shedding PGM",
+      "flag": "green",
+      "title_en": "Top 10 Platinum Producing Countries, Led by South Africa - Farmonaut",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Sibanye-Stillwater welcomes new US tariff on Russian palladium - MiningMX",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOEZvQmstQWNmTGZjOWs1YkRNVlZ3QXg2dllTSThNM1VYQjJuWXZPN3RiWW5rdVVvbjJQcDBNQkpyM3A2M3BNdUwxamhvUlpzaUpWazEwYS1CcHRFeU1NeGNfSng2eno3bFBvOWlGMlZaNG5OQjBveXNzYjRnOFJTR01UQUpkSlFFblRxMml0Qy1NTl9KN0RzSFFmall5elViMU5UOG4yNVU?oc=5",
+      "source": "MiningMX",
+      "published_utc": "2026-03-18T07:00:00+00:00",
+      "query": "palladium sanctions OR Russia palladium antidumping",
+      "flag": "yellow",
+      "title_en": "Sibanye-Stillwater welcomes new US tariff on Russian palladium - MiningMX",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Using Minerals and Energy to Rebuild the U.S.-South Africa Relationship - CSIS | Center for Strategic and International Studies",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVGhKUXE2UWZLVnRGa053elBtVV9TelZiTFpIdGFIMm9wY2tMZlhTQkZYV1ExTGRpcFVNZElqUkpNTkhNOTFIRVhUQmIzTFlyeTRxZi1BWjRmRGFadjRnZ2VfWmk5SzJKQlJxSFprZ2N0b0NGTVdRVVpJdEp5clpSZ2tobHBNT2Z2VllJMWxmX3VsVVp2d1hZ?oc=5",
+      "source": "CSIS | Center for Strategic and International Studies",
+      "published_utc": "2026-03-18T07:00:00+00:00",
+      "query": "Zimplats palladium OR South Africa load shedding PGM",
+      "flag": "green",
+      "title_en": "Using Minerals and Energy to Rebuild the U.S.-South Africa Relationship - CSIS | Center for Strategic and International Studies",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Precarity by Design: Dumping Duties and the US Palladium Market - Geopolitical Monitor",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObHV2NWsxUU83ank0SVZmZ2NUWmhHQklaT1FjMjFzajZOc3BVb1NpeHExMzczRE1UZEF6VUgxaUNLdmRpSnhRVzJLaTExY3VnSEwwVmlfYjVxZmRkUkQ3NF9YV1M1ZmJjMEJhR1FTMVMwUzV1alRjMHFFeGtqODZpc3k1V0FEY1hHV1RDak1NYUE1VFlPX0UxTFJVcEtyMmdq?oc=5",
+      "source": "Geopolitical Monitor",
+      "published_utc": "2026-03-13T07:00:00+00:00",
+      "query": "palladium sanctions OR Russia palladium antidumping",
+      "flag": "green",
+      "title_en": "Precarity by Design: Dumping Duties and the US Palladium Market - Geopolitical Monitor",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "South Africa’s Platinum Production Share of World Output - Farmonaut",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSkVmUy1Xd0Nsbzd0a2dxb0tvZGhNNVB6bjd3WmZ6MWRrNUJIWHVuVnZuTExWMnp6UGphZzFSU2EyTE9QRjd0WjU4d0VSSTJnOWY3dW9MQTN5Z25nVkFUUVoxRS11QWktbUxNRnFoc0w1dDIzM0J4SW9pQUlBY2pRTHUtMzZWRU5s?oc=5",
+      "source": "Farmonaut",
+      "published_utc": "2026-03-09T07:00:00+00:00",
+      "query": "Zimplats palladium OR South Africa load shedding PGM",
+      "flag": "green",
+      "title_en": "South Africa’s Platinum Production Share of World Output - Farmonaut",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Impala Platinum cool on new projects despite price rally - Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZnBQYk1SU0FMdGZKYXVhQWZOTlI1aUVqOWNvbHhDSkxFX3NqUDV3N0dCUkp2cWpFeEMwdGNXYlpJUGhETGJKcHVCNzJOMF95ODNfMGZmTklHSjRhVmgyaTVocS1qTUI0SThlUW9lRnVuak9EYkNWU0xmazAtdzBpUnRIRDV1TUE5UFhUVw?oc=5",
+      "source": "Mining.com",
+      "published_utc": "2026-03-05T08:00:00+00:00",
+      "query": "Impala Platinum PGM OR Impala palladium",
+      "flag": "green",
+      "title_en": "Impala Platinum cool on new projects despite price rally - Mining.com",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Daines Visits Stillwater Mine: “Thanks to President Trump, Montana Mining is Back” - Senator Steve Daines (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUElrV2pTaUlWek1wd3RWc3d0Q0VQeWtIWXJVbERNRFQwZXN0RG9VczVrdmFDMmt3M09jcW1OSEFTSmN4WHNBQXpxVVVob0p1OVM2R1BHNG00R0xIa0RvZHNNSkhnaGtTSVJXRkMwSk5lM1lVeG5JU3RhSmxwak45bDdUWU1PZ2FQczN4ZFd6bWRWN1hYSHlTR1VnZWRITnc2eWhXWmxrTWJNNTRxMjFSOUZrUG44YWZMY2tUNQ?oc=5",
+      "source": "Senator Steve Daines (.gov)",
+      "published_utc": "2026-02-27T08:00:00+00:00",
+      "query": "palladium sanctions OR Russia palladium antidumping",
+      "flag": "green",
+      "title_en": "Daines Visits Stillwater Mine: “Thanks to President Trump, Montana Mining is Back” - Senator Steve Daines (.gov)",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Sibanye-Stillwater welcomes preliminary determination on Russian palladium imports into the US - Mining Weekly",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSVBsay1WZUR1MG8zMnpjdTN0dWx0T2FPTjhCeVNzQVJRdTBNNV9MUWNNVWZhLUlOMFJfOE5ORHhsZnduVDE2b2RReEJRcndlM3RGTDlTN3lHMHJaNW5ncHdob1hmWXNySjZxNFFneE90dnd6RXBGVWZHSE5tdzU1bEoxSVo4Vjg0LVpuT3RCMTEwS3lYVWJfWFJ1RFZCTFdzUmpVWUZITFZoRU14MUlCemJtYkVkeFlpZUhlRW52bjB3dFJWR1BhQUp1UkU5U04zaGhJSlFGTG9BUQ?oc=5",
+      "source": "Mining Weekly",
+      "published_utc": "2026-02-13T08:00:00+00:00",
+      "query": "palladium sanctions OR Russia palladium antidumping",
+      "flag": "green",
+      "title_en": "Sibanye-Stillwater welcomes preliminary determination on Russian palladium imports into the US - Mining Weekly",
       "title_en_source": "passthrough"
     }
   ],

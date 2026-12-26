@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-25T20:19:47.911170+00:00",
+  "as_of_utc": "2026-12-26T07:00:27.178446+00:00",
   "source": "google_news_rss",
   "commodity": "niobium",
   "queries": [
@@ -9,7 +9,7 @@
     "Niobec niobium OR niobium Quebec",
     "Brazil ferroniobium OR ferronióbio export"
   ],
-  "item_count": 46,
+  "item_count": 47,
   "items": [
     {
       "title": "Tantalum and Niobium | Who Leads Global Imports and Exports? - Shanghai Metals Market",
@@ -112,6 +112,16 @@
       "title_en_source": "passthrough"
     },
     {
+      "title": "Sh700bn niobium deal puts Tanzania in US supply chain - The Citizen",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQanYxdzVrYi1rQ1FRSzRHcVN6RW9EcHhnZU5JdXlKSTJXMEFKSDVmUUJ0UU1XdzJHR3hxdEZZWmxKSDVSeER6Z2VseTB1dXZ4UlExYlpYX0pDNE9ySGxPa2pmcndudldSZFJRTWJJMTBjVENobXk5R3hoUnV1cGdxVEYxcUJnemlnUUkxbGFMM19wY2xRYlJxZnpGOVBBcXF0S1A3dmdTa1lHSjZmaHc?oc=5",
+      "source": "The Citizen",
+      "published_utc": "2026-06-06T07:00:00+00:00",
+      "query": "Brazil ferroniobium OR ferronióbio export",
+      "flag": "green",
+      "title_en": "Sh700bn niobium deal puts Tanzania in US supply chain - The Citizen",
+      "title_en_source": "passthrough"
+    },
+    {
       "title": "Tanzania seals strategic minerals deal - Daily News",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WUlhrQWpuZHdCc0pHaUZfMTVJc0RqWk5KRU94UmNPaHBZc0hTUkprMlNNVHFUSlIxMmVzdzR2SHlGZm16N01zR3pGN3kzdnRfdWJuWlV2OThvYnpEdHZEVVJhVzA2QmlUQTJlZW82azQ?oc=5",
       "source": "Daily News",
@@ -202,13 +212,13 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "Cavendish Lecture Series: Niobium Usage in the Steel Industry 50 Years On, and an Outlook on Future Applications - IOM3",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOeUtfbGFXekN0eDdFek10bFpZcmZXejVBbVlJaENMNUpFQzdlMFZmVzMwYjAtd3djWmtjSXI3WjE1UGhPdV9NUmRlUGFJSWhCVWItSTc4WHoyOEVaaGdvMVd4N0hTVUxlaEVhdTNIZ05HaWpJS21QdGs2dmlLbENwZXk1N2xobC1YdklaaUhUbWhqR3dtLXBJUnE3em5uaExMR3NPS0pTWFhjOGVhSThGTHUtWmJWRFdlNTQyUjdqeDQtNWo5eW9Wbi1PTms1dFpXVTNmTjJPeDdodnZHeVIxcWw5bDJGRC1YcnV3WXFVTGtWaFprUXJja0ZrT3AxUQ?oc=5",
-      "source": "IOM3",
-      "published_utc": "2025-09-25T07:00:00+00:00",
-      "query": "CBMM nióbio OR ferronióbio OR niobium",
+      "title": "Niobium Market Size - Forecast Report 2026-2035 - Research Nester",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kSjJDZEs4T25SZ3hJSkVnM1U4NmRrbXJrbk0xSVk4eDhvdGdQOFd5MVA0SmhMX1F1dWtxZ0g4SDJFYmNJZHQ2RmE2dEotYkVWYW8zbmRJTTFVVlRHM0FLLUI2aGZReUk0VUE?oc=5",
+      "source": "Research Nester",
+      "published_utc": "2025-09-15T07:00:00+00:00",
+      "query": "Brazil ferroniobium OR ferronióbio export",
       "flag": "green",
-      "title_en": "Cavendish Lecture Series: Niobium Usage in the Steel Industry 50 Years On, and an Outlook on Future Applications - IOM3",
+      "title_en": "Niobium Market Size - Forecast Report 2026-2035 - Research Nester",
       "title_en_source": "passthrough"
     },
     {
@@ -249,6 +259,16 @@
       "query": "Niobec niobium OR niobium Quebec",
       "flag": "red",
       "title_en": "Quebec mine strike shows fragility of critical minerals supply chains: Analyst - Canadian Mining Journal",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "St George appoints big gun for new Brazilian niobium mine - The West Australian",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObjhTVVNST2dwZHZWYWFWd2cyX1RHMVlYdmR4VFRJeWNDcjhhWVNzdGltdnYtSkJnQWZCYmYyUGdhblhPNXZ1S2tHZmFrUTRuOXVYM0tjZkdpY3pVaG1DdmZ2cjc2emdUT2lSX0taa29vcDh2M1BtMlFxckZaRTJtd0ZkUXptZ3dyWUk2WU1aTXFmZGhqN1dsbFZqYTRIM2pJbk80VW04YjdVRXVacEczSWF2aFDSAboBQVVfeXFMUGNybld4NWEzc3lYVjhDU05tX0VJdlpUMEtxc01XNEpiY3p2Tm5oWXRUb0ZyQ1djSm5kLWJnZjFmMkNvWXdXRnVOa2RXMlhHOU1teFNwNUpVUEhTdEF2U3hKOUtaOEJBVi05ZnVZZ0tDVGVVV0ZjMEdNMExiazFKdi1XcmlDNC10SldfS1Y3eXlfNTR6YXFCc3g3NWNTd0k0MXBfSXJGN1lkRW5KZkZNRnZPeFFONDZHNTZ3?oc=5",
+      "source": "The West Australian",
+      "published_utc": "2025-02-03T08:00:00+00:00",
+      "query": "Araxá CBMM OR nióbio",
+      "flag": "green",
+      "title_en": "St George appoints big gun for new Brazilian niobium mine - The West Australian",
       "title_en_source": "passthrough"
     },
     {
@@ -332,6 +352,16 @@
       "title_en_source": "passthrough"
     },
     {
+      "title": "Niobium set for greater uptake in high-end battery market, says Brazil's CBMM - S&P Global",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZUhPUVVrQzkydkZjNjJKRVJCQkE3bXRnYXpDc0dMdUxLM2N3SHd2Mm1uVXpFUnhiNlJ6R0FBN2Z3Y3NDWjdTeWc2U21Sal9paFF3Z21GcU14cjRlZFZiZEFPd2U0S0NodU1NX0tXZHBZbFNaQW81dndFV1lCc0p5cDhXZWVrTHctcEVya2VNaUQtOUxUOThjYmUtOHZFVldFbk5zX0dUUlNMWF94SFZKZlB0VFg2T2pQOUhmNVNVQllTc0JJYlVFQkR6OUw3ZHlnVUJBMFUwVVBmYzR3a2JwT0tmMGg?oc=5",
+      "source": "S&P Global",
+      "published_utc": "2022-12-15T08:00:00+00:00",
+      "query": "CBMM nióbio OR ferronióbio OR niobium",
+      "flag": "green",
+      "title_en": "Niobium set for greater uptake in high-end battery market, says Brazil's CBMM - S&P Global",
+      "title_en_source": "passthrough"
+    },
+    {
       "title": "Ferro-niobium in Turkey Trade - The Observatory of Economic Complexity",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Odkd3YWJGaE11cFppNTM3bDFDZVFPTnR3Yzl4b1pqbnN0VVQ0eUotTFI2Nml4OHQyc3NfODQ5ZzUxYkN4R0hqOV8wS1JBa2pFbEJBd2dLMWg5UUhRa25nNDR0ZEhKUXV2YW9XbWV4ZHl6OWJ6QnY3d0hKYmNQZw?oc=5",
       "source": "The Observatory of Economic Complexity",
@@ -379,36 +409,6 @@
       "query": "Araxá CBMM OR nióbio",
       "flag": "green",
       "title_en": "The niobium controversy - Revista Pesquisa FAPESP",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Boston Metal to trial molten oxide electrolysis on CBMM ore - International Mining",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ2lLT1NJVXdmV2VpRnRKTThfRmdmVWlPSDQ3OEVZWjB5d01JRVJSVWcwTmgxUmlCb095dzBZTnRqRnZGb2tVS2wzZ25DNWtfZUtrWUhOS0pzeGFuRWpoVUtxdmNTZTF4aG1fT1oxdENhYW1mY2RoaThzbDFYbmtodUp1MHY1YW1Ea3UxX0dCNk1JRTZJOHpRZg?oc=5",
-      "source": "International Mining",
-      "published_utc": "2020-05-04T07:00:00+00:00",
-      "query": "Araxá CBMM OR nióbio",
-      "flag": "green",
-      "title_en": "Boston Metal to trial molten oxide electrolysis on CBMM ore - International Mining",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "At a Glance: Niobium powerhouse CBMM - BNamericas",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01RGYwSE5TOElGb1hxRXNKNVo1THhZbkx6bWt3UFY2eUhWWkpwWHU1Y1ZmbGtIaHFmVVJxb2J6eGdES3FfbmdRRkpjd3l5WERoWkdLQ3VvZzd6ZThPVEg1dGJ3alRUYXhOMkNVVFhTX0FFV0hWVUlSTVJLWlpnbkU?oc=5",
-      "source": "BNamericas",
-      "published_utc": "2019-08-30T07:00:00+00:00",
-      "query": "CBMM nióbio OR ferronióbio OR niobium",
-      "flag": "green",
-      "title_en": "At a Glance: Niobium powerhouse CBMM - BNamericas",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Former Barrick Gold chief the new owner of Iamgold’s Niobec mine in Quebec - Mining.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVzJvbTdLamF2RExoWTMxbXZRSjUxU29lenJmdjVOWmp4ak5BYUZCWEMwSU9ReTV6bmhZMFl2Z3BwbkgxTDNhMVdka25tOU9saG54cXF0SDRhTHZLemNzTkpEd0ZXSERPU1B6ckEzdy03T09Oa25Zek5pYVJrNVVNTDhjOFJoS3ZDVXFhNXlNNHB2OE1VVUhtajNCNW9vbGo2MjdxZ0ZkUU82S1ZlZFE?oc=5",
-      "source": "Mining.com",
-      "published_utc": "2019-06-13T14:20:20+00:00",
-      "query": "Niobec niobium OR niobium Quebec",
-      "flag": "green",
-      "title_en": "Former Barrick Gold chief the new owner of Iamgold’s Niobec mine in Quebec - Mining.com",
       "title_en_source": "passthrough"
     }
   ],
