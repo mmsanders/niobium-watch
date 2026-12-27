@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-26T19:13:12.188954+00:00",
+  "as_of_utc": "2026-12-27T06:53:31.715211+00:00",
   "source": "google_news_rss",
   "commodity": "helium",
   "queries": [
@@ -17,10 +17,20 @@
       "title": "Plan for helium production hub in Oman welcomed - Oman Observer",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUEwxamROeld4Y1o1VFI5TUdyUEhPcmM3QnhMT2xoM2JpUFBFaHZ4UEpYdjdUcTJTTmRRNnB6alpoM190SEZGRzZyRE1lSmdqTDVMN1N5eXZBM1h6QXlUNEM2alJzbnhhMGkxQ09CZW4taFkxZllWaDVhdXdMSmgyVWlLNk91em1iSnFMRURHSnJwMlYybkhydHg3N2V5NjM5cXfSAVpBVV95cUxQT0hITjExTHJ2eEdwaTVxTnZmcW5Lb2VMMVdQZkVSazRtUTJwb1hJNU0ybHRNV0tDSGl2a1ZDVWJWMDFLTFczS0hMeFRLeGNqNUhRRmxpWUpDWnc?oc=5",
       "source": "Oman Observer",
-      "published_utc": "2026-12-26T17:00:18+00:00",
+      "published_utc": "2026-12-26T20:24:43+00:00",
       "query": "Qatar helium OR QatarEnergy helium",
       "flag": "green",
       "title_en": "Plan for helium production hub in Oman welcomed - Oman Observer",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Adding This Industry to My Watchlist - ETF Trends",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLOGpBaFNNWFlyWWE3Yk0xeUFLdDgxQ2xNTi1LQi1TNnJLVVNTblo3NXg3aVRtcjc2MWU1eXo2YXFMc09aYkJadzVkQUdBcnkxWjMzRzBIdmh2TEJTNW5ma1VaT3ljUdIBa0FVX3lxTE9rcDVkeHVGbHlMRXRIWG1KMWUxa1BnQUtrZW1CUnpCUEVRVjZWeHEtOEt0OVhWUkRLYWxZRGZYaUlfaFZpNHBkamVfUlFoM1VXck8wNkxia0E5TW1WNFVkcXhRV2hvWkQ3STdV?oc=5",
+      "source": "ETF Trends",
+      "published_utc": "2026-12-13T12:00:26+00:00",
+      "query": "Shute Creek helium OR LaBarge helium",
+      "flag": "green",
+      "title_en": "Adding This Industry to My Watchlist - ETF Trends",
       "title_en_source": "passthrough"
     },
     {
@@ -51,16 +61,6 @@
       "query": "BLM helium OR Cliffside helium",
       "flag": "green",
       "title_en": "BLM Launches Map Identifying Helium Concentrations on Public Lands - Bureau of Land Management (.gov)",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Helium shortage sparks warning from US industry leader - NewsNation",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGUnkxNlBELVRtTEtQalNlVTUzMmVScXRzdktLOWZ3U2NPU2JpRE1JWlpLWlpiNlJ1blRBZU5iUzRWTGJYbHJsZkxPRnYzQ0w1ZFUySmJaazJnN1VCYzZ1cmVYOXdkZ1VhZ3pqeWYtZDdPeFY3WllQWtIBfkFVX3lxTE42SzRkbWFOenZKem56dm1KR1czNGlyNzd0dW1XdFU1NmJnQ08yY0lTVUluSW10eHFkdGwxbTRFTXpIa3I1TzFqN1QzSGY3bHJ3SlZFV2kydjNab0VsZjlNZGtNN09rbjNKWnBQbEowcHlBTXZIRTZGZGJWNjRRdw?oc=5",
-      "source": "NewsNation",
-      "published_utc": "2026-10-27T07:00:00+00:00",
-      "query": "MRI helium shortage",
-      "flag": "red",
-      "title_en": "Helium shortage sparks warning from US industry leader - NewsNation",
       "title_en_source": "passthrough"
     },
     {
@@ -244,16 +244,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "How the Iran war could disrupt helium supply for auto semiconductor production - Automotive News",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xLWZNUzJueFZIZ2RjSVpuYkdvSzRPckJ6UTcxVTlqMkFQYmRKQ2FCUjBYV0xnQ0x2NUZnVHdabjFMZXhjblBRWnpYXzhmbzBtMkJ2WFFNcjF0MVc2a1B2cmJUd2lRRmQya0d0ZzUtc2Q0NXVWOGpaYQ?oc=5",
-      "source": "Automotive News",
-      "published_utc": "2026-04-17T07:00:00+00:00",
-      "query": "Shute Creek helium OR LaBarge helium",
-      "flag": "green",
-      "title_en": "How the Iran war could disrupt helium supply for auto semiconductor production - Automotive News",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "Helium Shortage Threatens AI Chips Amid Iran War Disruption - MarketWise",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLTVlVkFlUG1BUWhmeUdCZmV3N1M1MVh4Ylp1WHVoNFVnZGtzMHVBSnA5UVJ5YU5rX0tLZ1RpMVNWTjFFWDNSdDROUVRKOWRTejZnYm1yR1lFMG82ZEZtN3JIWmRVN1pwUlU4UWlWNXlHcFRNMVJFYlRBRlNra2gyZzhJX1E0VUxDUGc?oc=5",
       "source": "MarketWise",
@@ -411,6 +401,16 @@
       "query": "MRI helium shortage",
       "flag": "green",
       "title_en": "MRI providers keep eye on rising helium prices amid war in Iran - Fierce Biotech",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Iran war halts Qatar helium output, threatening global tech supply chains - AP News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnQ4RTlUNUxyMmJwZUNQVXRPam9SMjc4cF9kRmx3RFJqaEV0c3kya0ZDVlF5SUJXQkQydVJLLThORHlnQW9rbV82Q2FMMjFNV01IZnZscTg3RW9RRTNsQ2hjdUlMSjYyTjk3R19BRFZmdXhXRXNhc21QSFZfN1R5R0g3Z1AxclJXRXQ4RGo5eDBxU1o5WVlKeXFQd2VMVEFuclVTUVRB?oc=5",
+      "source": "AP News",
+      "published_utc": "2026-03-21T05:04:17+00:00",
+      "query": "helium Ras Laffan",
+      "flag": "red",
+      "title_en": "Iran war halts Qatar helium output, threatening global tech supply chains - AP News",
       "title_en_source": "passthrough"
     }
   ],

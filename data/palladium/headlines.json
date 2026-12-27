@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-26T19:13:12.188954+00:00",
+  "as_of_utc": "2026-12-27T06:53:31.715211+00:00",
   "source": "google_news_rss",
   "commodity": "palladium",
   "queries": [
@@ -11,7 +11,7 @@
     "palladium sanctions OR Russia palladium antidumping",
     "Zimplats palladium OR South Africa load shedding PGM"
   ],
-  "item_count": 65,
+  "item_count": 66,
   "items": [
     {
       "title": "Update On Impala Platinum: Continue To Scale-Down Buy (OTCMKTS:IMPUY) - Seeking Alpha",
@@ -71,6 +71,16 @@
       "query": "Impala Platinum PGM OR Impala palladium",
       "flag": "green",
       "title_en": "PGM outlook rosy despite some pricing volatility, says Implats CEO - thenational.co.za",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "South Africa's newest platinum projects turn to gold and chrome - MiningMX",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWklDZkJCb3RtekpFZlJCNTdpUGJKejFaZ2lLVDdKQjN0VF9PUE5nY0UwTmMtd1VfSllVU3JQVHY0bzA5LXBvYTZvdVhOaFJsZ1VBXzRwSjh2VnlFbXF6ZEhaZHloOUowTTBQcnFQMURkVGQ2OHRhWk5xZmZfWGtycTVNVnlaTWlwbHoxYUxNRDU?oc=5",
+      "source": "MiningMX",
+      "published_utc": "2026-10-26T07:00:00+00:00",
+      "query": "Impala Platinum PGM OR Impala palladium",
+      "flag": "green",
+      "title_en": "South Africa's newest platinum projects turn to gold and chrome - MiningMX",
       "title_en_source": "passthrough"
     },
     {
@@ -401,16 +411,6 @@
       "query": "Norilsk Nickel palladium OR Nornickel palladium",
       "flag": "green",
       "title_en": "Nornickel bets on AI to find palladium uses - MiningMX",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Russia's Nornickel sees new palladium demand from China’s fibreglass sector - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORFJlTk5TUzRvbTlJVUlqS21nOHY3eVZIbTR6Z1RoNEc0TkZTU2E5X2phRGtHZjVaelM1WW9hMWpEdlBULWNrb2xMbGRvMU5wYWx2S0ZxaW5Rek9vTmpuMWFNckdvNm00Q0cwSEJzazdJa1NaT0U3OUEySDRhNnFwekhJOGFzMTBHeUQxbVMtZ0dLREJMcERhUG5GQ0Q0cG1lX2pVN1hBek9NTFpweGZVSW9hLXZUdTJ2dlZxVXpzalE?oc=5",
-      "source": "Reuters",
-      "published_utc": "2026-03-23T07:00:00+00:00",
-      "query": "Norilsk Nickel palladium OR Nornickel palladium",
-      "flag": "green",
-      "title_en": "Russia's Nornickel sees new palladium demand from China’s fibreglass sector - Reuters",
       "title_en_source": "passthrough"
     }
   ],

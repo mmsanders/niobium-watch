@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-26T19:13:12.188954+00:00",
+  "as_of_utc": "2026-12-27T06:53:31.715211+00:00",
   "source": "google_news_rss",
   "commodity": "niobium",
   "queries": [
@@ -42,13 +42,13 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "NiobiumX Mining Outlines the Principal Exploration Target at Its Shipshaw Niobium Property, Quebec - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdDl2UkczLVVvREF4SHJpd3NWa3llV3k5MlRoZ0VfZzRObnhPbTloLWc1NWpnUktSX1Y3a1h4b05yLW9vcld1cGxCa3o3d0xxV09yUWd1UWJOS1gyNy1aelBTNGNDNExEd2U0MUIwbDk2Ny1xUDVjSDZwVW56Mk10N2NyNHNROHU1TGRud1Jia0FYeXBIdnVEZDZXU2ZGa1dLSXNORUxuVXJmcFVIdW02NUo5ZjBleVU?oc=5",
-      "source": "Yahoo Finance",
+      "title": "NiobiumX Mining Outlines the Principal Exploration Target at Its Shipshaw Niobium Property, Quebec - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOZDlyMHZ0RXhyYkRPZkVRWklCOWFRZHFERnFBaHlIYWJaMFpOWkVhb1pwcnExSk1kaUF4N1hxRmF4dk44LW5wdXJINzZjd1pqdVZvdmw4eUhmR2hOdlhrRGVZakFucVc1TkY0OGZuUGd0T1l6Q2RJdDU4QzBqUnEydGxYRE5najRNbGtVVjZIb3RrY0hWVHlnRnVKUHN4VkhzRUNzTzQ5MTJLNV9FUWZiblJKTnpkRzZsMklVVGtyd1MzQnllQ05jV2sxV2ladnpQZEtmbVJlQjg1UnVQR0Z0cjhRZHliS3J3MmgwVFExR0F3MmNDa0FoQk9IdjRBN2RKcjBtTkRpTmJGemVqRExzZTJsUDJiQQ?oc=5",
+      "source": "The Globe and Mail",
       "published_utc": "2026-10-20T07:00:00+00:00",
       "query": "Niobec niobium OR niobium Quebec",
       "flag": "green",
-      "title_en": "NiobiumX Mining Outlines the Principal Exploration Target at Its Shipshaw Niobium Property, Quebec - Yahoo Finance",
+      "title_en": "NiobiumX Mining Outlines the Principal Exploration Target at Its Shipshaw Niobium Property, Quebec - The Globe and Mail",
       "title_en_source": "passthrough"
     },
     {
