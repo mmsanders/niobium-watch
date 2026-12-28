@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-28T07:48:43.676013+00:00",
+  "as_of_utc": "2026-12-28T23:59:53.171893+00:00",
   "source": "google_news_rss",
   "commodity": "palladium",
   "queries": [
@@ -11,7 +11,7 @@
     "palladium sanctions OR Russia palladium antidumping",
     "Zimplats palladium OR South Africa load shedding PGM"
   ],
-  "item_count": 68,
+  "item_count": 67,
   "items": [
     {
       "title": "Update On Impala Platinum: Continue To Scale-Down Buy (OTCMKTS:IMPUY) - Seeking Alpha",
@@ -41,16 +41,6 @@
       "query": "Norilsk Nickel palladium OR Nornickel palladium",
       "flag": "green",
       "title_en": "Nornickel sees global palladium market swinging to slight deficit this year - Mining.com",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Russia's Nornickel sees 2026 global palladium deficit of 0.1 million ounces - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdXJ4Qm1SNDVIWmNVbTlfRE5CLWFMVjBXVktMVWFRMjNZOFFsdU9yYnV5aERVOHlSdi1yNmVIY3A1ODFUTFl0ZnNHVDVCNHREQTFSWS1vX3dEQ3UzUUxFbE9KcjZScmlPdDF5LWRuS2F0QWZVUXllUFBRX184a29ITkx5bmRuZ191M1VYeExGMHN1YktYakZJOVlxMDZSR0c5cDFUanVsREFwWV92eFNEYUx4Y01Id3JjNmxrbFNDeXFNel9QLWNCWmJvek12emhXSUdpVE9LSzdsZ2doeFE?oc=5",
-      "source": "TradingView",
-      "published_utc": "2026-12-14T08:00:00+00:00",
-      "query": "palladium supply OR palladium shortage",
-      "flag": "green",
-      "title_en": "Russia's Nornickel sees 2026 global palladium deficit of 0.1 million ounces - TradingView",
       "title_en_source": "passthrough"
     },
     {
@@ -311,6 +301,16 @@
       "query": "palladium supply OR palladium shortage",
       "flag": "green",
       "title_en": "Platinum’s Changing Investment Story: Deficits, Geopolitics and New Sources of Demand - Medium",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "PGM Deficit Set to Widen as AI Data Center Demand Exceeds Forecasts - Crux Investor",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ2ZhTjc4NWRiWVM5YklYUFFyQkc4QXF0anFSWm1ZRjVxWW1aYlpidi1yeXBUQ085OUwxM2Y4dXBzWkpxZWxSbXZUeFU3NXh2X05wX0V2SkIyc1RIVUZ4d3pjbGg1dzBHSTZnSmoxTWx2YjNmVndUM0RTS3dXT3hDNVVmeVRUbkZjZE5mZVVSbHNiQmo5TTBxMTFvdjBRR3RvVHBTVw?oc=5",
+      "source": "Crux Investor",
+      "published_utc": "2026-08-07T07:00:00+00:00",
+      "query": "palladium supply OR palladium shortage",
+      "flag": "green",
+      "title_en": "PGM Deficit Set to Widen as AI Data Center Demand Exceeds Forecasts - Crux Investor",
       "title_en_source": "passthrough"
     },
     {

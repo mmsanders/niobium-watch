@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-28T07:48:43.676013+00:00",
+  "as_of_utc": "2026-12-28T23:59:53.171893+00:00",
   "source": "google_news_rss",
   "commodity": "helium",
   "queries": [
@@ -11,26 +11,16 @@
     "MRI helium shortage",
     "Shute Creek helium OR LaBarge helium"
   ],
-  "item_count": 71,
+  "item_count": 70,
   "items": [
     {
-      "title": "The Quantum Industry’s Scouring the Moon for Helium-3 - The Daily Upside",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbUdwM3N2dkgwc1JfZ3VIZ1ZVSnVYRXFZVExoMDVjU3k3YnJ6TENqM2pjOUFnNUVQbXZEQnVkRkFKUFRPQXVSVE5ncHl0d0RnaDhTcWVoWk5VSXZxT21HdkxCRmJWeVphNG1TSmpLNVdTMzNSMlRZT1F3RFozMGxrT3dLRWpGSTl5cmFfaUQwai0zRHpDanBPMVUzcw?oc=5",
-      "source": "The Daily Upside",
+      "title": "The Quantum Industry’s Scouring the Moon for Helium-3 - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPX2swUFJQbnFFTE02RXEwck03dUxxU2lBWDdoX0ZJOHBfZXN0M1F4UDJ5bnpYd0pMQnpDZ2duc2RudnZJVVliTllRdk1hU1Y0UGlrSmNscDZNNmVLQ0hTSFRxUmN3MFk5SlFXMlVEWE5kRjhhZWU1REZhVlFUVWhFMVppemVGQ2t0Z0xlUTI4Z3Vha1ZyaXI3bzdn?oc=5",
+      "source": "Yahoo Finance",
       "published_utc": "2026-12-28T05:01:00+00:00",
       "query": "Qatar helium OR QatarEnergy helium",
       "flag": "green",
-      "title_en": "The Quantum Industry’s Scouring the Moon for Helium-3 - The Daily Upside",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Adding This Industry to My Watchlist - ETF Trends",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLOGpBaFNNWFlyWWE3Yk0xeUFLdDgxQ2xNTi1LQi1TNnJLVVNTblo3NXg3aVRtcjc2MWU1eXo2YXFMc09aYkJadzVkQUdBcnkxWjMzRzBIdmh2TEJTNW5ma1VaT3ljUdIBa0FVX3lxTE9rcDVkeHVGbHlMRXRIWG1KMWUxa1BnQUtrZW1CUnpCUEVRVjZWeHEtOEt0OVhWUkRLYWxZRGZYaUlfaFZpNHBkamVfUlFoM1VXck8wNkxia0E5TW1WNFVkcXhRV2hvWkQ3STdV?oc=5",
-      "source": "ETF Trends",
-      "published_utc": "2026-12-13T12:00:26+00:00",
-      "query": "Shute Creek helium OR LaBarge helium",
-      "flag": "green",
-      "title_en": "Adding This Industry to My Watchlist - ETF Trends",
+      "title_en": "The Quantum Industry’s Scouring the Moon for Helium-3 - Yahoo Finance",
       "title_en_source": "passthrough"
     },
     {
@@ -74,6 +64,16 @@
       "title_en_source": "passthrough"
     },
     {
+      "title": "Helium shortage sparks warning from US industry leader - NewsNation",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGUnkxNlBELVRtTEtQalNlVTUzMmVScXRzdktLOWZ3U2NPU2JpRE1JWlpLWlpiNlJ1blRBZU5iUzRWTGJYbHJsZkxPRnYzQ0w1ZFUySmJaazJnN1VCYzZ1cmVYOXdkZ1VhZ3pqeWYtZDdPeFY3WllQWtIBfkFVX3lxTE42SzRkbWFOenZKem56dm1KR1czNGlyNzd0dW1XdFU1NmJnQ08yY0lTVUluSW10eHFkdGwxbTRFTXpIa3I1TzFqN1QzSGY3bHJ3SlZFV2kydjNab0VsZjlNZGtNN09rbjNKWnBQbEowcHlBTXZIRTZGZGJWNjRRdw?oc=5",
+      "source": "NewsNation",
+      "published_utc": "2026-10-27T07:00:00+00:00",
+      "query": "MRI helium shortage",
+      "flag": "red",
+      "title_en": "Helium shortage sparks warning from US industry leader - NewsNation",
+      "title_en_source": "passthrough"
+    },
+    {
       "title": "Helium is back on the U.S. list of 'critical materials' - Marketplace.org",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNVJzdEhZNEt1U2s2WGJfOHNFTFdwMUlJNjdKRkZONzhWZVR0QUh1bFJTRHBvalZteUpGS2RUc2k3OTFoWjZySklabzB4enZkclRnYTk2anVmZnRLaUtMNGlHazA0MUgxaHg0aVJWaXRxbkpyMlUyUWh2RVVZM3h1X0hlOENLV1VyQ3M1YVZlS2NIclpRcmhSeWQ3SWI?oc=5",
       "source": "Marketplace.org",
@@ -104,16 +104,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "US Helium Market Remains Supply-Constrained Amid Qatar Disruption and Rising Demand - ChemAnalyst",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeEhnZ2xBZFFLcWxGM1k0Sm9pMW82RjMycU9LUHVjYnZ6RkRRcDUxOGhzSFBXT1dmQTVZMGI2di13ZEVVRkdGVDZmdEtDMFJ6d1RIak1sdGtHVUJMQVhHcjZtcTRRcGdCOFdCNUF4OEUwMmRhVlBONUlEdWRDUzd1NVJhc2NudmV5aEloUS1DZFZyTFBJNENud0tIRGhEOTZDWkJIU2NxeGw1MGpnSU5pMzEtMA?oc=5",
-      "source": "ChemAnalyst",
-      "published_utc": "2026-09-30T07:00:00+00:00",
-      "query": "helium plant outage OR helium force majeure",
-      "flag": "green",
-      "title_en": "US Helium Market Remains Supply-Constrained Amid Qatar Disruption and Rising Demand - ChemAnalyst",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "While SpaceX returns Falcon 9, Russia prepares \"Amur\": Gazprom begins work on ultra-pure LNG - www1.ru",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUEhEM1BqcG5DQW9YVVJpSkdoQkJya2JZZmNFbjgyb2VfelVPdlVxTXJjT2tYaHNldkczc1ZkTjV4NU9tc0owZjByd1J5TTJhMmpJeWtKeGk1MHdnNW9TLWVudGxwVS1xcUZkTzlYdE9Cdzc3dDJaYXd4T0MyTHpYV2phMlF3NzNaeTRveWxCR3ZTZG96X3FwbzcyV1A2Skwta1lDUDgtLVFNSFNWQ3VqS1Y5Q3hwaDJqOUpOLXdaTkJLN0x0ellSdF80VHVyTTlXSzdFYVFiODUtUdIB3wFBVV95cUxOaHlvTXoySGFNUUMzc1BKTHRBUTJDd2EwdDBadEpUdDk5TWlieXFxZkJTbWhvNUE4bXRIRW83a1h2NzNMbnVkalJBZ3lMTVlsWE55YXRfMGdTUnFKblp0T19JU2o0REZsZmRMUVBIZFlURWRrb3NkMmg4ZXFYSnVKVlVxZ2c4Sl94NkxsbnVmV2NRdm5jLTFZREtIMXVkZ1VnaDFsYldtUEQ4ZHhUcTYzWFUxQXBsUzJDR25fNHVMb2ZtLUZZZVBoWVRoaVlhVGdxLXEwS05hRGlQQjJwUjc0?oc=5",
       "source": "www1.ru",
@@ -134,6 +124,16 @@
       "title_en_source": "passthrough"
     },
     {
+      "title": "Helium shortage concerns East Texas businesses, medical facilities - KLTV.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVjk0b3FhWjBqbVVMZjRMcWhqMGhNeU9CWFdZakNQVEJFZ0VXb0p3dHhYQnhnQU9MU3VkMzJXTFRlb0RKa25ETnV6bmJDa2ZUWm1NR0hJenZjdGU4cFRuNnhoLWVGRWtIQVRIS1RFeURHWW4zOEMwblVnT05CeUNPTWs0LVNmQ0d2MGdrNW96ZHI4NnhDY1hqTHRld25oc0nSAbMBQVVfeXFMTkJ2RjhscWo2bzU2ZXNaX1FfSFF4eUV5QjZsUjlPNGJrYkI3U2tSWGpTYXN5aUo2b3JfeDh6S1kwNHVIU3pHZTE1QmJJSDJnMmZUb2VrU2JFWEpubTFQa09nWDQ5NjRhSlJmRGhSbGhhSVpZUF8weFJBd0JOT3N2ZkpqMThidEpEUUpFd1dFa1pNV1Rla3VsUEVvYmQ4QVBLN2gzRzBMYmJXTEozYkJQM3c0ckU?oc=5",
+      "source": "KLTV.com",
+      "published_utc": "2026-07-24T07:00:00+00:00",
+      "query": "MRI helium shortage",
+      "flag": "red",
+      "title_en": "Helium shortage concerns East Texas businesses, medical facilities - KLTV.com",
+      "title_en_source": "passthrough"
+    },
+    {
       "title": "Qatar Helium Shock Keeps Asia's Chip Supply Under Pressure - Environment+Energy Leader",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeGVhblpkNGJBWnJTVko5NG1PTTBwbnFJOXJTbmxsZUd5bTRsa1E0czBGc1NxTjZMclAtTFdCWUxuRTZYdnBoTktOY3ppNlFWTjE5aDFwNWFzU19RWlRBTDYtOU45ZGtTY2RZUDJyTVBWd2tJZVYwS1o5RFZGdWZJVV9GSXdMeVJQNEFiQWEybkF6WDFMLXlBU3d3MW9CREEzVDNGNkZyTzNkVzRBenNZbUxB?oc=5",
       "source": "Environment+Energy Leader",
@@ -151,6 +151,26 @@
       "query": "MRI helium shortage",
       "flag": "red",
       "title_en": "Helium shortage threatens MRI services at Indian hospital - gasworld",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Helium shortage likely to affect MRI scans at Wenlock Hospital in Mangaluru - Deccan Herald",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdnZseDU0eUJyb3o4aVdCMWpXZEJ0VWY3WTBKeXpyXzJIcThhNC0yUmZXQnduRGp4d21BTURWcy1xbDdGbmc2WUMxVXZPdzVWa1NMdVFDUTJvZF96Ri1oZXVPaXVlOXhrTEVBUzZjbld2dkU5Wm0zMlJQbDMxZkRjakhBbDluQm5LREFWdlFFd3JMellnX09ybVdFWkdCRVg2SGtWaXlKMVdrMUdrV280bW0wN2Q5TlFlVHlLb1d1ektKSWNhTHMzRlJ4Rmx0T1EzUkNyWg?oc=5",
+      "source": "Deccan Herald",
+      "published_utc": "2026-07-18T07:00:00+00:00",
+      "query": "MRI helium shortage",
+      "flag": "red",
+      "title_en": "Helium shortage likely to affect MRI scans at Wenlock Hospital in Mangaluru - Deccan Herald",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Helium shortage due to West Asia crisis to affect MRI service at Wenlock Hospital - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQ2hKdUNjaDNBVmVaMHpxNG41ZWFFV05yVkdtMENkcWZfMmJCMjE1NDcwOXZwOFRwSkFyclV0WVUxRkxhcDZ0NmVjejI3SjZ1dklQYkhHRnlCMmFXaVJpd1VoZF9vV1NpdmJwTVB2cTZfS090Y3FJVHNVeFN1SEk1eDRoOEhpT1Q5Tl9QRzEtdkFzLVpTeEJOQWNYbjJabS1ta1hwWXBvZXVZaG16c0tPZ2JwR3V3TmctanJhQ0ZTVkZmTU5XNDZSSzBKVU9kSmtwa2FlV0xWREtQUHFMVGdfLTRhWFlQNHlGc1YtVlVfWdIB9AFBVV95cUxOR3NSeEFxMlJJeEFhSkZTUnMzM2d0b3RrRXh3MFJGVUZCbnpBT3FqWVRmenNCek4xck1rbC1ENzdxUWhidDlnOExoX2VWVG1pQzBUcFBnT2JiVlVaWUlfSHRyNnh1M3dSY1BBZ3c0QnR0SHB0QlR2SXE4ZGs0Q0FUTG0wcmJtSHdvaUM5S3dHNWVheS1aNEh1bU93TUNqUk93a3NSeEYzaHJhOE5YUFdLWG1jcVN1RjF6M2tsQkswVzdzTmxsbnd5bUpqTXMxN0JNRGJiR0owMURXcHpmaWRNOU82ZVNCX1BhV3BGaXVBcmFiNU1r?oc=5",
+      "source": "The Times of India",
+      "published_utc": "2026-07-18T07:00:00+00:00",
+      "query": "MRI helium shortage",
+      "flag": "red",
+      "title_en": "Helium shortage due to West Asia crisis to affect MRI service at Wenlock Hospital - The Times of India",
       "title_en_source": "passthrough"
     },
     {
@@ -201,16 +221,6 @@
       "query": "helium Ras Laffan",
       "flag": "red",
       "title_en": "Qatari helium shortages - International Union of Marine Insurance",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Could the Iran Conflict Disrupt MRI Services? - Medscape",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOb2lEV08zVXc1RXFhMngzRER3SWo0d19FXzRXTGVWY19Ka3hSZGk5bUMybTFxdGpwZ2FHOFF0RDhUd1dQcnRCZkViTEJud09vdUtfVTBKakhlb29NMWxHaVlWM09YQnQ1WFdvZi1BQmVvZG92N1BQVW1VY0xhSnN1QUxQNVJEMEJWZHI4LW85ekNWUEd0?oc=5",
-      "source": "Medscape",
-      "published_utc": "2026-06-09T07:00:00+00:00",
-      "query": "MRI helium shortage",
-      "flag": "green",
-      "title_en": "Could the Iran Conflict Disrupt MRI Services? - Medscape",
       "title_en_source": "passthrough"
     },
     {
@@ -314,16 +324,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "The world is running out of helium — again : Short Wave - NPR",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ZbHlmQVRvV0tQWExOVnpEdmFBUnFwMWlTZldZanZFSXhrTllJcXZ2cWhDbTFaZmdvMFhqRVpJWTdqbEV6bS15RFdrQXlab1c1b0czaUpMVW5zUU1QbnA5OFFJdFdMOW5GU3k5N2hFSXFNTTlBZ0tNeg?oc=5",
-      "source": "NPR",
-      "published_utc": "2026-04-06T07:00:00+00:00",
-      "query": "MRI helium shortage",
-      "flag": "green",
-      "title_en": "The world is running out of helium — again : Short Wave - NPR",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "America Has a Helium Problem - Newsweek",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QOTMzN0JCRjZ5ZWswcENPblFGNEY1bUxfVjc0eEZOTHdBbDFwQU0wMWRtNEJiY1hxWHk0OG1tclM5WkZWSWlfWHF2My0xYl9TY281R3Vrdzdwb3ZMdEFlRkk1VzNMVWVfNklKZWN2bw?oc=5",
       "source": "Newsweek",
@@ -374,23 +374,13 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "With Iran war, Wyoming’s helium value rises - WyomingNews.com",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObXFVNldSZ21WbnB1aXpvYjNlZHVDU3NZZnljamduYWxtTmdfRlRXeHhGSVF0NXh6YmJYV1RORlJ5bkhXRUV6cURScktyR0hmMGtiU3hPcUJIWUUzZW1mOXJESjExcGlieFh4SVB1ank3Q0VtZ19JSHV6al9pMk93WnBCdzRjSm81bk9SYlZ1UU5mMjNraUQ5bWxCQ3RNenRhZ1FoZllWby03UFN3c2VyMXJsc2tLOU1aU2NjcVFHN015aFY5OENZamRucFU1R3dSRGc?oc=5",
-      "source": "WyomingNews.com",
+      "title": "With Iran War, Wyoming’s helium value rises - Bridger Valley Pioneer",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcUg0Q2JTUU40RnlwLXRlM3I0OU1pVTlIeFhQd0REYllmTWw4SldMY19CY25oZzVNYjMwQzJMSHhiaEpnVFF6ajNuTTNmMERnTnFtckVaYUdyVXF3ZmtDUFZVVmlUZGY4NnJYeVN2NXRLVHg4Y3U4alJ2OGtyRXByaXFkNVRjZkZURW1MWDlxaDlQZ3JxTmRQVA?oc=5",
+      "source": "Bridger Valley Pioneer",
       "published_utc": "2026-03-26T07:00:00+00:00",
       "query": "Shute Creek helium OR LaBarge helium",
       "flag": "green",
-      "title_en": "With Iran war, Wyoming’s helium value rises - WyomingNews.com",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Helium supply crunch puts MRI services at risk amid Qatar disruptions - Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRWYxSGR1UjdRcnctaHVsMnptYWYyaFB5MWFQRmtQY1N0M0x5LVVaeTZKWkZMVGdSeXhVdGxJZjlFQjN3OFcxek5VZ05HNGpHa2dCNW5hUjVtUFBRWGJrbGY0ZTJGNnd3VzRRLW5ZN2NKSk1nZjNMOXFhSkh2OXM2SkhMRG1aRGRoMWpQMThQaHJHbVAxamdOOS10d0J5SGVqYTNFZXBLaHY?oc=5",
-      "source": "Euronews.com",
-      "published_utc": "2026-03-25T07:00:00+00:00",
-      "query": "MRI helium shortage",
-      "flag": "green",
-      "title_en": "Helium supply crunch puts MRI services at risk amid Qatar disruptions - Euronews.com",
+      "title_en": "With Iran War, Wyoming’s helium value rises - Bridger Valley Pioneer",
       "title_en_source": "passthrough"
     },
     {
@@ -411,6 +401,16 @@
       "query": "MRI helium shortage",
       "flag": "green",
       "title_en": "MRI providers keep eye on rising helium prices amid war in Iran - Fierce Biotech",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Iran war halts Qatar helium output, threatening global tech supply chains - AP News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnQ4RTlUNUxyMmJwZUNQVXRPam9SMjc4cF9kRmx3RFJqaEV0c3kya0ZDVlF5SUJXQkQydVJLLThORHlnQW9rbV82Q2FMMjFNV01IZnZscTg3RW9RRTNsQ2hjdUlMSjYyTjk3R19BRFZmdXhXRXNhc21QSFZfN1R5R0g3Z1AxclJXRXQ4RGo5eDBxU1o5WVlKeXFQd2VMVEFuclVTUVRB?oc=5",
+      "source": "AP News",
+      "published_utc": "2026-03-21T05:04:17+00:00",
+      "query": "helium Ras Laffan",
+      "flag": "red",
+      "title_en": "Iran war halts Qatar helium output, threatening global tech supply chains - AP News",
       "title_en_source": "passthrough"
     }
   ],
