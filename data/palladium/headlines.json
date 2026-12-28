@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-27T19:18:23.755839+00:00",
+  "as_of_utc": "2026-12-28T07:48:43.676013+00:00",
   "source": "google_news_rss",
   "commodity": "palladium",
   "queries": [
@@ -11,7 +11,7 @@
     "palladium sanctions OR Russia palladium antidumping",
     "Zimplats palladium OR South Africa load shedding PGM"
   ],
-  "item_count": 67,
+  "item_count": 68,
   "items": [
     {
       "title": "Update On Impala Platinum: Continue To Scale-Down Buy (OTCMKTS:IMPUY) - Seeking Alpha",
@@ -34,16 +34,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "Russia's Nornickel sees 2026 global palladium deficit of 0.1 million ounces - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdXJ4Qm1SNDVIWmNVbTlfRE5CLWFMVjBXVktMVWFRMjNZOFFsdU9yYnV5aERVOHlSdi1yNmVIY3A1ODFUTFl0ZnNHVDVCNHREQTFSWS1vX3dEQ3UzUUxFbE9KcjZScmlPdDF5LWRuS2F0QWZVUXllUFBRX184a29ITkx5bmRuZ191M1VYeExGMHN1YktYakZJOVlxMDZSR0c5cDFUanVsREFwWV92eFNEYUx4Y01Id3JjNmxrbFNDeXFNel9QLWNCWmJvek12emhXSUdpVE9LSzdsZ2doeFE?oc=5",
-      "source": "TradingView",
-      "published_utc": "2026-12-14T10:00:27+00:00",
-      "query": "palladium supply OR palladium shortage",
-      "flag": "green",
-      "title_en": "Russia's Nornickel sees 2026 global palladium deficit of 0.1 million ounces - TradingView",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "Nornickel sees global palladium market swinging to slight deficit this year - Mining.com",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLUd0X2FmX2ZSaFBZbkVIRXNoRGxjdl9MQjhodkJ1UTI3VGtPT2ZnWjZMeFVUY2s5Z2p5dTVfRm9WYnltZjBqdFFxQ2M4ZXRFTU51U0c2ZUJMUm5GT2dmcXhLT21oTS1xVTE3TVdvRUxvTF9zT0dROVZxLVVHX1ZiUS14R2dFZ3N6QmNJWC1XMUM1a0tjNzc0Ums1ZTNwcWdWU21ydDhR?oc=5",
       "source": "Mining.com",
@@ -54,13 +44,13 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "U.S. imports from Russia were up 59% in October, with uranium and palladium leading the way - https://theins.press/en",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FMkFTYUZtTlZQZmUxbFVnZzItVUF3V0x2Y01TTnRGeFpYeWlMcC1wSWZKQWlxQldieHRwZGlJdUZWU053SU5jbHc3VQ?oc=5",
-      "source": "https://theins.press/en",
-      "published_utc": "2026-12-09T08:00:00+00:00",
-      "query": "palladium sanctions OR Russia palladium antidumping",
+      "title": "Russia's Nornickel sees 2026 global palladium deficit of 0.1 million ounces - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdXJ4Qm1SNDVIWmNVbTlfRE5CLWFMVjBXVktMVWFRMjNZOFFsdU9yYnV5aERVOHlSdi1yNmVIY3A1ODFUTFl0ZnNHVDVCNHREQTFSWS1vX3dEQ3UzUUxFbE9KcjZScmlPdDF5LWRuS2F0QWZVUXllUFBRX184a29ITkx5bmRuZ191M1VYeExGMHN1YktYakZJOVlxMDZSR0c5cDFUanVsREFwWV92eFNEYUx4Y01Id3JjNmxrbFNDeXFNel9QLWNCWmJvek12emhXSUdpVE9LSzdsZ2doeFE?oc=5",
+      "source": "TradingView",
+      "published_utc": "2026-12-14T08:00:00+00:00",
+      "query": "palladium supply OR palladium shortage",
       "flag": "green",
-      "title_en": "U.S. imports from Russia were up 59% in October, with uranium and palladium leading the way - https://theins.press/en",
+      "title_en": "Russia's Nornickel sees 2026 global palladium deficit of 0.1 million ounces - TradingView",
       "title_en_source": "passthrough"
     },
     {
@@ -321,6 +311,16 @@
       "query": "palladium supply OR palladium shortage",
       "flag": "green",
       "title_en": "Platinum’s Changing Investment Story: Deficits, Geopolitics and New Sources of Demand - Medium",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Strong rand PGM pricing lifts Implats' full-year refined output, sales - Mining Weekly",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQnVLZ1JHbXlyeDNUQl94dGNjbHhOaGVPSXpVc2Z1LVNHUDFQTGZKNGtWTEppYlZZWmRUdElHNFVtRHBEaFBwX0MyNkYwNGVrb3FrdGVaNVlDbThoOENzMlZ0clRjUmdRMlFrd0FWOUh5elQ5VWRRYnNKQjZ3S2hyRFI0Uy1CZXdCcVJOa0RGODlqdW52bk9qNkpkcDJ3OFVtMGQzd1c2UkdBU3BERjVrcFFXMjlRVWc?oc=5",
+      "source": "Mining Weekly",
+      "published_utc": "2026-07-31T07:00:00+00:00",
+      "query": "Zimplats palladium OR South Africa load shedding PGM",
+      "flag": "green",
+      "title_en": "Strong rand PGM pricing lifts Implats' full-year refined output, sales - Mining Weekly",
       "title_en_source": "passthrough"
     },
     {

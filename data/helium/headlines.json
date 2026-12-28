@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-27T19:18:23.755839+00:00",
+  "as_of_utc": "2026-12-28T07:48:43.676013+00:00",
   "source": "google_news_rss",
   "commodity": "helium",
   "queries": [
@@ -11,16 +11,16 @@
     "MRI helium shortage",
     "Shute Creek helium OR LaBarge helium"
   ],
-  "item_count": 70,
+  "item_count": 71,
   "items": [
     {
-      "title": "Gemini Helium vs Claude Opus 5.6: $1.50 vs $4 Input - shattered.io",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONGdHcmd0ZFFBdDg2X0NJN2hhRDRvWXlnV0JxNy1WaXlHWFhrZHBHSDhFa3hLVFdrekM3bGU4Ynh2bXl4UllVQ3BEZ2FwendmRVA2NGI3ZjlyVW1ieVJWQmE3VG5EYnVtRjdNeVc3amdjNjdkSC1GNlc1a0Z2OFJJUzV1SQ?oc=5",
-      "source": "shattered.io",
-      "published_utc": "2026-12-27T12:23:50+00:00",
+      "title": "The Quantum Industry’s Scouring the Moon for Helium-3 - The Daily Upside",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbUdwM3N2dkgwc1JfZ3VIZ1ZVSnVYRXFZVExoMDVjU3k3YnJ6TENqM2pjOUFnNUVQbXZEQnVkRkFKUFRPQXVSVE5ncHl0d0RnaDhTcWVoWk5VSXZxT21HdkxCRmJWeVphNG1TSmpLNVdTMzNSMlRZT1F3RFozMGxrT3dLRWpGSTl5cmFfaUQwai0zRHpDanBPMVUzcw?oc=5",
+      "source": "The Daily Upside",
+      "published_utc": "2026-12-28T05:01:00+00:00",
       "query": "Qatar helium OR QatarEnergy helium",
       "flag": "green",
-      "title_en": "Gemini Helium vs Claude Opus 5.6: $1.50 vs $4 Input - shattered.io",
+      "title_en": "The Quantum Industry’s Scouring the Moon for Helium-3 - The Daily Upside",
       "title_en_source": "passthrough"
     },
     {
@@ -51,6 +51,16 @@
       "query": "Qatar helium OR QatarEnergy helium",
       "flag": "green",
       "title_en": "LNG shipment growth raises hopes of Qatar helium recovery - gasworld",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Global helium shortage raises concerns for MRI services - Pulse+IT News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ1RpMnlUMW9fUzl3amp4ckw2U1NnN3JENTRDQWZQd01ZQVBtRHFJM3Z4OXBscEd2YWlMa2p6Tmh2U29SeThaMWltdlhFRlk5RnJoc0taRndQZjNZcVdnMTZQdzJVRVpaOWV5amF0YWhtbmFQeFBSeTc2LUtlNHpfMjgtOTZzcjNVMnlUUGJLY1ZMYWRCVmRCRWg2RGJaYmMxM21kWTQyWTFLWjQ?oc=5",
+      "source": "Pulse+IT News",
+      "published_utc": "2026-11-10T08:00:00+00:00",
+      "query": "MRI helium shortage",
+      "flag": "red",
+      "title_en": "Global helium shortage raises concerns for MRI services - Pulse+IT News",
       "title_en_source": "passthrough"
     },
     {
@@ -274,13 +284,13 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "Helium Crisis Tightens Grip On Global Chip Supply Chain - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVXpBbXhETXZqWk5OYWw4RVJkZi1MYXBrWHVqWDFzNWZqQU00Q3B3VTBuVGlUcWM4SHp0ZG82VVNCc0UxemduaDYyZjR3S2E3NGFrb1BQbUstaFZ3OXJqek5TYXRLYkJEOGJ2Zm1MRUxpRUg1MHExdkN6MkVJbVFpajA1TG1RbXdRWGtDckVfX0NJajRPN2psekV5cWd1djNkOFdQUXNhN0prWXk5QktuQw?oc=5",
-      "source": "Forbes",
-      "published_utc": "2026-04-07T07:00:00+00:00",
-      "query": "helium Ras Laffan",
+      "title": "Top 5 issues for helium startups in Middle East crisis - gasworld",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUUJwWEVmODNCczlCb1NUUi02YUQteXBpNTdab3JnYVRkcHZER25iMVdyVTlLaFl5MC1qOEptV0M0RllySHRiQjlsLXRxYWJCb1VuR1lkTEJhREdCZVZmLS1sa0VmMXI0MnFuMkV0NzU4XzQ0Z1dhTW15eTZKNlJVeXRJby1CUi11SWNtYlI0NElINVg2QjhBa3FGZWJnM0d5dWIwZQ?oc=5",
+      "source": "gasworld",
+      "published_utc": "2026-04-14T07:00:00+00:00",
+      "query": "helium plant outage OR helium force majeure",
       "flag": "green",
-      "title_en": "Helium Crisis Tightens Grip On Global Chip Supply Chain - Forbes",
+      "title_en": "Top 5 issues for helium startups in Middle East crisis - gasworld",
       "title_en_source": "passthrough"
     },
     {
@@ -401,16 +411,6 @@
       "query": "MRI helium shortage",
       "flag": "green",
       "title_en": "MRI providers keep eye on rising helium prices amid war in Iran - Fierce Biotech",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Iran war halts Qatar helium output, threatening global tech supply chains - AP News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnQ4RTlUNUxyMmJwZUNQVXRPam9SMjc4cF9kRmx3RFJqaEV0c3kya0ZDVlF5SUJXQkQydVJLLThORHlnQW9rbV82Q2FMMjFNV01IZnZscTg3RW9RRTNsQ2hjdUlMSjYyTjk3R19BRFZmdXhXRXNhc21QSFZfN1R5R0g3Z1AxclJXRXQ4RGo5eDBxU1o5WVlKeXFQd2VMVEFuclVTUVRB?oc=5",
-      "source": "AP News",
-      "published_utc": "2026-03-21T05:04:17+00:00",
-      "query": "helium Ras Laffan",
-      "flag": "red",
-      "title_en": "Iran war halts Qatar helium output, threatening global tech supply chains - AP News",
       "title_en_source": "passthrough"
     }
   ],
