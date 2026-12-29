@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-28T23:59:53.171893+00:00",
+  "as_of_utc": "2026-12-29T07:55:03.232453+00:00",
   "source": "google_news_rss",
   "commodity": "palladium",
   "queries": [
@@ -11,7 +11,7 @@
     "palladium sanctions OR Russia palladium antidumping",
     "Zimplats palladium OR South Africa load shedding PGM"
   ],
-  "item_count": 67,
+  "item_count": 68,
   "items": [
     {
       "title": "Update On Impala Platinum: Continue To Scale-Down Buy (OTCMKTS:IMPUY) - Seeking Alpha",
@@ -61,6 +61,16 @@
       "query": "Norilsk Nickel palladium OR Nornickel palladium",
       "flag": "green",
       "title_en": "Russian oligarch Potanin fights ex-wife's multibillion-pound UK divorce claim - Reuters",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Sibanye cuts US output forecast after five-week strike - Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZDFJSFBuV1kyZWNobmFnNmM4NkRUSzJEaFBQNlpqODI0cXc4UXZYQnRVRjVVdjRiTG5fLUF6cFJ3aGRoQnhmc3NkdEhnOFJTX3lxNWlYSkxsWHVQMFY5WTRjdDJXRnlmMWhzcjRqOGpoWTN0V0hVRmVmX3k0dzFYbmxPbkY?oc=5",
+      "source": "Mining.com",
+      "published_utc": "2026-11-05T08:00:00+00:00",
+      "query": "Sibanye Stillwater palladium OR East Boulder",
+      "flag": "red",
+      "title_en": "Sibanye cuts US output forecast after five-week strike - Mining.com",
       "title_en_source": "passthrough"
     },
     {
@@ -254,16 +264,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "Strike to begin at Sibanye-Stillwater’s US operations - Mining.com",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZDZMMXdkZG8zUjluOGJGUjEyRFB1NDVWcEwwNC0tZ1NxRzhiSmFQaHM1cGt1V1FDLWpQZzBOZGV1akgtbHc5cUtJeU5LMFlYdGozejJ0akpMRXlCQkpVSmV5ZTNmUDY3cTc2a2VFNnBzRVYyOGgtZXV0eWl1SFZvNWpB?oc=5",
-      "source": "Mining.com",
-      "published_utc": "2026-09-02T07:00:00+00:00",
-      "query": "Sibanye Stillwater palladium OR East Boulder",
-      "flag": "red",
-      "title_en": "Strike to begin at Sibanye-Stillwater’s US operations - Mining.com",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "Sibanye-Stillwater warns US mine may close if workers oppose plan - MiningMX",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLVVXY2JfM0pnR2ZmelZTcm5QeGxjaTk0VlA4OF83QlJmNW1oTlVQMEg0WURzbXcyS0VPOEF2MlVSWWhNZ2g5cVR3SHI4OFhkVjRaSjN3LWtLWl94Znc4Mmw0VTZXbUFIX01ZUm5wSHdJTUdMckZ3dy1VQVNLMjlWMWtiYUV2UWdaR2xZcm0wZFR0RVJQMEJsY2VSbGhjQS1uRk16U05BZEdvTzFH?oc=5",
       "source": "MiningMX",
@@ -271,6 +271,16 @@
       "query": "Sibanye Stillwater palladium OR East Boulder",
       "flag": "green",
       "title_en": "Sibanye-Stillwater warns US mine may close if workers oppose plan - MiningMX",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Sibanye-Stillwater receives strike notice for sections of its US PGM operations - Mining Weekly",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPempJN1N2TWdBYUNJT3pKUGJFQmJZVjRuYVB3QWVkYW9KeXlIaU5BWTdqeFhhcXNqWHdjRFNKaVU5dzBWcnBfY3BCSVVLRVVYcW1uQ1cyekUwRWMxZzFjelJ2SHRiTG80aHoyM3ZDbTRvZkFWZG5MZUFaa1JfOGRHeGZCTmZORGI1UkMyUFZpYW9EdjBReUhjZHUyb2hqQkdqUzRhQ01NbTh5NVNodU1ZWGJhSTRoazQtVlp3VGwzMzVzOU9XVHc?oc=5",
+      "source": "Mining Weekly",
+      "published_utc": "2026-09-02T07:00:00+00:00",
+      "query": "Sibanye Stillwater palladium OR East Boulder",
+      "flag": "red",
+      "title_en": "Sibanye-Stillwater receives strike notice for sections of its US PGM operations - Mining Weekly",
       "title_en_source": "passthrough"
     },
     {
@@ -291,6 +301,16 @@
       "query": "palladium supply OR palladium shortage",
       "flag": "yellow",
       "title_en": "Palladium Has Quietly Surged 90% and Russia Tariffs Could Push It Further - Startup Fortune",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Platinum’s 28.7% Premium Restores Palladium’s Cost Edge, Widening PGM Valuations - Crux Investor",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb3FnaE1oaVdzbWFzRF9JYXBlUzFrcFI3cU5LTFZNcDRka3ZCN2tUOHhNOWpiNzZ2b215U20tSTA1Zng4WFF1RE5uQW90WnozMHkycGd6eS1VblIzV1RHeG5VRkktcjdVV2dMWTRhV05UYWYtRjE4aUprMXcxQzNjV1E0ZmVfemstdmp6VzhpaEJrUHNYdkdodzZ4X2thdUpGZWMzTnNmZk9PbUpxbm9qdA?oc=5",
+      "source": "Crux Investor",
+      "published_utc": "2026-08-13T07:00:00+00:00",
+      "query": "palladium supply OR palladium shortage",
+      "flag": "green",
+      "title_en": "Platinum’s 28.7% Premium Restores Palladium’s Cost Edge, Widening PGM Valuations - Crux Investor",
       "title_en_source": "passthrough"
     },
     {
@@ -391,26 +411,6 @@
       "query": "palladium sanctions OR Russia palladium antidumping",
       "flag": "yellow",
       "title_en": "US moves closer to prohibitive tariffs on Russian palladium - Reuters",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "US moves closer to prohibitive tariffs on Russian palladium - Mining.com",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZmZkWHdrX3QwRkstTEF0TjJCOTlLbTVHMGtoS25yZ1lBUzNiZTAxV2hMVnIwQU80MEJxanc0aFMzODB3R05jZG1nTEVsb29SNjBBYWxDR0I3Q0ZiWGRJS29tSjljWWxZNmRTSTg1YWtGRFJiRFlhZmUxcGR4N1hvWnlVZ0NmVXF4RkQzd0sxako?oc=5",
-      "source": "Mining.com",
-      "published_utc": "2026-05-21T07:00:00+00:00",
-      "query": "palladium sanctions OR Russia palladium antidumping",
-      "flag": "yellow",
-      "title_en": "US moves closer to prohibitive tariffs on Russian palladium - Mining.com",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Fed Policy Dissent & Russian Palladium Tariffs Reprice Platinum Group Metals Beyond the Automotive Cycle - Crux Investor",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNUkyekJpSElSMWtvNUR4WHM2YkJkY2RKV0RkVldUNzJQYThhcHpwTlJVUmQ4ZHExNGFiZ3lxQ2FjVUxlcTlDbGthQ0NoR3pvbHE2LXhEemxEZjNxYjUzSFlrOTB6aThEcVBscnBEazc0ZE1HQkhIdGdHRHJQRTZMdk95U2JtdE1zcXFJZ05MVk1mek1LTTNjc2pDVTFqTy1aSlRwVXZabjN0M1ZLM0FSZE9RbjBaYmpPR1FmTTNIcmZzcU5jR2NTMzltcW5YZmdlbThB?oc=5",
-      "source": "Crux Investor",
-      "published_utc": "2026-05-07T07:00:00+00:00",
-      "query": "palladium supply OR palladium shortage",
-      "flag": "yellow",
-      "title_en": "Fed Policy Dissent & Russian Palladium Tariffs Reprice Platinum Group Metals Beyond the Automotive Cycle - Crux Investor",
       "title_en_source": "passthrough"
     }
   ],
