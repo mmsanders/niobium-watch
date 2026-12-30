@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-30T07:40:30.904224+00:00",
+  "as_of_utc": "2026-12-30T20:58:39.390244+00:00",
   "source": "google_news_rss",
   "commodity": "palladium",
   "queries": [
@@ -11,7 +11,7 @@
     "palladium sanctions OR Russia palladium antidumping",
     "Zimplats palladium OR South Africa load shedding PGM"
   ],
-  "item_count": 67,
+  "item_count": 69,
   "items": [
     {
       "title": "Update On Impala Platinum: Continue To Scale-Down Buy (OTCMKTS:IMPUY) - Seeking Alpha",
@@ -61,6 +61,16 @@
       "query": "palladium supply OR palladium shortage",
       "flag": "green",
       "title_en": "Russia's Nornickel sees 2026 global palladium deficit of 0.1 million ounces - TradingView",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "China’s palladium imports from Russia fall 70% in September as prices halve - IntelliNews",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMVVUSkF3WTVOQTZLV1REb0VlNHRkdllBQ0hUSTlNRnJyd3NwV19lRDJrNUlKd2FjZHdPMGRzOVZVWHVPak9hM0VvZkpKQlQ1V1VCYmJYTS1pM191OUdlejFEa3p5LUZwcHZ3Z1lnd0dtanFUZ0Z1Z1ZhRXpRdk9TQkNWZjZubXkzbFdnV0ctMEl1R2RQcmdYUVUwNGNUZWRvdTVEM0owLU1XQk1sZVE?oc=5",
+      "source": "IntelliNews",
+      "published_utc": "2026-12-06T04:22:23+00:00",
+      "query": "Norilsk Nickel palladium OR Nornickel palladium",
+      "flag": "green",
+      "title_en": "China’s palladium imports from Russia fall 70% in September as prices halve - IntelliNews",
       "title_en_source": "passthrough"
     },
     {
@@ -331,16 +341,6 @@
       "query": "Norilsk Nickel palladium OR Nornickel palladium",
       "flag": "green",
       "title_en": "Experts raise concerns as Russia shifts palladium refining closer to Finland - Yle",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "All of Nornickel’s palladium to be processed on the Kola Peninsula - The Barents Observer",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSXF0b1Y4MXRkaWEwQWMwelBUb0VPbFp3MGppVGNaTnEzNzkwWDVEZVJhQTVVWjRVZXpIdFltSER5V2NWSWg2LUxDRVNxWDE2WTFSZ2dEZVR5ZklRUUI0aGNHV0hQNnJJdWh1Q0lPN3U2bXFkT1pXQ3R0WUN6M2c3ZGcwRkxwVFpzRUVoOTBWOTZiLXZUb3hxREZEeHd2akgzVFAzZFBpX0pJV0VnOXNqR0lR?oc=5",
-      "source": "The Barents Observer",
-      "published_utc": "2026-07-16T07:00:00+00:00",
-      "query": "Norilsk Nickel palladium OR Nornickel palladium",
-      "flag": "green",
-      "title_en": "All of Nornickel’s palladium to be processed on the Kola Peninsula - The Barents Observer",
       "title_en_source": "passthrough"
     },
     {
