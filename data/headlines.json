@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-29T21:39:30.242441+00:00",
+  "as_of_utc": "2026-12-30T07:40:30.904224+00:00",
   "source": "google_news_rss",
   "commodity": "niobium",
   "queries": [
@@ -9,18 +9,8 @@
     "Niobec niobium OR niobium Quebec",
     "Brazil ferroniobium OR ferronióbio export"
   ],
-  "item_count": 47,
+  "item_count": 40,
   "items": [
-    {
-      "title": "Tantalum and Niobium | Who Leads Global Imports and Exports? - Shanghai Metals Market",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdzdVbFRWaFhKVHIwbGpaVXNncUUzUG5fZ1lFT2VZRS1ybldJTjNZX0JWOEY0d1NfX2FPZ3VXWWlHVzYwMWFYbnlqRkRxd1pGcG9ndWNxWjJjNGxxakR3M0luSVREQlNlTThKN1BDaFR6bWIwWUJhaUJLdEZNTGF0Y1laaEtYWjFyTDJmRUVqQkxVSUNjLVBfdnNHT3ZieG82b1dqWE5jaVBQbVFMcEphREhGSC0zSDYwSTFNUmY3TG1WblZpc1p6TEp2cV8?oc=5",
-      "source": "Shanghai Metals Market",
-      "published_utc": "2026-12-08T15:25:00+00:00",
-      "query": "Brazil ferroniobium OR ferronióbio export",
-      "flag": "green",
-      "title_en": "Tantalum and Niobium | Who Leads Global Imports and Exports? - Shanghai Metals Market",
-      "title_en_source": "passthrough"
-    },
     {
       "title": "NiobiumX Mining Inc. (OTCQB: NIOXF): Niobium Is Behind US - GlobeNewswire",
       "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNdVN2TTBQSkRxUjl5TFV0alItTmtTWjgtODR2MkZKVWx4bHZ3bDlpYTB0cjZwWmJEOWJfX2ZxV0k0aVA0T1g1UzFJbmg3RHdxZ1B2RjNDVHF0NnA0RWdlZm5yYmpkeGtldGNtVy15bE5QUEdtbjd4YjVLX3IzRTc1VHlrdzc0V2tETmloN0JFMmRHSEpKQ0F0WGV3UEItM2FSd3ZwNkJYVzJIYlhFSXhidk9PTy1NUDZsS3ppQ0JJRG9DNHJ0QmcydGV5SFYxNDBXSG9rVklVcGkyVWZ3NEl4X0ZXWHQ2SFFrb1ZKQmJabVlLUV92OXF1MVBRVEE4ZlFoSC10YlV2RzNyeWFqQmstOXMteGlRQQ?oc=5",
@@ -49,16 +39,6 @@
       "query": "Niobec niobium OR niobium Quebec",
       "flag": "green",
       "title_en": "NiobiumX Mining Outlines the Principal Exploration Target at Its Shipshaw Niobium Property, Quebec - The Globe and Mail",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "A Victory for Pro-American Candidate Bolsonaro Gives Washington an Opening to Leverage China’s Dependence on Brazil and Recalibrate the Global Balance of Power - Мілітарний",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ZclM0V2xJYUZVUTVUa3Y3dU1uNktrUlJfS3I5NXdTRVFBMmphdVU1Umg1NEdVYlp5QXV2UHNFSVF0Qng5cUxFbGhTdDl5bThPNkJMV1B2VF9OMmlMQVZCYjY2R2FTSzk1SDhLOVFZQ2hObGVFQmZvVWdqTm0?oc=5",
-      "source": "Мілітарний",
-      "published_utc": "2026-10-07T07:00:00+00:00",
-      "query": "Brazil ferroniobium OR ferronióbio export",
-      "flag": "green",
-      "title_en": "A Victory for Pro-American Candidate Bolsonaro Gives Washington an Opening to Leverage China’s Dependence on Brazil and Recalibrate the Global Balance of Power - Мілітарний",
       "title_en_source": "passthrough"
     },
     {
@@ -92,16 +72,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "NIOB Adds to Critical Minerals Portfolio - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMFphX21OWWktRWZHaFhDZ0R1WmFJaTBqTTV6MUxPcUNhRm1lM3RUZ0hrUzVfWlFhbnFSWEtFODNCMWhmYV9OTlRtanlCVHFaMlJabFE4SUdPcjNwNk0wU2x3dnV3SXdWYTU3V29zUmcyUHZJUHJiSHhpRkxGVktjNzJMRHBQamY0WjhNbWhJQ216T3hkSWk0M2FlMnpvRjVuTmtZcHQ5SGF2UEdiVzF5TWxMQ3J3NkxMNjM5Q2dtRktjSGhm?oc=5",
-      "source": "The Globe and Mail",
-      "published_utc": "2026-07-08T07:00:00+00:00",
-      "query": "Niobec niobium OR niobium Quebec",
-      "flag": "green",
-      "title_en": "NIOB Adds to Critical Minerals Portfolio - The Globe and Mail",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "SGQ produces separate high grade niobium AND rare earth concentrates in first flotation testwork - Next Investors",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQczJON05BR3h4aXBLT2pnWGVzMF95NXhEdVE4QlpGc0NRV2VWdHcxSnZjSTYxc1lyY2ZSNGNCQ0VmcHhxLWlPamx5QVRoeVp4anJacUduN1d5WnlnV05xVlYzakJmNW5wWHFKdzNzclc1TU9ienh4QWs2VVdOUG8ybXgwTlY2NjBkZE1fT2ZNdnBHblh6VnIxeTVmSUZKNzJ5Q0Q5TWRsT3JBUVhUcTVucVFlT3ZWa3RCeVZRS2pnN2Zkd1RTLVNsMlNfTlJHYVhn?oc=5",
       "source": "Next Investors",
@@ -109,26 +79,6 @@
       "query": "CMOC Catalão nióbio OR niobium",
       "flag": "green",
       "title_en": "SGQ produces separate high grade niobium AND rare earth concentrates in first flotation testwork - Next Investors",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Sh700bn niobium deal puts Tanzania in US supply chain - The Citizen",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQanYxdzVrYi1rQ1FRSzRHcVN6RW9EcHhnZU5JdXlKSTJXMEFKSDVmUUJ0UU1XdzJHR3hxdEZZWmxKSDVSeER6Z2VseTB1dXZ4UlExYlpYX0pDNE9ySGxPa2pmcndudldSZFJRTWJJMTBjVENobXk5R3hoUnV1cGdxVEYxcUJnemlnUUkxbGFMM19wY2xRYlJxZnpGOVBBcXF0S1A3dmdTa1lHSjZmaHc?oc=5",
-      "source": "The Citizen",
-      "published_utc": "2026-06-06T07:00:00+00:00",
-      "query": "Brazil ferroniobium OR ferronióbio export",
-      "flag": "green",
-      "title_en": "Sh700bn niobium deal puts Tanzania in US supply chain - The Citizen",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Tanzania seals strategic minerals deal - Daily News",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WUlhrQWpuZHdCc0pHaUZfMTVJc0RqWk5KRU94UmNPaHBZc0hTUkprMlNNVHFUSlIxMmVzdzR2SHlGZm16N01zR3pGN3kzdnRfdWJuWlV2OThvYnpEdHZEVVJhVzA2QmlUQTJlZW82azQ?oc=5",
-      "source": "Daily News",
-      "published_utc": "2026-03-25T07:00:00+00:00",
-      "query": "Brazil ferroniobium OR ferronióbio export",
-      "flag": "green",
-      "title_en": "Tanzania seals strategic minerals deal - Daily News",
       "title_en_source": "passthrough"
     },
     {
@@ -202,16 +152,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "Niobium Market Size - Forecast Report 2026-2035 - Research Nester",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kSjJDZEs4T25SZ3hJSkVnM1U4NmRrbXJrbk0xSVk4eDhvdGdQOFd5MVA0SmhMX1F1dWtxZ0g4SDJFYmNJZHQ2RmE2dEotYkVWYW8zbmRJTTFVVlRHM0FLLUI2aGZReUk0VUE?oc=5",
-      "source": "Research Nester",
-      "published_utc": "2025-09-15T07:00:00+00:00",
-      "query": "Brazil ferroniobium OR ferronióbio export",
-      "flag": "green",
-      "title_en": "Niobium Market Size - Forecast Report 2026-2035 - Research Nester",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "Sojitz’s Niobium Business: Ensuring Stable Supply of an Essential Additive in High-Strength Steel Manufacturing - 双日株式会社",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sMTBRNGFtb0hoYW1LaDYtTzdkSkgtMllCYjFqbnBzVk5VMFhYT2VLamV0OHJkT210WkttMVZrQklJUjJBNmhlMFB0SzBTSEdJbURkUktSeGRGWGtLN2pTVnV1NVdrOHJQQlJ1N3d6dk5TSjda?oc=5",
       "source": "双日株式会社",
@@ -222,16 +162,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "Research centers and companies in Brazil finding new applications for niobium - Revista Pesquisa FAPESP",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSkpJZGZuUEE3aDlMakNMdEM5NVJaaWpTZzhlNVNsTVRyXzBEekdTOFY0TlBMeU9aVzdobkN6dFhNQ1RSWm9DbE9DYnJSMU1XSDZWZzRUWl9tR2FWT2tST1BHQUtYeE9LekRJZnVkYy1mU1FmTHp1YkVWck9ydjJWOVE5blRoX2VEOUg5M3pLUVpTSVN3MFpaYThOWE1YV2c5QUVXRnN0NUp4UG9VVHVNY0tNc1FyUQ?oc=5",
-      "source": "Revista Pesquisa FAPESP",
-      "published_utc": "2025-08-26T00:20:55+00:00",
-      "query": "Araxá CBMM OR nióbio",
-      "flag": "green",
-      "title_en": "Research centers and companies in Brazil finding new applications for niobium - Revista Pesquisa FAPESP",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "China's CMOC eyes more M&A opportunities in Africa, South America - Reuters",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeXhLWnNLS1lTMk5ISkJSUXdqaVBsMEdMX1kyVjFxYnVlYXBzaWdFLUpFNVh5UWFLVEVGZWFxc2o3WFVFWHNVSEtzNm0wMGIydmxsWnBDdVpISzE0MU9Id3JMcjAyRHB5LWtkemJvTE40U1lnQi1OdnVKd2dERTEtR3NxOVlLN0dHX1VaTmFEaE05OFQ0d3hrT2ZzNmFQSmRXeXZOYWFoVUV6ZTBaeUR4bFZwaXdFZw?oc=5",
       "source": "Reuters",
@@ -239,16 +169,6 @@
       "query": "CMOC Catalão nióbio OR niobium",
       "flag": "green",
       "title_en": "China's CMOC eyes more M&A opportunities in Africa, South America - Reuters",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Niobium: poor recyclability and high dependence on Brazilian supply - PricePedia",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUWJTTDRrSEd5QVg1X3paV0I4Y1B2TTU0NUNyYVBqeUVrak9hNXQtOHFtNk81aFo1T0R1bWN1ckIzSmZvY0tVZktKa2ZTUXhsRlhZWEN0aHJjNm1OMjZEczEwMERlSE5iV1l1cFRuVGNCTDJwV21xNi1ZbkxvV1NONGFPNGNXWTJkOUJrM1I1LW1YNzFKNktMWUQ4cXcxQ1M5ZVpXeVEzdHRGc2ZOcnk0NUc5ZjFETjNvTDZuSk9OaWdfQQ?oc=5",
-      "source": "PricePedia",
-      "published_utc": "2025-08-04T07:00:00+00:00",
-      "query": "Brazil ferroniobium OR ferronióbio export",
-      "flag": "green",
-      "title_en": "Niobium: poor recyclability and high dependence on Brazilian supply - PricePedia",
       "title_en_source": "passthrough"
     },
     {
@@ -299,6 +219,16 @@
       "query": "CBMM nióbio OR ferronióbio OR niobium",
       "flag": "green",
       "title_en": "CBMM opens niobium anode production facility in Brazil - Mining Technology",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "CBMM, Echion open world’s largest niobium anode production plant in Brazil - Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQkNXNVV3R052WU5zWHFGcC1TdlhNd0hqeFVtTGh6S05YZ2M2eHhudUxXMWkxc053SUFROTU0YlRtd21VU09LR21EeTMtTG5sQW9LVW93MWNWYmZLa00yUWZkcTI5N2dMcWRxY3pTNkZNWXJXb2poZ01GbFlTb19RRlhTNkZyVkk1Y3A4dEtpOVNaRkktX3BlM3JEU2k?oc=5",
+      "source": "Mining.com",
+      "published_utc": "2024-11-18T08:00:00+00:00",
+      "query": "Araxá CBMM OR nióbio",
+      "flag": "green",
+      "title_en": "CBMM, Echion open world’s largest niobium anode production plant in Brazil - Mining.com",
       "title_en_source": "passthrough"
     },
     {
@@ -362,16 +292,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "Ferro-niobium in Turkey Trade - The Observatory of Economic Complexity",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Odkd3YWJGaE11cFppNTM3bDFDZVFPTnR3Yzl4b1pqbnN0VVQ0eUotTFI2Nml4OHQyc3NfODQ5ZzUxYkN4R0hqOV8wS1JBa2pFbEJBd2dLMWg5UUhRa25nNDR0ZEhKUXV2YW9XbWV4ZHl6OWJ6QnY3d0hKYmNQZw?oc=5",
-      "source": "The Observatory of Economic Complexity",
-      "published_utc": "2022-10-19T19:07:49+00:00",
-      "query": "Brazil ferroniobium OR ferronióbio export",
-      "flag": "green",
-      "title_en": "Ferro-niobium in Turkey Trade - The Observatory of Economic Complexity",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "Magris acquisition of Niobec Niobium Mine - Torys LLP",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tc0d2YnNPZDF0N2Vta2ZSSEZ3cm5icDFYZE1VRU1vRnlEWmZSbi1iMDBBMGtZZXJkcmZDNGdoM1BNeXlGY1ZlOFB3UV9tNmc4UEdtV1hBNEtqMmVEVFdrLVZGRDR2Ykt4NmoxSmhlNTNBSm9uUklTNHc1Zw?oc=5",
       "source": "Torys LLP",
@@ -410,8 +330,90 @@
       "flag": "green",
       "title_en": "The niobium controversy - Revista Pesquisa FAPESP",
       "title_en_source": "passthrough"
+    },
+    {
+      "title": "Boston Metal to trial molten oxide electrolysis on CBMM ore - International Mining",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ2lLT1NJVXdmV2VpRnRKTThfRmdmVWlPSDQ3OEVZWjB5d01JRVJSVWcwTmgxUmlCb095dzBZTnRqRnZGb2tVS2wzZ25DNWtfZUtrWUhOS0pzeGFuRWpoVUtxdmNTZTF4aG1fT1oxdENhYW1mY2RoaThzbDFYbmtodUp1MHY1YW1Ea3UxX0dCNk1JRTZJOHpRZg?oc=5",
+      "source": "International Mining",
+      "published_utc": "2020-05-04T07:00:00+00:00",
+      "query": "Araxá CBMM OR nióbio",
+      "flag": "green",
+      "title_en": "Boston Metal to trial molten oxide electrolysis on CBMM ore - International Mining",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "At a Glance: Niobium powerhouse CBMM - BNamericas",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01RGYwSE5TOElGb1hxRXNKNVo1THhZbkx6bWt3UFY2eUhWWkpwWHU1Y1ZmbGtIaHFmVVJxb2J6eGdES3FfbmdRRkpjd3l5WERoWkdLQ3VvZzd6ZThPVEg1dGJ3alRUYXhOMkNVVFhTX0FFV0hWVUlSTVJLWlpnbkU?oc=5",
+      "source": "BNamericas",
+      "published_utc": "2019-08-30T07:00:00+00:00",
+      "query": "Araxá CBMM OR nióbio",
+      "flag": "green",
+      "title_en": "At a Glance: Niobium powerhouse CBMM - BNamericas",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "The complex journey to a simple solution - CIM Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcnd5ZjlIS0JfLWZub3B2U1FuUjVHWGl1N2JBc3NSTWdCcjJjYmYtcHhFVXBUWGtLZ0p5STgwdnRwTl9Rb2t0Q2RVaV9DQUhWYzdRa0FtN2g3aVR4UDR5VXZYdUZ2dE8yVkluTFZxU0s3WGl4b1NWZE5wSHJUdVhrTXFRaUdIMHJ3Um00?oc=5",
+      "source": "CIM Magazine",
+      "published_utc": "2019-04-11T07:00:00+00:00",
+      "query": "Niobec niobium OR niobium Quebec",
+      "flag": "green",
+      "title_en": "The complex journey to a simple solution - CIM Magazine",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Iamgold sells Niobec mine to ex-CEO of Barrick - northernminer.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjNYS3Y0WnFVaWdVc0Nrbk9JdDhOdm9mVFBUM0htLXh1ZVRuYXp5a05BNHR4Nl9sV3lmRktrSVhKVzUxUHhoQ3d0U2RzLVpIaTJSM0xOUU9xbjV3LTZVWkJVZ1lUeHZoWHVLc1ZqZWdQYzlBcGtwQVRQSlQ5eHd4VWNUZ0tLcWRRMEc1bEFpQ2Q5a2FuMldPRXFYNmdOQ29mMGloUDJR?oc=5",
+      "source": "northernminer.com",
+      "published_utc": "2018-10-23T19:02:43+00:00",
+      "query": "Niobec niobium OR niobium Quebec",
+      "flag": "green",
+      "title_en": "Iamgold sells Niobec mine to ex-CEO of Barrick - northernminer.com",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Spotlight: Brazil acquisitions put China's C... - BNamericas",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSG5UbDd3N0l1Y3NHUDB0Q2VCa3A5RFltcXAtLXVVNk5ka29KOTJmSWFVemhJTG9TN3Q3YVFaRTRUMlhrcnlKWEdHWFY3bzRkeE41bVVPQ1VyZGFuUGZ0WDJvS2tqX0ZsVjEwb19pWlVCR2xXajlUX3ZwUUJpcXdWSWJxSk5fbUdSRy0tMEUxUTc0TVhFcWMtTnc5MHItVTJzaEVJdHROSEhQa3Q5aDdaUlNYTGJ2dHhoblVIX2N3?oc=5",
+      "source": "BNamericas",
+      "published_utc": "2017-10-12T07:00:00+00:00",
+      "query": "CMOC Catalão nióbio OR niobium",
+      "flag": "green",
+      "title_en": "Spotlight: Brazil acquisitions put China's C... - BNamericas",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Former Barrick Gold chief the new owner of Iamgold’s Niobec mine in Quebec - Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVzJvbTdLamF2RExoWTMxbXZRSjUxU29lenJmdjVOWmp4ak5BYUZCWEMwSU9ReTV6bmhZMFl2Z3BwbkgxTDNhMVdka25tOU9saG54cXF0SDRhTHZLemNzTkpEd0ZXSERPU1B6ckEzdy03T09Oa25Zek5pYVJrNVVNTDhjOFJoS3ZDVXFhNXlNNHB2OE1VVUhtajNCNW9vbGo2MjdxZ0ZkUU82S1ZlZFE?oc=5",
+      "source": "Mining.com",
+      "published_utc": "2015-01-16T08:00:00+00:00",
+      "query": "Niobec niobium OR niobium Quebec",
+      "flag": "green",
+      "title_en": "Former Barrick Gold chief the new owner of Iamgold’s Niobec mine in Quebec - Mining.com",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Niobec Niobium Mine, Quebec: Project Profile - Mining Technology",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jamI0b3VxRG04dWRDOHZQbTV0ZW9JeGxzQ2NsMGlCTkhOMGpVTWl6dzFEYUdZMmgxUW5XVC1WUXRya1VaQVF0MkJGYzNwMEVzSDBQam81Vk1aSGk4U2xOeU05UjZBdXNERFItR3IwTTZDU090NEpZUGJB?oc=5",
+      "source": "Mining Technology",
+      "published_utc": "2012-09-10T07:00:00+00:00",
+      "query": "Niobec niobium OR niobium Quebec",
+      "flag": "green",
+      "title_en": "Niobec Niobium Mine, Quebec: Project Profile - Mining Technology",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Mining company strikes deal with Oka - CBC",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQb1JqRTJXZEthdVZfcXZGdU9naXJwQWo2N3pDdzJjY0ZZclM1aEtVTDhoZkJaM1BLZWY2cksyQXljVEpJSWxFdFdPRlgxeWg5MllWdnZPTWFEUHM3SzVlS3NTRFNQQlE3c3R0Nk5kN1NlR0RjVWI3MHdBNGhOZ05hYUE4bDRKcnFZTVZneEZZVQ?oc=5",
+      "source": "CBC",
+      "published_utc": "2011-06-13T07:00:00+00:00",
+      "query": "Niobec niobium OR niobium Quebec",
+      "flag": "red",
+      "title_en": "Mining company strikes deal with Oka - CBC",
+      "title_en_source": "passthrough"
     }
   ],
-  "errors": [],
+  "errors": [
+    "Brazil ferroniobium OR ferronióbio export: HTTP Error 429: Too Many Requests"
+  ],
   "status": "ok"
 }
