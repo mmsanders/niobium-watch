@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-30T20:58:39.390244+00:00",
+  "as_of_utc": "2026-12-31T07:44:33.107848+00:00",
   "source": "google_news_rss",
   "commodity": "helium",
   "queries": [
@@ -24,6 +24,16 @@
       "title_en_source": "passthrough"
     },
     {
+      "title": "Helium: demand is rising, a shortage is near - Energynews.pro",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Sbkd1TV9KRGdBUUxoWmVMb1pacGRZb283UUFRMmZTN28wRFotUjQtREhrTUJvZElfZmhKMXBkanB2QTl6WVBsRkI1WW5GeTI0YXBxdk9Zd0pxOE1jR1BDLVdQaGM2M0JmMmJCVlNaN1J0VlE?oc=5",
+      "source": "Energynews.pro",
+      "published_utc": "2026-12-28T19:34:00+00:00",
+      "query": "Qatar helium OR QatarEnergy helium",
+      "flag": "red",
+      "title_en": "Helium: demand is rising, a shortage is near - Energynews.pro",
+      "title_en_source": "passthrough"
+    },
+    {
       "title": "The Quantum Industry’s Scouring the Moon for Helium-3 - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPX2swUFJQbnFFTE02RXEwck03dUxxU2lBWDdoX0ZJOHBfZXN0M1F4UDJ5bnpYd0pMQnpDZ2duc2RudnZJVVliTllRdk1hU1Y0UGlrSmNscDZNNmVLQ0hTSFRxUmN3MFk5SlFXMlVEWE5kRjhhZWU1REZhVlFUVWhFMVppemVGQ2t0Z0xlUTI4Z3Vha1ZyaXI3bzdn?oc=5",
       "source": "Yahoo Finance",
@@ -31,16 +41,6 @@
       "query": "Qatar helium OR QatarEnergy helium",
       "flag": "green",
       "title_en": "The Quantum Industry’s Scouring the Moon for Helium-3 - Yahoo Finance",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "The Quantum Industry’s Scouring the Moon for Helium-3 - The Daily Upside",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbUdwM3N2dkgwc1JfZ3VIZ1ZVSnVYRXFZVExoMDVjU3k3YnJ6TENqM2pjOUFnNUVQbXZEQnVkRkFKUFRPQXVSVE5ncHl0d0RnaDhTcWVoWk5VSXZxT21HdkxCRmJWeVphNG1TSmpLNVdTMzNSMlRZT1F3RFozMGxrT3dLRWpGSTl5cmFfaUQwai0zRHpDanBPMVUzcw?oc=5",
-      "source": "The Daily Upside",
-      "published_utc": "2026-12-28T05:01:00+00:00",
-      "query": "Qatar helium OR QatarEnergy helium",
-      "flag": "green",
-      "title_en": "The Quantum Industry’s Scouring the Moon for Helium-3 - The Daily Upside",
       "title_en_source": "passthrough"
     },
     {
@@ -264,16 +264,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "How the Iran war could disrupt helium supply for auto semiconductor production - Automotive News",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xLWZNUzJueFZIZ2RjSVpuYkdvSzRPckJ6UTcxVTlqMkFQYmRKQ2FCUjBYV0xnQ0x2NUZnVHdabjFMZXhjblBRWnpYXzhmbzBtMkJ2WFFNcjF0MVc2a1B2cmJUd2lRRmQya0d0ZzUtc2Q0NXVWOGpaYQ?oc=5",
-      "source": "Automotive News",
-      "published_utc": "2026-04-17T07:00:00+00:00",
-      "query": "Shute Creek helium OR LaBarge helium",
-      "flag": "green",
-      "title_en": "How the Iran war could disrupt helium supply for auto semiconductor production - Automotive News",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "Helium Shortage Threatens AI Chips Amid Iran War Disruption - MarketWise",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLTVlVkFlUG1BUWhmeUdCZmV3N1M1MVh4Ylp1WHVoNFVnZGtzMHVBSnA5UVJ5YU5rX0tLZ1RpMVNWTjFFWDNSdDROUVRKOWRTejZnYm1yR1lFMG82ZEZtN3JIWmRVN1pwUlU4UWlWNXlHcFRNMVJFYlRBRlNra2gyZzhJX1E0VUxDUGc?oc=5",
       "source": "MarketWise",
@@ -411,6 +401,16 @@
       "query": "helium Ras Laffan",
       "flag": "green",
       "title_en": "When a Commodity Becomes Rare: The Helium Crisis, the Ras Laffan Shock, and the Fragility of Global Supply - Rare Earth Exchanges",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "MRI providers keep eye on rising helium prices amid war in Iran - Fierce Biotech",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaTduY3NpTGJLSXByQzhKa0EtY2FlMnZSekdLa09ycnM3d3VvaGF1VF9mdUZJUmdsVWhIOW41bHFodTBBSWQ4ZWloaE4tck9GNXVBcVVzWUkxaUtzV2hOV3hmbHdZdlp6LURKLXpMNFpwQTh6bndvM3BNQk5GVmtWV2J4Z0JONVg2RG1HLTAzc3ZDVWFrakY5UFI5TQ?oc=5",
+      "source": "Fierce Biotech",
+      "published_utc": "2026-03-23T07:00:00+00:00",
+      "query": "MRI helium shortage",
+      "flag": "green",
+      "title_en": "MRI providers keep eye on rising helium prices amid war in Iran - Fierce Biotech",
       "title_en_source": "passthrough"
     }
   ],

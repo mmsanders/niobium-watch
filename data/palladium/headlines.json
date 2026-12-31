@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-30T20:58:39.390244+00:00",
+  "as_of_utc": "2026-12-31T07:44:33.107848+00:00",
   "source": "google_news_rss",
   "commodity": "palladium",
   "queries": [
@@ -11,7 +11,7 @@
     "palladium sanctions OR Russia palladium antidumping",
     "Zimplats palladium OR South Africa load shedding PGM"
   ],
-  "item_count": 69,
+  "item_count": 68,
   "items": [
     {
       "title": "Update On Impala Platinum: Continue To Scale-Down Buy (OTCMKTS:IMPUY) - Seeking Alpha",
@@ -64,16 +64,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "China’s palladium imports from Russia fall 70% in September as prices halve - IntelliNews",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMVVUSkF3WTVOQTZLV1REb0VlNHRkdllBQ0hUSTlNRnJyd3NwV19lRDJrNUlKd2FjZHdPMGRzOVZVWHVPak9hM0VvZkpKQlQ1V1VCYmJYTS1pM191OUdlejFEa3p5LUZwcHZ3Z1lnd0dtanFUZ0Z1Z1ZhRXpRdk9TQkNWZjZubXkzbFdnV0ctMEl1R2RQcmdYUVUwNGNUZWRvdTVEM0owLU1XQk1sZVE?oc=5",
-      "source": "IntelliNews",
-      "published_utc": "2026-12-06T04:22:23+00:00",
-      "query": "Norilsk Nickel palladium OR Nornickel palladium",
-      "flag": "green",
-      "title_en": "China’s palladium imports from Russia fall 70% in September as prices halve - IntelliNews",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "Palladium Price Forecast: Top Trends for Palladium in 2027 - Investing News Network",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBrQVpoaDFfN0d6Z2lrVkhrMlVheFZSaTduZU1wMlk2RWZ6VUNNcnBIa182ZXgtaTAzZkV1YkJWUElGNWNDcXpQaTd0ZUhlX096eFRBVl9CSUo?oc=5",
       "source": "Investing News Network",
@@ -81,6 +71,26 @@
       "query": "palladium supply OR palladium shortage",
       "flag": "green",
       "title_en": "Palladium Price Forecast: Top Trends for Palladium in 2027 - Investing News Network",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Russian oligarch Potanin fights ex-wife's multibillion-pound UK divorce claim - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUW82ZWNvbjFsdWZ1QktSUmlIaXRLbmI0Qy1VWVN6ZjkzYWpBQWowVmQzMWMtUXlQNkdWNHdDa0l0dEdPVGs5dmxFSmlOWE9Wb1dnN1RxTWU4QzgyNWZ6cmkteGpXRzUtSWtZVGpsN2J3RnJnYTZ5TXh3dzJkU05kTTU5R0VnLUVsMGtsQ1VSVEIyUEVqcGtzbVN2VXJ5cTlISFB6a0RJV1hBaEhtdEt5UmJGS1l3ZVFhNU5pZFFsUzdGeC0xblI0QkJ2NWF3dkw0QVJ0VHpzZDFTcmtHaVlSb1hLWUpBR0U?oc=5",
+      "source": "Reuters",
+      "published_utc": "2026-11-18T08:00:00+00:00",
+      "query": "Norilsk Nickel palladium OR Nornickel palladium",
+      "flag": "green",
+      "title_en": "Russian oligarch Potanin fights ex-wife's multibillion-pound UK divorce claim - Reuters",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "China’s palladium imports from Russia fall 70% in September as prices halve - IntelliNews",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMVVUSkF3WTVOQTZLV1REb0VlNHRkdllBQ0hUSTlNRnJyd3NwV19lRDJrNUlKd2FjZHdPMGRzOVZVWHVPak9hM0VvZkpKQlQ1V1VCYmJYTS1pM191OUdlejFEa3p5LUZwcHZ3Z1lnd0dtanFUZ0Z1Z1ZhRXpRdk9TQkNWZjZubXkzbFdnV0ctMEl1R2RQcmdYUVUwNGNUZWRvdTVEM0owLU1XQk1sZVE?oc=5",
+      "source": "IntelliNews",
+      "published_utc": "2026-11-05T08:00:00+00:00",
+      "query": "Norilsk Nickel palladium OR Nornickel palladium",
+      "flag": "green",
+      "title_en": "China’s palladium imports from Russia fall 70% in September as prices halve - IntelliNews",
       "title_en_source": "passthrough"
     },
     {
@@ -101,16 +111,6 @@
       "query": "Impala Platinum PGM OR Impala palladium",
       "flag": "green",
       "title_en": "PGM outlook rosy despite some pricing volatility, says Implats CEO - thenational.co.za",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "South Africa's newest platinum projects turn to gold and chrome - MiningMX",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWklDZkJCb3RtekpFZlJCNTdpUGJKejFaZ2lLVDdKQjN0VF9PUE5nY0UwTmMtd1VfSllVU3JQVHY0bzA5LXBvYTZvdVhOaFJsZ1VBXzRwSjh2VnlFbXF6ZEhaZHloOUowTTBQcnFQMURkVGQ2OHRhWk5xZmZfWGtycTVNVnlaTWlwbHoxYUxNRDU?oc=5",
-      "source": "MiningMX",
-      "published_utc": "2026-10-26T07:00:00+00:00",
-      "query": "Impala Platinum PGM OR Impala palladium",
-      "flag": "green",
-      "title_en": "South Africa's newest platinum projects turn to gold and chrome - MiningMX",
       "title_en_source": "passthrough"
     },
     {
@@ -191,6 +191,16 @@
       "query": "Sibanye Stillwater palladium OR East Boulder",
       "flag": "green",
       "title_en": "Sibanye-Stillwater reaches contract agreement with East Boulder mine workers - KTVQ",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Russian metals giant turns to China for copper processing - The New Voice of Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMGxKbVJrSnh0d28taVlFc0x6NHB5WnFLcUNrdGRHVXNQaHpOc1B6b0ZDclc3bWxMckJ0RTdxRF8yNmZ1TU83eF96UDBxSFVlN0VRVmt5bjdibC03QV93Zk5ldDhFUHc5dlgtMU1lRl9RQkMweGV3Y2VZWE11MXBTd09nNF9pUDVBYUtfQlFFMGNMenExM3lfN05sMmlNdk8zTmFuWnVMa3BQZUdpTVR5Zk9CeVNaTGvSAbABQVVfeXFMUExvaHFaekpKTlBYdEVTZjJ1ZFRBVU13NGJrZlVYRGhKUFY2MGpjaFNWNzRmVEM0VzBhT0J0M2NPbjRJbHFPRU1IU3k4SkY1dXdyVFlSYnJCRDc3YjJmdF9rbXVMMDJWSzFsaFQ5RHNQWDE5a3FnSWMyVDRnRkFKM05qcE9fNi01Y0NwQ1hLbEN5YkljU0k5THBMdTd3OEc3Rmt6c2ZZWndDZTFXaGdOc3o?oc=5",
+      "source": "The New Voice of Ukraine",
+      "published_utc": "2026-09-15T07:00:00+00:00",
+      "query": "Norilsk Nickel palladium OR Nornickel palladium",
+      "flag": "green",
+      "title_en": "Russian metals giant turns to China for copper processing - The New Voice of Ukraine",
       "title_en_source": "passthrough"
     },
     {
@@ -294,6 +304,16 @@
       "title_en_source": "passthrough"
     },
     {
+      "title": "Russia’s Nornickel recommends 6-month dividend of 1.85 roubles a share - Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWMyYjB4RndRT25kOFd3c3ZhLThNV3o5U0VDTE5xZVdvS3pVNTNnNVlaVGpFZFJHRTVUb1BoTE9kTGpLaHBtWUloXzg3Vld2VWJfckM4eHhndjEwRmhsa05yR2k4YjRKQUt4SDVCU0xQVU9nMWdFVnFyT1IxUWNGOFB4YzJPWTdOa0szUVA5UEtRdzV6ZUY5X3NTMUY0QQ?oc=5",
+      "source": "Mining.com",
+      "published_utc": "2026-08-26T07:00:00+00:00",
+      "query": "Norilsk Nickel palladium OR Nornickel palladium",
+      "flag": "green",
+      "title_en": "Russia’s Nornickel recommends 6-month dividend of 1.85 roubles a share - Mining.com",
+      "title_en_source": "passthrough"
+    },
+    {
       "title": "Palladium Has Quietly Surged 90% and Russia Tariffs Could Push It Further - Startup Fortune",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS2dDekdqT2RQdE5oVHpJQU5CMFBnUGRJdm1ZMHR2R2dQY280NWZ2WjVLY1hkT2pRZHFtd0dTMURjTVctU2l5RVB3eHhjeVI3UFI3aVJSMmpQTU85bm9vVXBXdVdUb1VvaEJkTS1zRUU5MUE1R3FNYjJLeTNkSV9iUHV0eEdEckdFdjgwN2ZWOGlBbFEtWDM4b0d3a2tGcUtHa3c?oc=5",
       "source": "Startup Fortune",
@@ -334,6 +354,16 @@
       "title_en_source": "passthrough"
     },
     {
+      "title": "Sibanye challenges US over Russia palladium imports - MiningMX",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZWpqNWZyVGxLLXF2SXQ4XzVINTZGMGxTdWtDYUtSRzlGdmlNZ0pqbHNOSkFfbE5iR0NuWEFxcmkzVjlkdEJJLU11Zm1fQW8wNmtXZEM4U1kzd3FONXVldS1GcTFSOGpaX3dtY0ZvQnFZQkxkYUkwZVhJUU9PbDVfbG40S2xtOHBvTkJ4UnltRy1Ld3BPdHlWRFR3?oc=5",
+      "source": "MiningMX",
+      "published_utc": "2026-07-21T07:00:00+00:00",
+      "query": "Norilsk Nickel palladium OR Nornickel palladium",
+      "flag": "green",
+      "title_en": "Sibanye challenges US over Russia palladium imports - MiningMX",
+      "title_en_source": "passthrough"
+    },
+    {
       "title": "Experts raise concerns as Russia shifts palladium refining closer to Finland - Yle",
       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE51WHNVeW1WdWtIeGtOMU1yRU1nYmpLV3FJcllGM0NEZGJlU0RKSDMydGFRbmMzUE1sQTVkMmxiRUZXUQ?oc=5",
       "source": "Yle",
@@ -341,6 +371,16 @@
       "query": "Norilsk Nickel palladium OR Nornickel palladium",
       "flag": "green",
       "title_en": "Experts raise concerns as Russia shifts palladium refining closer to Finland - Yle",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "All of Nornickel’s palladium to be processed on the Kola Peninsula - The Barents Observer",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSXF0b1Y4MXRkaWEwQWMwelBUb0VPbFp3MGppVGNaTnEzNzkwWDVEZVJhQTVVWjRVZXpIdFltSER5V2NWSWg2LUxDRVNxWDE2WTFSZ2dEZVR5ZklRUUI0aGNHV0hQNnJJdWh1Q0lPN3U2bXFkT1pXQ3R0WUN6M2c3ZGcwRkxwVFpzRUVoOTBWOTZiLXZUb3hxREZEeHd2akgzVFAzZFBpX0pJV0VnOXNqR0lR?oc=5",
+      "source": "The Barents Observer",
+      "published_utc": "2026-07-16T07:00:00+00:00",
+      "query": "Norilsk Nickel palladium OR Nornickel palladium",
+      "flag": "green",
+      "title_en": "All of Nornickel’s palladium to be processed on the Kola Peninsula - The Barents Observer",
       "title_en_source": "passthrough"
     },
     {
@@ -364,16 +404,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "Norilsk Nickel sees 2026 global palladium surplus of 300,000 oz - Mining.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM284YWNuVXlRZWVQbWw5eUVNTjlBbTNBNElRakFsVEpyd0ZzUndqVy1MTGM5UGZWdlh5SVBwTE5RMTNGaWpKUFNUWHpLS2xOZ2xqWnZtaVN5RnRVUThIdHZhOHV1cUwyZHoyLXZfbnpKVkNvSVhpUnVyOWhFc0xlcXBCOWNJNjJXc2pKeEVtbV9FSF9h?oc=5",
-      "source": "Mining.com",
-      "published_utc": "2026-06-23T07:00:00+00:00",
-      "query": "Norilsk Nickel palladium OR Nornickel palladium",
-      "flag": "green",
-      "title_en": "Norilsk Nickel sees 2026 global palladium surplus of 300,000 oz - Mining.com",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "USITC says Russian palladium does not harm America cos, ends probe - Mining.com",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb2x0RGNGNXlXLUZRWEQtQXBqN0lwOXRuYnlrZ3E4M3RuRFh1N2lzdnktM3lSLVJsU2JLdWpWYjdyaE9zMXRLMWJEenpzRkhZNUNRNE1hNVNES0VqeUhiQ2hlNmdrRjhmUkRiN3Q1MF92WVVJRmJ3OVdkS1BuYS1xQms3cmlWUmR0dDRHVGJpVk1kYzdCU25aTWVJTWZDNjQ?oc=5",
       "source": "Mining.com",
@@ -381,36 +411,6 @@
       "query": "palladium sanctions OR Russia palladium antidumping",
       "flag": "green",
       "title_en": "USITC says Russian palladium does not harm America cos, ends probe - Mining.com",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "US moves closer to prohibitive tariffs on Russian palladium - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdkZKS1RaakJkMkVXV0V0SjlQMDJGaFotdldibjdFQnZWTFg0UWtNZXBkTGJVai1GTXZIR2VaX2F0dnZzT2tqZDhtbV83RGRVTFlKUmt3UmZLUWswRXhvT0xDazh1VjA1N3NNdHg3d3ZuWldaMGRCY3BYQWhuNXFTbVE3TnF4N0RyeEtkckNaQUppWXdaZEZBNkZrWUlzSm8?oc=5",
-      "source": "Reuters",
-      "published_utc": "2026-05-21T07:00:00+00:00",
-      "query": "palladium sanctions OR Russia palladium antidumping",
-      "flag": "yellow",
-      "title_en": "US moves closer to prohibitive tariffs on Russian palladium - Reuters",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "US moves closer to prohibitive tariffs on Russian palladium - Mining.com",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZmZkWHdrX3QwRkstTEF0TjJCOTlLbTVHMGtoS25yZ1lBUzNiZTAxV2hMVnIwQU80MEJxanc0aFMzODB3R05jZG1nTEVsb29SNjBBYWxDR0I3Q0ZiWGRJS29tSjljWWxZNmRTSTg1YWtGRFJiRFlhZmUxcGR4N1hvWnlVZ0NmVXF4RkQzd0sxako?oc=5",
-      "source": "Mining.com",
-      "published_utc": "2026-05-21T07:00:00+00:00",
-      "query": "palladium sanctions OR Russia palladium antidumping",
-      "flag": "yellow",
-      "title_en": "US moves closer to prohibitive tariffs on Russian palladium - Mining.com",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "Fed Policy Dissent & Russian Palladium Tariffs Reprice Platinum Group Metals Beyond the Automotive Cycle - Crux Investor",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNUkyekJpSElSMWtvNUR4WHM2YkJkY2RKV0RkVldUNzJQYThhcHpwTlJVUmQ4ZHExNGFiZ3lxQ2FjVUxlcTlDbGthQ0NoR3pvbHE2LXhEemxEZjNxYjUzSFlrOTB6aThEcVBscnBEazc0ZE1HQkhIdGdHRHJQRTZMdk95U2JtdE1zcXFJZ05MVk1mek1LTTNjc2pDVTFqTy1aSlRwVXZabjN0M1ZLM0FSZE9RbjBaYmpPR1FmTTNIcmZzcU5jR2NTMzltcW5YZmdlbThB?oc=5",
-      "source": "Crux Investor",
-      "published_utc": "2026-05-07T07:00:00+00:00",
-      "query": "Norilsk Nickel palladium OR Nornickel palladium",
-      "flag": "yellow",
-      "title_en": "Fed Policy Dissent & Russian Palladium Tariffs Reprice Platinum Group Metals Beyond the Automotive Cycle - Crux Investor",
       "title_en_source": "passthrough"
     }
   ],
