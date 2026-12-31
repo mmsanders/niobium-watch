@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-31T07:44:33.107848+00:00",
+  "as_of_utc": "2026-12-31T21:08:12.205832+00:00",
   "source": "google_news_rss",
   "commodity": "palladium",
   "queries": [
@@ -37,7 +37,7 @@
       "title": "Russia's Nornickel sees 2026 global palladium deficit of 100 000 oz - Mining Weekly",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUFoyZW9kdHJPSmM0Q0pCbVNqQlBLdHhEdEpRc0V5TER2LTNoQ2owVjJTS0lmZjM3NUpON0dYU0diMk1OV2I2ckEwUUxhcE45cTFKamppNWRzSm1RUVEzZTROczEtbGpfVFRnNDl0N3NpdXhIWUJSWDZkX0xibnFxQVdLc3Z1elp3UVpZd0JYRFNGTm5BV2pmUEpqZGZzNHlOdXVqa2swRDRjd09LYzZFbzh0Uks?oc=5",
       "source": "Mining Weekly",
-      "published_utc": "2026-12-14T10:20:00+00:00",
+      "published_utc": "2026-12-14T08:00:00+00:00",
       "query": "Norilsk Nickel palladium OR Nornickel palladium",
       "flag": "green",
       "title_en": "Russia's Nornickel sees 2026 global palladium deficit of 100 000 oz - Mining Weekly",
@@ -61,6 +61,16 @@
       "query": "palladium supply OR palladium shortage",
       "flag": "green",
       "title_en": "Russia's Nornickel sees 2026 global palladium deficit of 0.1 million ounces - TradingView",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "U.S. imports from Russia were up 59% in October, with uranium and palladium leading the way - https://theins.press/en",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FMkFTYUZtTlZQZmUxbFVnZzItVUF3V0x2Y01TTnRGeFpYeWlMcC1wSWZKQWlxQldieHRwZGlJdUZWU053SU5jbHc3VQ?oc=5",
+      "source": "https://theins.press/en",
+      "published_utc": "2026-12-09T08:00:00+00:00",
+      "query": "palladium sanctions OR Russia palladium antidumping",
+      "flag": "green",
+      "title_en": "U.S. imports from Russia were up 59% in October, with uranium and palladium leading the way - https://theins.press/en",
       "title_en_source": "passthrough"
     },
     {
@@ -111,6 +121,16 @@
       "query": "Impala Platinum PGM OR Impala palladium",
       "flag": "green",
       "title_en": "PGM outlook rosy despite some pricing volatility, says Implats CEO - thenational.co.za",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "South Africa's newest platinum projects turn to gold and chrome - MiningMX",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWklDZkJCb3RtekpFZlJCNTdpUGJKejFaZ2lLVDdKQjN0VF9PUE5nY0UwTmMtd1VfSllVU3JQVHY0bzA5LXBvYTZvdVhOaFJsZ1VBXzRwSjh2VnlFbXF6ZEhaZHloOUowTTBQcnFQMURkVGQ2OHRhWk5xZmZfWGtycTVNVnlaTWlwbHoxYUxNRDU?oc=5",
+      "source": "MiningMX",
+      "published_utc": "2026-10-26T07:00:00+00:00",
+      "query": "Impala Platinum PGM OR Impala palladium",
+      "flag": "green",
+      "title_en": "South Africa's newest platinum projects turn to gold and chrome - MiningMX",
       "title_en_source": "passthrough"
     },
     {
@@ -344,16 +364,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "Strong rand PGM pricing lifts Implats' full-year refined output, sales - Mining Weekly",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQnVLZ1JHbXlyeDNUQl94dGNjbHhOaGVPSXpVc2Z1LVNHUDFQTGZKNGtWTEppYlZZWmRUdElHNFVtRHBEaFBwX0MyNkYwNGVrb3FrdGVaNVlDbThoOENzMlZ0clRjUmdRMlFrd0FWOUh5elQ5VWRRYnNKQjZ3S2hyRFI0Uy1CZXdCcVJOa0RGODlqdW52bk9qNkpkcDJ3OFVtMGQzd1c2UkdBU3BERjVrcFFXMjlRVWc?oc=5",
-      "source": "Mining Weekly",
-      "published_utc": "2026-07-31T07:00:00+00:00",
-      "query": "Zimplats palladium OR South Africa load shedding PGM",
-      "flag": "green",
-      "title_en": "Strong rand PGM pricing lifts Implats' full-year refined output, sales - Mining Weekly",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "Sibanye challenges US over Russia palladium imports - MiningMX",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZWpqNWZyVGxLLXF2SXQ4XzVINTZGMGxTdWtDYUtSRzlGdmlNZ0pqbHNOSkFfbE5iR0NuWEFxcmkzVjlkdEJJLU11Zm1fQW8wNmtXZEM4U1kzd3FONXVldS1GcTFSOGpaX3dtY0ZvQnFZQkxkYUkwZVhJUU9PbDVfbG40S2xtOHBvTkJ4UnltRy1Ld3BPdHlWRFR3?oc=5",
       "source": "MiningMX",
@@ -401,16 +411,6 @@
       "query": "Amplats OR Anglo American Platinum palladium",
       "flag": "green",
       "title_en": "Top 10: Mining Countries - Mining Digital",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "USITC says Russian palladium does not harm America cos, ends probe - Mining.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb2x0RGNGNXlXLUZRWEQtQXBqN0lwOXRuYnlrZ3E4M3RuRFh1N2lzdnktM3lSLVJsU2JLdWpWYjdyaE9zMXRLMWJEenpzRkhZNUNRNE1hNVNES0VqeUhiQ2hlNmdrRjhmUkRiN3Q1MF92WVVJRmJ3OVdkS1BuYS1xQms3cmlWUmR0dDRHVGJpVk1kYzdCU25aTWVJTWZDNjQ?oc=5",
-      "source": "Mining.com",
-      "published_utc": "2026-05-29T07:00:00+00:00",
-      "query": "palladium sanctions OR Russia palladium antidumping",
-      "flag": "green",
-      "title_en": "USITC says Russian palladium does not harm America cos, ends probe - Mining.com",
       "title_en_source": "passthrough"
     }
   ],
