@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-31T21:08:12.205832+00:00",
+  "as_of_utc": "2027-01-01T07:55:07.799730+00:00",
   "source": "google_news_rss",
   "commodity": "palladium",
   "queries": [
@@ -11,7 +11,7 @@
     "palladium sanctions OR Russia palladium antidumping",
     "Zimplats palladium OR South Africa load shedding PGM"
   ],
-  "item_count": 68,
+  "item_count": 66,
   "items": [
     {
       "title": "Update On Impala Platinum: Continue To Scale-Down Buy (OTCMKTS:IMPUY) - Seeking Alpha",
@@ -74,6 +74,16 @@
       "title_en_source": "passthrough"
     },
     {
+      "title": "China’s palladium imports from Russia fall 70% in September as prices halve - IntelliNews",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMVVUSkF3WTVOQTZLV1REb0VlNHRkdllBQ0hUSTlNRnJyd3NwV19lRDJrNUlKd2FjZHdPMGRzOVZVWHVPak9hM0VvZkpKQlQ1V1VCYmJYTS1pM191OUdlejFEa3p5LUZwcHZ3Z1lnd0dtanFUZ0Z1Z1ZhRXpRdk9TQkNWZjZubXkzbFdnV0ctMEl1R2RQcmdYUVUwNGNUZWRvdTVEM0owLU1XQk1sZVE?oc=5",
+      "source": "IntelliNews",
+      "published_utc": "2026-12-06T04:22:23+00:00",
+      "query": "Norilsk Nickel palladium OR Nornickel palladium",
+      "flag": "green",
+      "title_en": "China’s palladium imports from Russia fall 70% in September as prices halve - IntelliNews",
+      "title_en_source": "passthrough"
+    },
+    {
       "title": "Palladium Price Forecast: Top Trends for Palladium in 2027 - Investing News Network",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBrQVpoaDFfN0d6Z2lrVkhrMlVheFZSaTduZU1wMlk2RWZ6VUNNcnBIa182ZXgtaTAzZkV1YkJWUElGNWNDcXpQaTd0ZUhlX096eFRBVl9CSUo?oc=5",
       "source": "Investing News Network",
@@ -94,16 +104,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "China’s palladium imports from Russia fall 70% in September as prices halve - IntelliNews",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMVVUSkF3WTVOQTZLV1REb0VlNHRkdllBQ0hUSTlNRnJyd3NwV19lRDJrNUlKd2FjZHdPMGRzOVZVWHVPak9hM0VvZkpKQlQ1V1VCYmJYTS1pM191OUdlejFEa3p5LUZwcHZ3Z1lnd0dtanFUZ0Z1Z1ZhRXpRdk9TQkNWZjZubXkzbFdnV0ctMEl1R2RQcmdYUVUwNGNUZWRvdTVEM0owLU1XQk1sZVE?oc=5",
-      "source": "IntelliNews",
-      "published_utc": "2026-11-05T08:00:00+00:00",
-      "query": "Norilsk Nickel palladium OR Nornickel palladium",
-      "flag": "green",
-      "title_en": "China’s palladium imports from Russia fall 70% in September as prices halve - IntelliNews",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "Sibanye cuts US output forecast after five-week strike - Mining.com",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZDFJSFBuV1kyZWNobmFnNmM4NkRUSzJEaFBQNlpqODI0cXc4UXZYQnRVRjVVdjRiTG5fLUF6cFJ3aGRoQnhmc3NkdEhnOFJTX3lxNWlYSkxsWHVQMFY5WTRjdDJXRnlmMWhzcjRqOGpoWTN0V0hVRmVmX3k0dzFYbmxPbkY?oc=5",
       "source": "Mining.com",
@@ -121,16 +121,6 @@
       "query": "Impala Platinum PGM OR Impala palladium",
       "flag": "green",
       "title_en": "PGM outlook rosy despite some pricing volatility, says Implats CEO - thenational.co.za",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "South Africa's newest platinum projects turn to gold and chrome - MiningMX",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWklDZkJCb3RtekpFZlJCNTdpUGJKejFaZ2lLVDdKQjN0VF9PUE5nY0UwTmMtd1VfSllVU3JQVHY0bzA5LXBvYTZvdVhOaFJsZ1VBXzRwSjh2VnlFbXF6ZEhaZHloOUowTTBQcnFQMURkVGQ2OHRhWk5xZmZfWGtycTVNVnlaTWlwbHoxYUxNRDU?oc=5",
-      "source": "MiningMX",
-      "published_utc": "2026-10-26T07:00:00+00:00",
-      "query": "Impala Platinum PGM OR Impala palladium",
-      "flag": "green",
-      "title_en": "South Africa's newest platinum projects turn to gold and chrome - MiningMX",
       "title_en_source": "passthrough"
     },
     {
@@ -314,16 +304,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "Sibanye-Stillwater receives strike notice for sections of its US PGM operations - Mining Weekly",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPempJN1N2TWdBYUNJT3pKUGJFQmJZVjRuYVB3QWVkYW9KeXlIaU5BWTdqeFhhcXNqWHdjRFNKaVU5dzBWcnBfY3BCSVVLRVVYcW1uQ1cyekUwRWMxZzFjelJ2SHRiTG80aHoyM3ZDbTRvZkFWZG5MZUFaa1JfOGRHeGZCTmZORGI1UkMyUFZpYW9EdjBReUhjZHUyb2hqQkdqUzRhQ01NbTh5NVNodU1ZWGJhSTRoazQtVlp3VGwzMzVzOU9XVHc?oc=5",
-      "source": "Mining Weekly",
-      "published_utc": "2026-09-02T07:00:00+00:00",
-      "query": "Sibanye Stillwater palladium OR East Boulder",
-      "flag": "red",
-      "title_en": "Sibanye-Stillwater receives strike notice for sections of its US PGM operations - Mining Weekly",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "Russia’s Nornickel recommends 6-month dividend of 1.85 roubles a share - Mining.com",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWMyYjB4RndRT25kOFd3c3ZhLThNV3o5U0VDTE5xZVdvS3pVNTNnNVlaVGpFZFJHRTVUb1BoTE9kTGpLaHBtWUloXzg3Vld2VWJfckM4eHhndjEwRmhsa05yR2k4YjRKQUt4SDVCU0xQVU9nMWdFVnFyT1IxUWNGOFB4YzJPWTdOa0szUVA5UEtRdzV6ZUY5X3NTMUY0QQ?oc=5",
       "source": "Mining.com",
@@ -411,6 +391,26 @@
       "query": "Amplats OR Anglo American Platinum palladium",
       "flag": "green",
       "title_en": "Top 10: Mining Countries - Mining Digital",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "USITC says Russian palladium does not harm America cos, ends probe - Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb2x0RGNGNXlXLUZRWEQtQXBqN0lwOXRuYnlrZ3E4M3RuRFh1N2lzdnktM3lSLVJsU2JLdWpWYjdyaE9zMXRLMWJEenpzRkhZNUNRNE1hNVNES0VqeUhiQ2hlNmdrRjhmUkRiN3Q1MF92WVVJRmJ3OVdkS1BuYS1xQms3cmlWUmR0dDRHVGJpVk1kYzdCU25aTWVJTWZDNjQ?oc=5",
+      "source": "Mining.com",
+      "published_utc": "2026-05-29T07:00:00+00:00",
+      "query": "palladium sanctions OR Russia palladium antidumping",
+      "flag": "green",
+      "title_en": "USITC says Russian palladium does not harm America cos, ends probe - Mining.com",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "US moves closer to prohibitive tariffs on Russian palladium - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdkZKS1RaakJkMkVXV0V0SjlQMDJGaFotdldibjdFQnZWTFg0UWtNZXBkTGJVai1GTXZIR2VaX2F0dnZzT2tqZDhtbV83RGRVTFlKUmt3UmZLUWswRXhvT0xDazh1VjA1N3NNdHg3d3ZuWldaMGRCY3BYQWhuNXFTbVE3TnF4N0RyeEtkckNaQUppWXdaZEZBNkZrWUlzSm8?oc=5",
+      "source": "Reuters",
+      "published_utc": "2026-05-21T07:00:00+00:00",
+      "query": "palladium sanctions OR Russia palladium antidumping",
+      "flag": "yellow",
+      "title_en": "US moves closer to prohibitive tariffs on Russian palladium - Reuters",
       "title_en_source": "passthrough"
     }
   ],
