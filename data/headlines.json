@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2027-01-01T21:30:43.242583+00:00",
+  "as_of_utc": "2027-01-02T07:34:01.678166+00:00",
   "source": "google_news_rss",
   "commodity": "niobium",
   "queries": [
@@ -62,13 +62,13 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "St George steps up Araxá testing - The Australian",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQRFhJZnk2bEREbWJVR1EtUG8zRlZWMUVFSnAxWUFTVlg5b1F0dmdRQkdhcmY2X2s0ZTZ3ZHVTS2Q0SW5oYW8xeWo3RXZrbmR1YnFYMkIzU0ZmdGZ0ZEZPYWE2OFJYclNWQmFubWtzYndDQmtpS0U4ZFViX0JJTGhFRjB6TUNBZWpKN0hUWm5oRlZLZ0lybXo2bmY3U3FmemtoZmxGbDBpWEJBX09FdE8tYXduY1lHTTJRQndzUVJsbG95QjB3d2I2Uzd4cnNQSWVHV2JCQklCd1FZd1RIdGh0SkxCMXZ0d1puV2d1OUVvOVpVbkE1SDZ5SUg3Rk4xM1dlY3VtSDkyRnBxQnJV?oc=5",
-      "source": "The Australian",
-      "published_utc": "2026-09-03T07:00:00+00:00",
-      "query": "Araxá CBMM OR nióbio",
-      "flag": "green",
-      "title_en": "St George steps up Araxá testing - The Australian",
+      "title": "A 1,000-volt electric rock cutter spent nearly ten months chipping a tunnel through a Canadian mine that would normally be blasted open, peaked past 18 feet of new tunnel in a single day, and came out of the trial with a redesigned cutting head and 25 percent - Autonocion.com",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90ZTdBRXVnT2dQYnA1bl9XT2hZY29uaXpZR0NOR0poM0RFRUtuVVk4ZTlPbW1KbmRqR0hJM0Zhc2Z4Tnh4OFkzdDcxcEZ4aHN6aDJPcF8xdXJIT20xQ1JyQmRpQ3h6VzVKd2FYeUR4TWlkOHU4NXFfdlJiQ3JHZlU?oc=5",
+      "source": "Autonocion.com",
+      "published_utc": "2026-09-25T07:00:00+00:00",
+      "query": "Niobec niobium OR niobium Quebec",
+      "flag": "yellow",
+      "title_en": "A 1,000-volt electric rock cutter spent nearly ten months chipping a tunnel through a Canadian mine that would normally be blasted open, peaked past 18 feet of new tunnel in a single day, and came out of the trial with a redesigned cutting head and 25 percent - Autonocion.com",
       "title_en_source": "passthrough"
     },
     {
@@ -312,6 +312,16 @@
       "title_en_source": "passthrough"
     },
     {
+      "title": "St George recruits CBMM niobium experts for Araxá - The Australian",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOcV9tZTlLblBmLUNPVFBYWkVia09hVThscVZ5ZmtONzNXOFRhdS0tc0NDV0Zya1dVekREcnF1VHZUX3NVOTluVFRqRmVPVTQ4NjRLVGgxSzYyalJwcFgxaV9CZDdiS25qN3RKa01mYXpJZUhiTVFzZkVQNzh2NjJGN0drdkpXMzFLWFI5Nm9NaGswMDAxWmFlaTBGNDgzc3QzN3pzTHNhRWROM25IYXlCV0lPZUxnRF9zczdLOHFma05ZNVpIUDhZSnFyeWpRU1FUcGxBaDR2ZTd2by13U3dOamp3bzl2dEx1NzB3TnJzTE1uN3h2dE9RMk9oOTFWYWExQ0w3Z3ZuTlctMXpEdlFoVXdBZkxucmduZjQ2UXh5dVlKUQ?oc=5",
+      "source": "The Australian",
+      "published_utc": "2024-08-20T07:00:00+00:00",
+      "query": "Araxá CBMM OR nióbio",
+      "flag": "green",
+      "title_en": "St George recruits CBMM niobium experts for Araxá - The Australian",
+      "title_en_source": "passthrough"
+    },
+    {
       "title": "Toshiba, Sojitz and CBMM Unveil an Ultra-Fast Charging Electric Bus Prototype Powered by Next-Generation Lithium-ion Batteries with Niobium Titanium Oxide Anodes - 東芝",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YM0kyVzdpWDlMcWFYaFZ0SUlWMldzb0J5WnE3SEpJaE5mOXFyWlFRdGF1ZWhISzdVWU1NdTB4eXpHVmpVdGRPVW9paWhHU1A3S0w1Y0pfRkV4UUd5WGR2c3FnblY4dmZKaUVFeElnZUFZZ2tJbDRrT2NSMFhsdFU?oc=5",
       "source": "東芝",
@@ -342,26 +352,6 @@
       "title_en_source": "passthrough"
     },
     {
-      "title": "CBMM to Showcase Niobium at SAE Brake - The BRAKE Report",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tenlTV3djb2ZLc01veTZWYk9tU0ZtMzJtWUdUblBxTTh2QjRIVDdHbVpyVzJZbjBHeDQ1X0dfT0NCRllmdVptcTdrXzhCbG95UXg4cDdzZ2xSbzBFNi1WbGx3OERfNEZoOFZUTmxlRlQweU0?oc=5",
-      "source": "The BRAKE Report",
-      "published_utc": "2023-11-10T08:00:00+00:00",
-      "query": "CBMM nióbio OR ferronióbio OR niobium",
-      "flag": "green",
-      "title_en": "CBMM to Showcase Niobium at SAE Brake - The BRAKE Report",
-      "title_en_source": "passthrough"
-    },
-    {
-      "title": "SLAM Exploration Acquires New Niobium Critical Mineral Project - Junior Mining Network",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWmlCR0JzWUdHdW03US1aeGhhNHBHdWpwemhtM2JHZ0dLNHhpb2RnOWRDVEJWWlVzU1JjaVdGSVN4dEdmZjQ0dzhkLW05VFdsOXVzSGJJU01KQW85MnlXRlk4N19zSjVHVWhUYkp3dlo5ZDRXN21YazJTV29ZSVpOUDVhT3ROMEtkMG1EcWp6eVdRMzkwOTBwVjJrUDBsMmlqSm9iUGItdk9fNmMyWTh0UmhrbHFvY0t6YUZ4b1I4V04xT013bjBsWlFEb2FjVEFzeS03Z04yZkYxMk1BZmZSY3hkd25HRzNLdkxHWFcySnlFalVhTGc?oc=5",
-      "source": "Junior Mining Network",
-      "published_utc": "2023-10-25T07:00:00+00:00",
-      "query": "Niobec niobium OR niobium Quebec",
-      "flag": "green",
-      "title_en": "SLAM Exploration Acquires New Niobium Critical Mineral Project - Junior Mining Network",
-      "title_en_source": "passthrough"
-    },
-    {
       "title": "CA2DM@NUS and CBMM develop advanced niobium-graphene batteries with 30-year lifecycles - Graphene-Info",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ3Z5azZLQWxqa3BQZmpyTFhzWnlpdzhkVEd3d2hlMUxRY3QtVUhPN3pDOXkzVzE5R1gwS2drMWV5Y3dES0xrLXI0bXNVRkFacG91V3VMOTl2RkwtZWJuREJXNFFvSF9EbWcycklpS181RUE5ZkVRcHJEVUl4eWloSkpGME54VTF3MUplSVZrRlVjWHlXa2psQkZIMU5MY3NK?oc=5",
       "source": "Graphene-Info",
@@ -389,6 +379,16 @@
       "query": "Niobec niobium OR niobium Quebec",
       "flag": "green",
       "title_en": "Magris acquisition of Niobec Niobium Mine - Torys LLP",
+      "title_en_source": "passthrough"
+    },
+    {
+      "title": "Nano One Successfully Completes Phase One of its Co-Development Agreement with Niobium Producer CBMM - Investing News Network",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbGRMSmM0eTlMTy1LU1lDVkl5YUo2cW5ac19OeDJKMklhendGV2J4YUdQZHdJSDhFbzRIeXhNUzhORUV2eXF4NXQxWGM2dTZuTDdzN00xX3Z0SC1pc0NHNlk4b25jNjRvMG15MW9tYVlDWEZOYVBiWnpiejViSFV6MkZlOF9EcWJtX2xhUm9MTE8wRTVpcDdnWXA0bWZlSnBUY1dLelBKTl93NGRDWkttaEJ0ZS1rb3c1TWhnZDhSNHVKYXFEa1E?oc=5",
+      "source": "Investing News Network",
+      "published_utc": "2022-02-14T08:00:00+00:00",
+      "query": "CBMM nióbio OR ferronióbio OR niobium",
+      "flag": "green",
+      "title_en": "Nano One Successfully Completes Phase One of its Co-Development Agreement with Niobium Producer CBMM - Investing News Network",
       "title_en_source": "passthrough"
     },
     {
